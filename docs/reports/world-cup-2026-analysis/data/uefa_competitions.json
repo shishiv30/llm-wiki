@@ -1,0 +1,265 @@
+{
+  "generatedAt": "2026-05-10T16:24:19.634Z",
+  "sources": {
+    "championsLeague": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+    "europaLeague": "https://en.wikipedia.org/wiki/UEFA_Europa_League",
+    "cupWinnersCup": "https://en.wikipedia.org/wiki/List_of_UEFA_Cup_Winners%27_Cup_finals"
+  },
+  "byCountry": {
+    "Argentina": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Belgium": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 1
+      },
+      "uel": {
+        "titles": 1,
+        "runnersUp": 2
+      },
+      "cwc": {
+        "titles": 3,
+        "runnersUp": 4
+      },
+      "weightedPoints": 15.6
+    },
+    "Brazil": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Croatia": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "England": {
+      "ucl": {
+        "titles": 15,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 10,
+        "runnersUp": 9
+      },
+      "cwc": {
+        "titles": 8,
+        "runnersUp": 5
+      },
+      "weightedPoints": 139.4
+    },
+    "France": {
+      "ucl": {
+        "titles": 2,
+        "runnersUp": 6
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 2
+      },
+      "weightedPoints": 30.2
+    },
+    "Germany": {
+      "ucl": {
+        "titles": 8,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 7,
+        "runnersUp": 9
+      },
+      "cwc": {
+        "titles": 4,
+        "runnersUp": 4
+      },
+      "weightedPoints": 95.8
+    },
+    "Japan": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Mexico": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Morocco": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Netherlands": {
+      "ucl": {
+        "titles": 6,
+        "runnersUp": 2
+      },
+      "uel": {
+        "titles": 4,
+        "runnersUp": 3
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 1
+      },
+      "weightedPoints": 45.8
+    },
+    "Norway": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Portugal": {
+      "ucl": {
+        "titles": 4,
+        "runnersUp": 5
+      },
+      "uel": {
+        "titles": 2,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 1
+      },
+      "weightedPoints": 41
+    },
+    "Spain": {
+      "ucl": {
+        "titles": 20,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 14,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 7,
+        "runnersUp": 7
+      },
+      "weightedPoints": 165
+    },
+    "Switzerland": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "Uruguay": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "USA": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    }
+  }
+}

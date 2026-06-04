@@ -1,0 +1,129 @@
+{
+  "generated": "2026-05-01",
+  "summary": {
+    "FULL": 72,
+    "STUB": 28,
+    "CATEGORY_LINK": 15
+  },
+  "decisions": [
+
+    // ── GAMES / STUDIOS ────────────────────────────────────────────────────
+    {"term": "Klei Entertainment",       "slug": "klei-entertainment",       "verdict": "FULL", "category": "games/studios",     "reason": "16x mentions; Joey's favorite studio (ONI, Don't Starve). Needs own page under wiki/games/studios/"},
+    {"term": "Blizzard Entertainment",   "slug": "blizzard-entertainment",   "verdict": "FULL", "category": "games/studios",     "reason": "16x; Conjee's core games (Diablo, Warcraft, StarCraft)"},
+    {"term": "Valve Corporation",        "slug": "valve-corporation",        "verdict": "FULL", "category": "games/studios",     "reason": "Steam platform, Half-Life, Portal — foundational PC gaming"},
+    {"term": "Nintendo",                 "slug": "nintendo",                 "verdict": "FULL", "category": "games/studios",     "reason": "Massive game creator, Switch platform, Joey's gaming"},
+    {"term": "Steam Platform",           "slug": "steam-platform",           "verdict": "FULL", "category": "games/platforms",   "reason": "Primary PC gaming platform; linked from many game pages"},
+    {"term": "Epic Games Store",         "slug": "epic-games-store",         "verdict": "STUB", "category": "games/platforms",   "reason": "Competitor to Steam; mentioned in multiple game contexts"},
+    {"term": "Don't Starve Together",    "slug": "dont-starve-together",     "verdict": "FULL", "category": "games",             "reason": "DST is a separate multiplayer game from Don't Starve; Joey + Conjee both like this franchise"},
+
+    // ── SOCCER ────────────────────────────────────────────────────────────
+    {"term": "Ballon d'Or",              "slug": "ballon-d-or",              "verdict": "FULL", "category": "interests/soccer/awards",       "reason": "Most prestigious individual soccer award; mentioned constantly in player pages"},
+    {"term": "Golden Boot",              "slug": "golden-boot",              "verdict": "FULL", "category": "interests/soccer/awards",       "reason": "Top scorer award; mentioned across player pages"},
+    {"term": "UEFA Champions League Trophy", "slug": "ucl-trophy",          "verdict": "STUB", "category": "interests/soccer/awards",       "reason": "The trophy itself — brief stub"},
+    {"term": "Camp Nou",                 "slug": "camp-nou",                 "verdict": "FULL", "category": "interests/soccer/stadiums",     "reason": "Barcelona's iconic stadium; second largest in world"},
+    {"term": "Santiago Bernabéu",        "slug": "santiago-bernabeu",        "verdict": "FULL", "category": "interests/soccer/stadiums",     "reason": "Real Madrid's stadium; just renovated"},
+    {"term": "Allianz Arena",            "slug": "allianz-arena",            "verdict": "FULL", "category": "interests/soccer/stadiums",     "reason": "Bayern Munich's iconic stadium; mentioned in club page"},
+    {"term": "Old Trafford",             "slug": "old-trafford",             "verdict": "FULL", "category": "interests/soccer/stadiums",     "reason": "Manchester United's historic ground — Theatre of Dreams"},
+    {"term": "Anfield",                  "slug": "anfield",                  "verdict": "FULL", "category": "interests/soccer/stadiums",     "reason": "Liverpool's home; famous atmosphere, You'll Never Walk Alone"},
+    {"term": "San Siro",                 "slug": "san-siro",                 "verdict": "STUB", "category": "interests/soccer/stadiums",     "reason": "Shared AC Milan / Inter Milan; historic ground"},
+    {"term": "VAR",                      "slug": "var-video-assistant-referee", "verdict": "FULL", "category": "interests/soccer/concepts", "reason": "Video Assistant Referee — major modern rule; controversial, mentioned in rules page"},
+    {"term": "Hat Trick",                "slug": "hat-trick",                "verdict": "FULL", "category": "interests/soccer/concepts",     "reason": "Three goals in one game; universal soccer term"},
+    {"term": "Penalty Shootout",         "slug": "penalty-shootout",         "verdict": "FULL", "category": "interests/soccer/concepts",     "reason": "Tiebreaker mechanism; mentioned in competition pages"},
+    {"term": "Pressing",                 "slug": "pressing-tactics",         "verdict": "FULL", "category": "interests/soccer/concepts",     "reason": "Key modern tactical concept; Klopp/Guardiola era"},
+    {"term": "Tiki-Taka",               "slug": "tiki-taka",                "verdict": "FULL", "category": "interests/soccer/concepts",     "reason": "Barcelona's iconic passing style; Pep era"},
+    {"term": "Total Football",           "slug": "total-football",           "verdict": "FULL", "category": "interests/soccer/concepts",     "reason": "Dutch tactical concept; Cruyff/Ajax era"},
+    {"term": "FIFA Rankings",            "slug": "fifa-rankings",            "verdict": "STUB", "category": "interests/soccer/concepts",     "reason": "How teams are ranked globally"},
+    {"term": "Major League Pickleball",  "slug": "major-league-pickleball",  "verdict": "FULL", "category": "interests/pickleball/competitions", "reason": "Team-based professional league launched 2022; growing fast"},
+
+    // ── SKIING ────────────────────────────────────────────────────────────
+    {"term": "FIS",                      "slug": "fis",                      "verdict": "FULL", "category": "interests/skiing/organizations", "reason": "Fédération Internationale de Ski — governing body; mentioned throughout skiing pages"},
+    {"term": "Super Combined",           "slug": "super-combined",           "verdict": "STUB", "category": "interests/skiing/disciplines",  "reason": "Combined alpine event; mentioned in disciplines page"},
+    {"term": "Ski Wax",                  "slug": "ski-wax",                  "verdict": "STUB", "category": "interests/skiing/equipment",    "reason": "Equipment maintenance concept for skiers"},
+    {"term": "Beaver Creek",             "slug": "beaver-creek",             "verdict": "STUB", "category": "interests/skiing/resorts",      "reason": "Major Colorado ski resort; relevant for Austin-based family"},
+    {"term": "Breckenridge",             "slug": "breckenridge",             "verdict": "FULL", "category": "interests/skiing/resorts",      "reason": "Most popular Colorado ski resort; likely destination from Austin TX"},
+    {"term": "Park City",                "slug": "park-city",                "verdict": "FULL", "category": "interests/skiing/resorts",      "reason": "Utah ski resort; excellent for families; mentioned in skiing hub"},
+    {"term": "Snowbird",                 "slug": "snowbird",                 "verdict": "STUB", "category": "interests/skiing/resorts",      "reason": "Expert Utah ski resort"},
+
+    // ── MUSIC PRODUCTION ─────────────────────────────────────────────────
+    {"term": "Ableton Live",             "slug": "ableton-live",             "verdict": "FULL", "category": "interests/music/tools",         "reason": "Leading DAW; top recommendation for electronic music composition — Conjee's interest"},
+    {"term": "Logic Pro",                "slug": "logic-pro",                "verdict": "FULL", "category": "interests/music/tools",         "reason": "Apple's DAW; Mac-only; popular for composers"},
+    {"term": "FL Studio",                "slug": "fl-studio",                "verdict": "FULL", "category": "interests/music/tools",         "reason": "Popular DAW; strong in hip-hop / EDM production"},
+    {"term": "Serum",                    "slug": "serum-synth",              "verdict": "FULL", "category": "interests/music/tools",         "reason": "Industry-standard wavetable VST synth by Xfer Records"},
+    {"term": "Vital Synth",              "slug": "vital-synth",              "verdict": "FULL", "category": "interests/music/tools",         "reason": "Free alternative to Serum; wavetable synthesis"},
+    {"term": "Focusrite Scarlett",       "slug": "focusrite-scarlett",       "verdict": "FULL", "category": "interests/music/tools",         "reason": "Most popular audio interface brand; mentioned in production.md"},
+    {"term": "MIDI",                     "slug": "midi",                     "verdict": "FULL", "category": "interests/music/concepts",      "reason": "Musical Instrument Digital Interface — core to all digital music production"},
+    {"term": "Synthesis",                "slug": "synthesis-sound",          "verdict": "FULL", "category": "interests/music/concepts",      "reason": "Core concept in electronic music; subtractive/FM/wavetable"},
+    {"term": "Andrew Huang",             "slug": "andrew-huang",             "verdict": "FULL", "category": "interests/music/figures",       "reason": "YouTube music educator; best channel for music production beginners"},
+    {"term": "Berklee Online",           "slug": "berklee-online",           "verdict": "FULL", "category": "interests/music/resources",     "reason": "Leading online music school; mentioned as resource in production.md"},
+    {"term": "Music Theory",             "slug": "music-theory",             "verdict": "FULL", "category": "interests/music/concepts",      "reason": "Foundation for composition; scales, chords, rhythm"},
+    {"term": "Moog",                     "slug": "moog-synthesizers",        "verdict": "FULL", "category": "interests/music/brands",        "reason": "Iconic synthesizer brand; Bob Moog; mentioned in production guide"},
+    {"term": "Roland",                   "slug": "roland-instruments",       "verdict": "FULL", "category": "interests/music/brands",        "reason": "Leading instruments brand; TR-808 drum machine, JUNO synths"},
+    {"term": "Korg",                     "slug": "korg-instruments",         "verdict": "FULL", "category": "interests/music/brands",        "reason": "Major synthesizer / keyboard brand; Minilogue mentioned"},
+    {"term": "In The Mix",               "slug": "in-the-mix",               "verdict": "STUB", "category": "interests/music/resources",     "reason": "YouTube music production tutorial channel"},
+    {"term": "Counterpoint",             "slug": "counterpoint",             "verdict": "STUB", "category": "interests/music/concepts",      "reason": "Compositional technique; multiple simultaneous melody lines"},
+
+    // ── ELECTRONICS ──────────────────────────────────────────────────────
+    {"term": "ESP32",                    "slug": "esp32",                    "verdict": "FULL", "category": "interests/electronics/components", "reason": "WiFi/BT microcontroller; hugely popular in IoT; cheaper than Arduino"},
+    {"term": "LTspice",                  "slug": "ltspice",                  "verdict": "FULL", "category": "interests/electronics/tools",   "reason": "Free circuit simulation software; standard for hobbyists"},
+    {"term": "KiCad",                    "slug": "kicad",                    "verdict": "FULL", "category": "interests/electronics/tools",   "reason": "Free PCB design software; professional quality; mentioned in tools"},
+    {"term": "Oscilloscope",             "slug": "oscilloscope",             "verdict": "FULL", "category": "interests/electronics/tools",   "reason": "Essential measurement instrument; visualizes electrical signals"},
+    {"term": "JLCPCB",                   "slug": "jlcpcb",                   "verdict": "FULL", "category": "interests/electronics/services","reason": "Cheap PCB fabrication service; go-to for hobbyists"},
+    {"term": "Embedded Systems",         "slug": "embedded-systems",         "verdict": "FULL", "category": "interests/electronics/concepts","reason": "Computers built into devices; connects Arduino/ESP32 to real-world applications"},
+    {"term": "Signal Processing",        "slug": "signal-processing",        "verdict": "FULL", "category": "interests/electronics/concepts","reason": "Audio signals, filtering, amplification — bridges electronics + music"},
+    {"term": "Soldering",                "slug": "soldering",                "verdict": "FULL", "category": "interests/electronics/techniques","reason": "Core physical skill in electronics; how to join components"},
+    {"term": "Breadboard",               "slug": "breadboard",               "verdict": "STUB", "category": "interests/electronics/tools",  "reason": "Prototyping board for temporary circuits"},
+    {"term": "Adafruit",                 "slug": "adafruit",                 "verdict": "FULL", "category": "interests/electronics/resources","reason": "Leading electronics education company + shop; tutorials, kits"},
+    {"term": "SparkFun",                 "slug": "sparkfun",                 "verdict": "STUB", "category": "interests/electronics/resources","reason": "Electronics components retailer + educator; competitor to Adafruit"},
+    {"term": "Hackaday",                 "slug": "hackaday",                 "verdict": "STUB", "category": "interests/electronics/resources","reason": "Electronics hacking community blog; project inspiration"},
+
+    // ── SCIENCE ───────────────────────────────────────────────────────────
+    {"term": "Synthetic Biology",        "slug": "synthetic-biology",        "verdict": "FULL", "category": "interests/science/concepts",   "reason": "Engineering biology; CRISPR applications; mentioned in science concepts"},
+    {"term": "Gene Editing",             "slug": "gene-editing",             "verdict": "FULL", "category": "interests/science/concepts",   "reason": "CRISPR and beyond; huge medical implications"},
+    {"term": "James Webb Space Telescope","slug": "james-webb-space-telescope","verdict": "FULL","category": "interests/science/concepts",  "reason": "JWST — most powerful telescope ever; major 2022+ astronomy news"},
+    {"term": "Particle Physics",         "slug": "particle-physics",         "verdict": "FULL", "category": "interests/science/concepts",   "reason": "Standard Model, Higgs boson, LHC — frontier of physics"},
+    {"term": "String Theory",            "slug": "string-theory",            "verdict": "FULL", "category": "interests/science/concepts",   "reason": "Candidate theory of everything; popular science topic"},
+    {"term": "Neuroscience",             "slug": "neuroscience",             "verdict": "FULL", "category": "interests/science/concepts",   "reason": "Brain science; connects to AI (neural networks)"},
+
+    // ── AI TOOLS ──────────────────────────────────────────────────────────
+    {"term": "PyTorch",                  "slug": "pytorch",                  "verdict": "FULL", "category": "interests/artificial-intelligence/tools", "reason": "Leading ML framework; used in research and production"},
+    {"term": "TensorFlow",               "slug": "tensorflow",               "verdict": "FULL", "category": "interests/artificial-intelligence/tools", "reason": "Google's ML framework; industry standard"},
+    {"term": "Hugging Face",             "slug": "hugging-face",             "verdict": "FULL", "category": "interests/artificial-intelligence/tools", "reason": "Hub for open-source AI models; essential resource for AI practitioners"},
+    {"term": "GitHub Copilot",           "slug": "github-copilot",           "verdict": "FULL", "category": "interests/artificial-intelligence/tools", "reason": "AI coding assistant; directly relevant to Conjee as engineer"},
+    {"term": "Cursor IDE",               "slug": "cursor-ide",               "verdict": "FULL", "category": "interests/artificial-intelligence/tools", "reason": "AI-first code editor; state of the art 2024-25"},
+    {"term": "RAG",                      "slug": "rag-retrieval-augmented-generation", "verdict": "FULL", "category": "interests/artificial-intelligence/concepts", "reason": "Retrieval-Augmented Generation — key technique for this wiki"},
+    {"term": "Fine-tuning",              "slug": "fine-tuning",              "verdict": "FULL", "category": "interests/artificial-intelligence/concepts", "reason": "Adapting pre-trained models; core AI technique"},
+    {"term": "Multimodal AI",            "slug": "multimodal-ai",            "verdict": "FULL", "category": "interests/artificial-intelligence/concepts", "reason": "AI that handles text + images + audio; GPT-4V, Gemini"},
+
+    // ── WATCHING TV ───────────────────────────────────────────────────────
+    {"term": "Hometown Cha-Cha-Cha",     "slug": "hometown-cha-cha-cha",     "verdict": "FULL", "category": "interests/watching-tv/shows",   "reason": "Beloved K-drama; wholesome village romance; mentioned in genres"},
+    {"term": "A Dream of Splendor",      "slug": "a-dream-of-splendor",      "verdict": "FULL", "category": "interests/watching-tv/shows",   "reason": "梦华录 — high-quality Song Dynasty C-drama; excellent for Wendy"},
+    {"term": "Love Between Fairy and Devil","slug": "love-between-fairy-and-devil","verdict": "FULL","category": "interests/watching-tv/shows","reason": "苍兰诀 — popular xianxia romance; mentioned in xianxia genre page"},
+    {"term": "Douban",                   "slug": "douban",                   "verdict": "FULL", "category": "interests/watching-tv/resources","reason": "Chinese rating site for TV/film; equivalent of IMDb for C-dramas"},
+    {"term": "MyDramaList",              "slug": "mydramalist",              "verdict": "FULL", "category": "interests/watching-tv/resources","reason": "Primary site for tracking Asian dramas; like IMDb for K/C-dramas"},
+    {"term": "Squid Game",               "slug": "squid-game",               "verdict": "FULL", "category": "interests/watching-tv/shows",   "reason": "Netflix K-drama phenomenon; global cultural moment"},
+    {"term": "Signal",                   "slug": "signal-kdrama",            "verdict": "STUB", "category": "interests/watching-tv/shows",   "reason": "Top-rated Korean crime thriller; good gateway K-drama"},
+
+    // ── PAINTING / ART ────────────────────────────────────────────────────
+    {"term": "Procreate",                "slug": "procreate-app",            "verdict": "FULL", "category": "interests/painting/tools",      "reason": "iPad painting app; best digital art tool for children and pros"},
+    {"term": "Winsor & Newton",          "slug": "winsor-newton",            "verdict": "FULL", "category": "interests/painting/brands",     "reason": "Leading watercolor/acrylic brand; mentioned in materials guide"},
+    {"term": "Ghibli",                   "slug": "studio-ghibli",            "verdict": "FULL", "category": "interests/painting/studios",    "reason": "Studio Ghibli — Miyazaki's studio; My Neighbor Totoro, Spirited Away; connects to Joey's animation interest"},
+    {"term": "Concept Art",              "slug": "concept-art-career",       "verdict": "FULL", "category": "interests/painting/careers",    "reason": "Game/film concept art as a career path; relevant for Joey's gaming + painting interests"},
+    {"term": "Feng Zhu",                 "slug": "feng-zhu",                 "verdict": "FULL", "category": "interests/painting/figures",    "reason": "FZD School of Design; best YouTube concept art education for aspiring game artists"},
+
+    // ── LEGO ─────────────────────────────────────────────────────────────
+    {"term": "Brickset",                 "slug": "brickset",                 "verdict": "FULL", "category": "interests/lego/resources",      "reason": "Definitive Lego set database; pricing, availability, reviews"},
+    {"term": "Lego Ideas",               "slug": "lego-ideas",               "verdict": "FULL", "category": "interests/lego/programs",       "reason": "Fan design submission program; community designs become real sets"},
+    {"term": "Scratch Programming",      "slug": "scratch-programming",      "verdict": "FULL", "category": "interests/lego/concepts",       "reason": "MIT's visual programming language; used in Mindstorms/Spike; Joey's entry to coding"},
+
+    // ── TECHNOLOGY ────────────────────────────────────────────────────────
+    {"term": "TypeScript",               "slug": "typescript",               "verdict": "FULL", "category": "interests/technology/concepts", "reason": "Typed JavaScript; standard in modern frontend development — Conjee's daily work"},
+    {"term": "React",                    "slug": "react",                    "verdict": "FULL", "category": "interests/technology/concepts", "reason": "Facebook's UI framework; likely Conjee's primary tool as frontend engineer"},
+    {"term": "Node.js",                  "slug": "nodejs",                   "verdict": "FULL", "category": "interests/technology/concepts", "reason": "Server-side JavaScript; full-stack foundation"},
+    {"term": "GraphQL",                  "slug": "graphql",                  "verdict": "FULL", "category": "interests/technology/concepts", "reason": "API query language; used in modern web apps"},
+    {"term": "Kubernetes",               "slug": "kubernetes",               "verdict": "FULL", "category": "interests/technology/concepts", "reason": "Container orchestration; mentioned in containerization page"},
+    {"term": "WebAssembly",              "slug": "webassembly",              "verdict": "STUB", "category": "interests/technology/concepts", "reason": "Run non-JS code in browser; frontier web technology"},
+    {"term": "Progressive Web Apps",     "slug": "progressive-web-apps",     "verdict": "STUB", "category": "interests/technology/concepts", "reason": "Web apps that behave like native apps; mobile strategy"},
+    {"term": "AWS",                      "slug": "amazon-web-services",      "verdict": "FULL", "category": "interests/technology/companies","reason": "Amazon Web Services; dominant cloud platform; foundational tech context"},
+    {"term": "Core Web Vitals",          "slug": "core-web-vitals",          "verdict": "FULL", "category": "interests/technology/concepts", "reason": "Google's performance metrics for web pages; relevant for frontend engineer Conjee"}
+  ]
+}

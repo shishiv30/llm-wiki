@@ -1,0 +1,543 @@
+[{
+  "team_id": 776,
+  "team_name": "Denmark",
+  "lineup": [{
+    "player_id": 3027,
+    "player_name": "Mathias Jattah-Njie Jørgensen",
+    "player_nickname": "Zanka",
+    "jersey_number": 13,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": []
+  }, {
+    "player_id": 3043,
+    "player_name": "Christian Dannemann Eriksen",
+    "player_nickname": "Christian Eriksen",
+    "jersey_number": 10,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 20,
+      "position": "Left Attacking Midfield",
+      "from": "00:00",
+      "to": "72:41",
+      "from_period": 1,
+      "to_period": 2,
+      "start_reason": "Starting XI",
+      "end_reason": "Substitution"
+    }]
+  }, {
+    "player_id": 3570,
+    "player_name": "Pierre-Emile Højbjerg",
+    "player_nickname": null,
+    "jersey_number": 23,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 8,
+      "position": "Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3571,
+    "player_name": "Simon Kjær",
+    "player_nickname": null,
+    "jersey_number": 12,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 1,
+      "position": "Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3600,
+    "player_name": "Jonas Lössl",
+    "player_nickname": null,
+    "jersey_number": 1,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 0,
+      "position": "Goalkeeper",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3601,
+    "player_name": "Morten Duncan Rasmussen",
+    "player_nickname": "Morten Duncan",
+    "jersey_number": 20,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 3,
+      "position": "Right Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3605,
+    "player_name": "Rasmus Ankersen",
+    "player_nickname": null,
+    "jersey_number": 6,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 4,
+      "position": "Left Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3612,
+    "player_name": "Jannik Vestergaard",
+    "player_nickname": null,
+    "jersey_number": 3,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 1,
+      "position": "Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3675,
+    "player_name": "Mathias Zanka Jørgensen",
+    "player_nickname": null,
+    "jersey_number": 4,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 7,
+      "position": "Left Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3855,
+    "player_name": "Andreas Christensen",
+    "player_nickname": null,
+    "jersey_number": 16,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 9,
+      "position": "Right Defensive Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 5503,
+    "player_name": "Kasper Schmeichel",
+    "player_nickname": "Kasper Schmeichel",
+    "jersey_number": 1,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": []
+  }, {
+    "player_id": 5916,
+    "player_name": "Jens Stryger Larsen",
+    "player_nickname": null,
+    "jersey_number": 14,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [{
+      "card_type": "Yellow Card",
+      "period": 2,
+      "time": "78:19"
+    }],
+    "positions": []
+  }, {
+    "player_id": 6370,
+    "player_name": "Robert Skov",
+    "player_nickname": null,
+    "jersey_number": 19,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 20,
+      "position": "Left Attacking Midfield",
+      "from": "72:41",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution",
+      "end_reason": "Final Whistle"
+    }]
+  }, {
+    "player_id": 6371,
+    "player_name": "Yussuf Poulsen",
+    "player_nickname": null,
+    "jersey_number": 9,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 23,
+      "position": "Striker",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }]
+}, {
+  "team_id": 945,
+  "team_name": "Peru",
+  "lineup": [{
+    "player_id": 3018,
+    "player_name": "Claudio Alejandro Bravo Muñoz",
+    "player_nickname": "Claudio Bravo",
+    "jersey_number": 1,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 0,
+      "position": "Goalkeeper",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3019,
+    "player_name": "Alexis Alejandro Sánchez Sánchez",
+    "player_nickname": "Alexis Sánchez",
+    "jersey_number": 7,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [{
+      "card_type": "Yellow Card",
+      "period": 2,
+      "time": "50:25"
+    }],
+    "positions": [{
+      "position_id": 21,
+      "position": "Left Wing",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3020,
+    "player_name": "Arturo Erasmo Vidal Pardo",
+    "player_nickname": "Arturo Vidal",
+    "jersey_number": 8,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 8,
+      "position": "Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3026,
+    "player_name": "Mauricio Isla Isla",
+    "player_nickname": "Mauricio Isla",
+    "jersey_number": 4,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 3,
+      "position": "Right Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3028,
+    "player_name": "Alfredo Ramús Ramírez",
+    "player_nickname": "Alfredo Ramús",
+    "jersey_number": 11,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 23,
+      "position": "Striker",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3029,
+    "player_name": "Carlos Alberto Carmona Herrera",
+    "player_nickname": "Carlos Carmona",
+    "jersey_number": 15,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 8,
+      "position": "Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3031,
+    "player_name": "Enrique Rafael Rojas Rodríguez",
+    "player_nickname": "Enrique Rojas",
+    "jersey_number": 2,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 4,
+      "position": "Left Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3032,
+    "player_name": "Gary Medel Soto",
+    "player_nickname": "Gary Medel",
+    "jersey_number": 13,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 1,
+      "position": "Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3033,
+    "player_name": "Gonzalo Jara González",
+    "player_nickname": "Gonzalo Jara",
+    "jersey_number": 3,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 1,
+      "position": "Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3034,
+    "player_name": "Rodrigo David Millar Olivares",
+    "player_nickname": "Rodrigo Millar",
+    "jersey_number": 6,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 8,
+      "position": "Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 3036,
+    "player_name": "Marcelo Antonio Díaz Ferreyra",
+    "player_nickname": "Marcelo Díaz",
+    "jersey_number": 12,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 7,
+      "position": "Left Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 5503,
+    "player_name": "Kasper Schmeichel",
+    "player_nickname": "Kasper Schmeichel",
+    "jersey_number": 1,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": []
+  }, {
+    "player_id": 5916,
+    "player_name": "Jens Stryger Larsen",
+    "player_nickname": null,
+    "jersey_number": 14,
+    "country": {
+      "id": 61,
+      "name": "Denmark"
+    },
+    "cards": [],
+    "positions": []
+  }, {
+    "player_id": 5919,
+    "player_name": "Eduardo Antonio Vargas Rojas",
+    "player_nickname": "Eduardo Vargas",
+    "jersey_number": 10,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": [{
+      "position_id": 23,
+      "position": "Striker",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": null
+    }]
+  }, {
+    "player_id": 5920,
+    "player_name": "Lucas Pratto",
+    "player_nickname": null,
+    "jersey_number": 14,
+    "country": {
+      "id": 50,
+      "name": "Chile"
+    },
+    "cards": [],
+    "positions": []
+  }]
+}]

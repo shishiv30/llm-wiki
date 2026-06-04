@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-05-10T04:26:34.395Z",
+  "sources": {
+    "season202526": "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League",
+    "season202425": "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League",
+    "knockoutPhase2526": "2025–26 UEFA Champions League knockout phase",
+    "knockoutPhase2425": "2024–25 UEFA Champions League knockout phase",
+    "final2526": "2026 UEFA Champions League final",
+    "final2425": "2025 UEFA Champions League final"
+  },
+  "parseNotes": "Fetched knockout 2025–26 UEFA Champions League knockout phase; Fetched final 2026 UEFA Champions League final; Fetched knockout 2024–25 UEFA Champions League knockout phase; Fetched final 2025 UEFA Champions League final",
+  "season202526": {
+    "England": {
+      "r16": 6,
+      "qf": 2,
+      "sf": 1,
+      "finalists": 1,
+      "champion": 0
+    },
+    "Spain": {
+      "r16": 3,
+      "qf": 3,
+      "sf": 1,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Germany": {
+      "r16": 2,
+      "qf": 1,
+      "sf": 1,
+      "finalists": 0,
+      "champion": 0
+    },
+    "France": {
+      "r16": 1,
+      "qf": 1,
+      "sf": 1,
+      "finalists": 1,
+      "champion": 0
+    },
+    "Italy": {
+      "r16": 1,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Portugal": {
+      "r16": 1,
+      "qf": 1,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Belgium": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Netherlands": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Norway": {
+      "r16": 1,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Croatia": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Argentina": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Brazil": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    }
+  },
+  "season202425": {
+    "England": {
+      "r16": 3,
+      "qf": 2,
+      "sf": 1,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Spain": {
+      "r16": 3,
+      "qf": 2,
+      "sf": 1,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Germany": {
+      "r16": 3,
+      "qf": 2,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "France": {
+      "r16": 2,
+      "qf": 1,
+      "sf": 1,
+      "finalists": 1,
+      "champion": 1
+    },
+    "Italy": {
+      "r16": 1,
+      "qf": 1,
+      "sf": 1,
+      "finalists": 1,
+      "champion": 0
+    },
+    "Portugal": {
+      "r16": 1,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Belgium": {
+      "r16": 1,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Netherlands": {
+      "r16": 2,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Norway": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Croatia": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Argentina": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    },
+    "Brazil": {
+      "r16": 0,
+      "qf": 0,
+      "sf": 0,
+      "finalists": 0,
+      "champion": 0
+    }
+  },
+  "knockoutClubs202526": [
+    "Arsenal F.C.",
+    "Atalanta BC",
+    "Atlético Madrid",
+    "Bayer 04 Leverkusen",
+    "Chelsea F.C.",
+    "FC Barcelona",
+    "FC Bayern Munich",
+    "FK Bodø/Glimt",
+    "Galatasaray S.K. (football)",
+    "Liverpool F.C.",
+    "Manchester City F.C.",
+    "Newcastle United F.C.",
+    "Paris Saint-Germain FC",
+    "Real Madrid CF",
+    "Sporting CP",
+    "Tottenham Hotspur F.C."
+  ],
+  "knockoutClubs202425": [
+    "Arsenal F.C.",
+    "Aston Villa F.C.",
+    "Atlético Madrid",
+    "Bayer 04 Leverkusen",
+    "Borussia Dortmund",
+    "Club Brugge KV",
+    "FC Barcelona",
+    "FC Bayern Munich",
+    "Feyenoord",
+    "Inter Milan",
+    "Lille OSC",
+    "Liverpool F.C.",
+    "Paris Saint-Germain FC",
+    "PSV Eindhoven",
+    "Real Madrid CF",
+    "S.L. Benfica"
+  ]
+}

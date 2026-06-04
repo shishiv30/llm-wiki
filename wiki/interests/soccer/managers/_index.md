@@ -1,0 +1,221 @@
+---
+type: knowledge
+created: 2026-05-02
+updated: 2026-05-02
+sources: 1
+tags: [soccer, data, index]
+---
+
+# Soccer data tables
+
+Auto-generated pages live in **[`tournaments/`](tournaments/)**: `world-cup-{year}.md`, `uefa-euro-{year}.md`, and `{league}-{season}.md` for the top five leagues. Leagues + WC 2018: `data/matches.ndjson`. Older World Cups: `build_world_cup_supplement.py`. UEFA Euros (2020 / 2024 / 2028): `build_euro_supplement.py`. Re-run:
+
+```bash
+cd soccer-data-pipeline
+python3 scripts/build_world_cup_supplement.py   # optional: openfootball worldcup.json
+python3 scripts/build_euro_supplement.py      # optional: openfootball euro.json
+python3 scripts/generate_wiki_tables.py
+```
+
+## Leagues
+
+### Bundesliga
+
+- [Bundesliga 1993/94](tournaments/bundesliga-1993-94.md)
+- [Bundesliga 1994/95](tournaments/bundesliga-1994-95.md)
+- [Bundesliga 1995/96](tournaments/bundesliga-1995-96.md)
+- [Bundesliga 1996/97](tournaments/bundesliga-1996-97.md)
+- [Bundesliga 1997/98](tournaments/bundesliga-1997-98.md)
+- [Bundesliga 1998/99](tournaments/bundesliga-1998-99.md)
+- [Bundesliga 1999/00](tournaments/bundesliga-1999-00.md)
+- [Bundesliga 2000/01](tournaments/bundesliga-2000-01.md)
+- [Bundesliga 2001/02](tournaments/bundesliga-2001-02.md)
+- [Bundesliga 2002/03](tournaments/bundesliga-2002-03.md)
+- [Bundesliga 2003/04](tournaments/bundesliga-2003-04.md)
+- [Bundesliga 2004/05](tournaments/bundesliga-2004-05.md)
+- [Bundesliga 2005/06](tournaments/bundesliga-2005-06.md)
+- [Bundesliga 2006/07](tournaments/bundesliga-2006-07.md)
+- [Bundesliga 2007/08](tournaments/bundesliga-2007-08.md)
+- [Bundesliga 2008/09](tournaments/bundesliga-2008-09.md)
+- [Bundesliga 2009/10](tournaments/bundesliga-2009-10.md)
+- [Bundesliga 2010/11](tournaments/bundesliga-2010-11.md)
+- [Bundesliga 2011/12](tournaments/bundesliga-2011-12.md)
+- [Bundesliga 2012/13](tournaments/bundesliga-2012-13.md)
+- [Bundesliga 2013/14](tournaments/bundesliga-2013-14.md)
+- [Bundesliga 2014/15](tournaments/bundesliga-2014-15.md)
+- [Bundesliga 2015/16](tournaments/bundesliga-2015-16.md)
+- [Bundesliga 2016/17](tournaments/bundesliga-2016-17.md)
+- [Bundesliga 2017/18](tournaments/bundesliga-2017-18.md)
+- [Bundesliga 2018/19](tournaments/bundesliga-2018-19.md)
+- [Bundesliga 2019/20](tournaments/bundesliga-2019-20.md)
+- [Bundesliga 2020/21](tournaments/bundesliga-2020-21.md)
+- [Bundesliga 2021/22](tournaments/bundesliga-2021-22.md)
+- [Bundesliga 2022/23](tournaments/bundesliga-2022-23.md)
+- [Bundesliga 2023/24](tournaments/bundesliga-2023-24.md)
+- [Bundesliga 2024/25](tournaments/bundesliga-2024-25.md)
+- [Bundesliga 2025/26](tournaments/bundesliga-2025-26.md)
+
+### La Liga
+
+- [La Liga 1993/94](tournaments/la-liga-1993-94.md)
+- [La Liga 1994/95](tournaments/la-liga-1994-95.md)
+- [La Liga 1995/96](tournaments/la-liga-1995-96.md)
+- [La Liga 1996/97](tournaments/la-liga-1996-97.md)
+- [La Liga 1997/98](tournaments/la-liga-1997-98.md)
+- [La Liga 1998/99](tournaments/la-liga-1998-99.md)
+- [La Liga 1999/00](tournaments/la-liga-1999-00.md)
+- [La Liga 2000/01](tournaments/la-liga-2000-01.md)
+- [La Liga 2001/02](tournaments/la-liga-2001-02.md)
+- [La Liga 2002/03](tournaments/la-liga-2002-03.md)
+- [La Liga 2003/04](tournaments/la-liga-2003-04.md)
+- [La Liga 2004/05](tournaments/la-liga-2004-05.md)
+- [La Liga 2005/06](tournaments/la-liga-2005-06.md)
+- [La Liga 2006/07](tournaments/la-liga-2006-07.md)
+- [La Liga 2007/08](tournaments/la-liga-2007-08.md)
+- [La Liga 2008/09](tournaments/la-liga-2008-09.md)
+- [La Liga 2009/10](tournaments/la-liga-2009-10.md)
+- [La Liga 2010/11](tournaments/la-liga-2010-11.md)
+- [La Liga 2011/12](tournaments/la-liga-2011-12.md)
+- [La Liga 2012/13](tournaments/la-liga-2012-13.md)
+- [La Liga 2013/14](tournaments/la-liga-2013-14.md)
+- [La Liga 2014/15](tournaments/la-liga-2014-15.md)
+- [La Liga 2015/16](tournaments/la-liga-2015-16.md)
+- [La Liga 2016/17](tournaments/la-liga-2016-17.md)
+- [La Liga 2017/18](tournaments/la-liga-2017-18.md)
+- [La Liga 2018/19](tournaments/la-liga-2018-19.md)
+- [La Liga 2019/20](tournaments/la-liga-2019-20.md)
+- [La Liga 2020/21](tournaments/la-liga-2020-21.md)
+- [La Liga 2021/22](tournaments/la-liga-2021-22.md)
+- [La Liga 2022/23](tournaments/la-liga-2022-23.md)
+- [La Liga 2023/24](tournaments/la-liga-2023-24.md)
+- [La Liga 2024/25](tournaments/la-liga-2024-25.md)
+- [La Liga 2025/26](tournaments/la-liga-2025-26.md)
+
+### Ligue 1
+
+- [Ligue 1 1993/94](tournaments/ligue-1-1993-94.md)
+- [Ligue 1 1994/95](tournaments/ligue-1-1994-95.md)
+- [Ligue 1 1995/96](tournaments/ligue-1-1995-96.md)
+- [Ligue 1 1996/97](tournaments/ligue-1-1996-97.md)
+- [Ligue 1 1997/98](tournaments/ligue-1-1997-98.md)
+- [Ligue 1 1998/99](tournaments/ligue-1-1998-99.md)
+- [Ligue 1 1999/00](tournaments/ligue-1-1999-00.md)
+- [Ligue 1 2000/01](tournaments/ligue-1-2000-01.md)
+- [Ligue 1 2001/02](tournaments/ligue-1-2001-02.md)
+- [Ligue 1 2002/03](tournaments/ligue-1-2002-03.md)
+- [Ligue 1 2003/04](tournaments/ligue-1-2003-04.md)
+- [Ligue 1 2004/05](tournaments/ligue-1-2004-05.md)
+- [Ligue 1 2005/06](tournaments/ligue-1-2005-06.md)
+- [Ligue 1 2006/07](tournaments/ligue-1-2006-07.md)
+- [Ligue 1 2007/08](tournaments/ligue-1-2007-08.md)
+- [Ligue 1 2008/09](tournaments/ligue-1-2008-09.md)
+- [Ligue 1 2009/10](tournaments/ligue-1-2009-10.md)
+- [Ligue 1 2010/11](tournaments/ligue-1-2010-11.md)
+- [Ligue 1 2011/12](tournaments/ligue-1-2011-12.md)
+- [Ligue 1 2012/13](tournaments/ligue-1-2012-13.md)
+- [Ligue 1 2013/14](tournaments/ligue-1-2013-14.md)
+- [Ligue 1 2014/15](tournaments/ligue-1-2014-15.md)
+- [Ligue 1 2015/16](tournaments/ligue-1-2015-16.md)
+- [Ligue 1 2016/17](tournaments/ligue-1-2016-17.md)
+- [Ligue 1 2017/18](tournaments/ligue-1-2017-18.md)
+- [Ligue 1 2018/19](tournaments/ligue-1-2018-19.md)
+- [Ligue 1 2019/20](tournaments/ligue-1-2019-20.md)
+- [Ligue 1 2020/21](tournaments/ligue-1-2020-21.md)
+- [Ligue 1 2021/22](tournaments/ligue-1-2021-22.md)
+- [Ligue 1 2022/23](tournaments/ligue-1-2022-23.md)
+- [Ligue 1 2023/24](tournaments/ligue-1-2023-24.md)
+- [Ligue 1 2024/25](tournaments/ligue-1-2024-25.md)
+- [Ligue 1 2025/26](tournaments/ligue-1-2025-26.md)
+
+### Premier League
+
+- [Premier League 1993/94](tournaments/premier-league-1993-94.md)
+- [Premier League 1994/95](tournaments/premier-league-1994-95.md)
+- [Premier League 1995/96](tournaments/premier-league-1995-96.md)
+- [Premier League 1996/97](tournaments/premier-league-1996-97.md)
+- [Premier League 1997/98](tournaments/premier-league-1997-98.md)
+- [Premier League 1998/99](tournaments/premier-league-1998-99.md)
+- [Premier League 1999/00](tournaments/premier-league-1999-00.md)
+- [Premier League 2000/01](tournaments/premier-league-2000-01.md)
+- [Premier League 2001/02](tournaments/premier-league-2001-02.md)
+- [Premier League 2002/03](tournaments/premier-league-2002-03.md)
+- [Premier League 2003/04](tournaments/premier-league-2003-04.md)
+- [Premier League 2004/05](tournaments/premier-league-2004-05.md)
+- [Premier League 2005/06](tournaments/premier-league-2005-06.md)
+- [Premier League 2006/07](tournaments/premier-league-2006-07.md)
+- [Premier League 2007/08](tournaments/premier-league-2007-08.md)
+- [Premier League 2008/09](tournaments/premier-league-2008-09.md)
+- [Premier League 2009/10](tournaments/premier-league-2009-10.md)
+- [Premier League 2010/11](tournaments/premier-league-2010-11.md)
+- [Premier League 2011/12](tournaments/premier-league-2011-12.md)
+- [Premier League 2012/13](tournaments/premier-league-2012-13.md)
+- [Premier League 2013/14](tournaments/premier-league-2013-14.md)
+- [Premier League 2014/15](tournaments/premier-league-2014-15.md)
+- [Premier League 2015/16](tournaments/premier-league-2015-16.md)
+- [Premier League 2016/17](tournaments/premier-league-2016-17.md)
+- [Premier League 2017/18](tournaments/premier-league-2017-18.md)
+- [Premier League 2018/19](tournaments/premier-league-2018-19.md)
+- [Premier League 2019/20](tournaments/premier-league-2019-20.md)
+- [Premier League 2020/21](tournaments/premier-league-2020-21.md)
+- [Premier League 2021/22](tournaments/premier-league-2021-22.md)
+- [Premier League 2022/23](tournaments/premier-league-2022-23.md)
+- [Premier League 2023/24](tournaments/premier-league-2023-24.md)
+- [Premier League 2024/25](tournaments/premier-league-2024-25.md)
+- [Premier League 2025/26](tournaments/premier-league-2025-26.md)
+
+### Serie A
+
+- [Serie A 1993/94](tournaments/serie-a-1993-94.md)
+- [Serie A 1994/95](tournaments/serie-a-1994-95.md)
+- [Serie A 1995/96](tournaments/serie-a-1995-96.md)
+- [Serie A 1996/97](tournaments/serie-a-1996-97.md)
+- [Serie A 1997/98](tournaments/serie-a-1997-98.md)
+- [Serie A 1998/99](tournaments/serie-a-1998-99.md)
+- [Serie A 1999/00](tournaments/serie-a-1999-00.md)
+- [Serie A 2000/01](tournaments/serie-a-2000-01.md)
+- [Serie A 2001/02](tournaments/serie-a-2001-02.md)
+- [Serie A 2002/03](tournaments/serie-a-2002-03.md)
+- [Serie A 2003/04](tournaments/serie-a-2003-04.md)
+- [Serie A 2004/05](tournaments/serie-a-2004-05.md)
+- [Serie A 2005/06](tournaments/serie-a-2005-06.md)
+- [Serie A 2006/07](tournaments/serie-a-2006-07.md)
+- [Serie A 2007/08](tournaments/serie-a-2007-08.md)
+- [Serie A 2008/09](tournaments/serie-a-2008-09.md)
+- [Serie A 2009/10](tournaments/serie-a-2009-10.md)
+- [Serie A 2010/11](tournaments/serie-a-2010-11.md)
+- [Serie A 2011/12](tournaments/serie-a-2011-12.md)
+- [Serie A 2012/13](tournaments/serie-a-2012-13.md)
+- [Serie A 2013/14](tournaments/serie-a-2013-14.md)
+- [Serie A 2014/15](tournaments/serie-a-2014-15.md)
+- [Serie A 2015/16](tournaments/serie-a-2015-16.md)
+- [Serie A 2016/17](tournaments/serie-a-2016-17.md)
+- [Serie A 2017/18](tournaments/serie-a-2017-18.md)
+- [Serie A 2018/19](tournaments/serie-a-2018-19.md)
+- [Serie A 2019/20](tournaments/serie-a-2019-20.md)
+- [Serie A 2020/21](tournaments/serie-a-2020-21.md)
+- [Serie A 2021/22](tournaments/serie-a-2021-22.md)
+- [Serie A 2022/23](tournaments/serie-a-2022-23.md)
+- [Serie A 2023/24](tournaments/serie-a-2023-24.md)
+- [Serie A 2024/25](tournaments/serie-a-2024-25.md)
+- [Serie A 2025/26](tournaments/serie-a-2025-26.md)
+
+## International tournaments
+
+### FIFA World Cup
+
+- [FIFA World Cup (1990)](tournaments/world-cup-1990.md)
+- [FIFA World Cup (1994)](tournaments/world-cup-1994.md)
+- [FIFA World Cup (1998)](tournaments/world-cup-1998.md)
+- [FIFA World Cup (2002)](tournaments/world-cup-2002.md)
+- [FIFA World Cup (2006)](tournaments/world-cup-2006.md)
+- [FIFA World Cup (2010)](tournaments/world-cup-2010.md)
+- [FIFA World Cup (2014)](tournaments/world-cup-2014.md)
+- [FIFA World Cup (2018)](tournaments/world-cup-2018.md)
+- [FIFA World Cup (2022)](tournaments/world-cup-2022.md)
+- [FIFA World Cup (2026)](tournaments/world-cup-2026.md)
+
+### UEFA European Championship
+
+- [UEFA European Championship (2020)](tournaments/uefa-euro-2020.md)
+- [UEFA European Championship (2024)](tournaments/uefa-euro-2024.md)
+- [UEFA European Championship (2028)](tournaments/uefa-euro-2028.md)

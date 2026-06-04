@@ -1,0 +1,5998 @@
+{
+  "Argentina": {
+    "wikipediaPage": "Argentina_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 31,
+    "players": [
+      {
+        "wikiSlug": "Juan_Musso",
+        "playerName": "Juan Musso",
+        "pos": "GK",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ger%C3%B3nimo_Rulli",
+        "playerName": "Gerónimo Rulli",
+        "pos": "GK",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Marseille",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Emiliano_Mart%C3%ADnez",
+        "playerName": "Emiliano Martínez",
+        "pos": "GK",
+        "caps": 59,
+        "intlGoals": 0,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lucas_Mart%C3%ADnez_Quarta",
+        "playerName": "Lucas Martínez Quarta",
+        "pos": "DEF",
+        "caps": 16,
+        "intlGoals": 0,
+        "club": "River Plate",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicol%C3%A1s_Tagliafico",
+        "playerName": "Nicolás Tagliafico",
+        "pos": "DEF",
+        "caps": 75,
+        "intlGoals": 1,
+        "club": "Lyon",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Agust%C3%ADn_Giay",
+        "playerName": "Agustín Giay",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Palmeiras",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marcos_Acu%C3%B1a",
+        "playerName": "Marcos Acuña",
+        "pos": "DEF",
+        "caps": 62,
+        "intlGoals": 0,
+        "club": "River Plate",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Cristian_Romero",
+        "playerName": "Cristian Romero",
+        "pos": "DEF",
+        "caps": 49,
+        "intlGoals": 3,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicol%C3%A1s_Otamendi",
+        "playerName": "Nicolás Otamendi",
+        "pos": "DEF",
+        "caps": 130,
+        "intlGoals": 8,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nahuel_Molina",
+        "playerName": "Nahuel Molina",
+        "pos": "DEF",
+        "caps": 58,
+        "intlGoals": 1,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Leandro_Paredes",
+        "playerName": "Leandro Paredes",
+        "pos": "MF",
+        "caps": 77,
+        "intlGoals": 5,
+        "club": "Boca Juniors",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Valent%C3%ADn_Barco",
+        "playerName": "Valentín Barco",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 1,
+        "club": "Strasbourg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rodrigo_De_Paul",
+        "playerName": "Rodrigo De Paul",
+        "pos": "MF",
+        "caps": 85,
+        "intlGoals": 2,
+        "club": "Inter Miami",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Thiago_Almada",
+        "playerName": "Thiago Almada",
+        "pos": "MF",
+        "caps": 14,
+        "intlGoals": 4,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Exequiel_Palacios",
+        "playerName": "Exequiel Palacios",
+        "pos": "MF",
+        "caps": 38,
+        "intlGoals": 0,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "M%C3%A1ximo_Perrone",
+        "playerName": "Máximo Perrone",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Como",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Giuliano_Simeone",
+        "playerName": "Giuliano Simeone",
+        "pos": "MF",
+        "caps": 11,
+        "intlGoals": 1,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nico_Paz",
+        "playerName": "Nico Paz",
+        "pos": "MF",
+        "caps": 8,
+        "intlGoals": 1,
+        "club": "Como",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alexis_Mac_Allister",
+        "playerName": "Alexis Mac Allister",
+        "pos": "MF",
+        "caps": 44,
+        "intlGoals": 6,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Enzo_Fern%C3%A1ndez",
+        "playerName": "Enzo Fernández",
+        "pos": "MF",
+        "caps": 40,
+        "intlGoals": 6,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Juli%C3%A1n_Alvarez",
+        "playerName": "Julián Alvarez",
+        "pos": "FW",
+        "caps": 51,
+        "intlGoals": 14,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lionel_Messi",
+        "playerName": "Lionel Messi",
+        "pos": "FW",
+        "caps": 198,
+        "intlGoals": 116,
+        "club": "Inter Miami",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicol%C3%A1s_Gonz%C3%A1lez_(footballer,_born_1998)",
+        "playerName": "Nicolás González",
+        "pos": "FW",
+        "caps": 50,
+        "intlGoals": 6,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jos%C3%A9_Manuel_L%C3%B3pez_(footballer)",
+        "playerName": "José Manuel López",
+        "pos": "FW",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Palmeiras",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Franco_Mastantuono",
+        "playerName": "Franco Mastantuono",
+        "pos": "FW",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gianluca_Prestianni",
+        "playerName": "Gianluca Prestianni",
+        "pos": "FW",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gonzalo_Montiel",
+        "playerName": "Gonzalo Montiel",
+        "pos": "DEF",
+        "caps": 38,
+        "intlGoals": 2,
+        "club": "River Plate",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Juan_Foyth",
+        "playerName": "Juan Foyth",
+        "pos": "DEF",
+        "caps": 22,
+        "intlGoals": 0,
+        "club": "Villarreal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Giovani_Lo_Celso",
+        "playerName": "Giovani Lo Celso",
+        "pos": "MF",
+        "caps": 65,
+        "intlGoals": 4,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Lautaro_Mart%C3%ADnez",
+        "playerName": "Lautaro Martínez",
+        "pos": "FW",
+        "caps": 75,
+        "intlGoals": 36,
+        "club": "Internazionale",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "%C3%81ngel_Correa",
+        "playerName": "Ángel Correa",
+        "pos": "FW",
+        "caps": 28,
+        "intlGoals": 3,
+        "club": "UANL",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Belgium": {
+    "wikipediaPage": "Belgium_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 31,
+    "players": [
+      {
+        "wikiSlug": "Senne_Lammens",
+        "playerName": "Senne Lammens",
+        "pos": "GK",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maarten_Vandevoordt",
+        "playerName": "Maarten Vandevoordt",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "RB Leipzig",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Matz_Sels",
+        "playerName": "Matz Sels",
+        "pos": "GK",
+        "caps": 13,
+        "intlGoals": 0,
+        "club": "Nottingham Forest",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Zeno_Debast",
+        "playerName": "Zeno Debast",
+        "pos": "DEF",
+        "caps": 26,
+        "intlGoals": 1,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Arthur_Theate",
+        "playerName": "Arthur Theate",
+        "pos": "DEF",
+        "caps": 32,
+        "intlGoals": 1,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brandon_Mechele",
+        "playerName": "Brandon Mechele",
+        "pos": "DEF",
+        "caps": 7,
+        "intlGoals": 1,
+        "club": "Club Brugge",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maxim_De_Cuyper",
+        "playerName": "Maxim De Cuyper",
+        "pos": "DEF",
+        "caps": 17,
+        "intlGoals": 4,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Thomas_Meunier",
+        "playerName": "Thomas Meunier",
+        "pos": "DEF",
+        "caps": 78,
+        "intlGoals": 10,
+        "club": "Lille",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Koni_De_Winter",
+        "playerName": "Koni De Winter",
+        "pos": "DEF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joaquin_Seys",
+        "playerName": "Joaquin Seys",
+        "pos": "DEF",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Club Brugge",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nathan_Ngoy",
+        "playerName": "Nathan Ngoy",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Lille",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Timothy_Castagne",
+        "playerName": "Timothy Castagne",
+        "pos": "DEF",
+        "caps": 62,
+        "intlGoals": 2,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Axel_Witsel",
+        "playerName": "Axel Witsel",
+        "pos": "MF",
+        "caps": 136,
+        "intlGoals": 12,
+        "club": "Girona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kevin_De_Bruyne",
+        "playerName": "Kevin De Bruyne",
+        "pos": "MF",
+        "caps": 117,
+        "intlGoals": 36,
+        "club": "Napoli",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Youri_Tielemans",
+        "playerName": "Youri Tielemans",
+        "pos": "MF",
+        "caps": 83,
+        "intlGoals": 12,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Charles_De_Ketelaere",
+        "playerName": "Charles De Ketelaere",
+        "pos": "MF",
+        "caps": 28,
+        "intlGoals": 5,
+        "club": "Atalanta",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicolas_Raskin",
+        "playerName": "Nicolas Raskin",
+        "pos": "MF",
+        "caps": 11,
+        "intlGoals": 1,
+        "club": "Rangers",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Amadou_Onana",
+        "playerName": "Amadou Onana",
+        "pos": "MF",
+        "caps": 27,
+        "intlGoals": 1,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nathan_De_Cat",
+        "playerName": "Nathan De Cat",
+        "pos": "MF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Anderlecht",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lo%C3%AFs_Openda",
+        "playerName": "Loïs Openda",
+        "pos": "FW",
+        "caps": 33,
+        "intlGoals": 3,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "J%C3%A9r%C3%A9my_Doku",
+        "playerName": "Jérémy Doku",
+        "pos": "FW",
+        "caps": 41,
+        "intlGoals": 7,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dodi_Luk%C3%A9bakio",
+        "playerName": "Dodi Lukébakio",
+        "pos": "FW",
+        "caps": 29,
+        "intlGoals": 5,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lucas_Stassin",
+        "playerName": "Lucas Stassin",
+        "pos": "FW",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Saint-Étienne",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alexis_Saelemaekers",
+        "playerName": "Alexis Saelemaekers",
+        "pos": "FW",
+        "caps": 23,
+        "intlGoals": 2,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mika_Godts",
+        "playerName": "Mika Godts",
+        "pos": "FW",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Thibaut_Courtois",
+        "playerName": "Thibaut Courtois",
+        "pos": "GK",
+        "caps": 107,
+        "intlGoals": 0,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Wout_Faes",
+        "playerName": "Wout Faes",
+        "pos": "DEF",
+        "caps": 28,
+        "intlGoals": 0,
+        "club": "Monaco &#91; h &#93;",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Hans_Vanaken",
+        "playerName": "Hans Vanaken",
+        "pos": "MF",
+        "caps": 32,
+        "intlGoals": 7,
+        "club": "Club Brugge",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Romelu_Lukaku",
+        "playerName": "Romelu Lukaku",
+        "pos": "FW",
+        "caps": 124,
+        "intlGoals": 89,
+        "club": "Napoli",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Leandro_Trossard",
+        "playerName": "Leandro Trossard",
+        "pos": "FW",
+        "caps": 50,
+        "intlGoals": 11,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Michy_Batshuayi",
+        "playerName": "Michy Batshuayi",
+        "pos": "FW",
+        "caps": 55,
+        "intlGoals": 27,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Brazil": {
+    "wikipediaPage": "Brazil_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 36,
+    "players": [
+      {
+        "wikiSlug": "Hugo_Souza",
+        "playerName": "Hugo Souza",
+        "pos": "GK",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Corinthians",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Bento_(footballer)",
+        "playerName": "Bento",
+        "pos": "GK",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Al-Nassr",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ederson_(footballer,_born_1993)",
+        "playerName": "Ederson",
+        "pos": "GK",
+        "caps": 31,
+        "intlGoals": 0,
+        "club": "Fenerbahçe",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Vitor_Reis",
+        "playerName": "Vitor Reis",
+        "pos": "DEF",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Girona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marquinhos",
+        "playerName": "Marquinhos",
+        "pos": "DEF",
+        "caps": 104,
+        "intlGoals": 7,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Douglas_Santos_(footballer,_born_1994)",
+        "playerName": "Douglas Santos",
+        "pos": "DEF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Zenit Saint Petersburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Danilo_(footballer,_born_July_1991)",
+        "playerName": "Danilo Luiz",
+        "pos": "DEF",
+        "caps": 68,
+        "intlGoals": 1,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gleison_Bremer",
+        "playerName": "Bremer",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 1,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "L%C3%A9o_Pereira_(footballer,_born_1996)",
+        "playerName": "Léo Pereira",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kaiki_Bruno",
+        "playerName": "Kaiki",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Cruzeiro",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Roger_Iba%C3%B1ez",
+        "playerName": "Roger Ibañez",
+        "pos": "DEF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Al-Ahli",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Casemiro",
+        "playerName": "Casemiro",
+        "pos": "MF",
+        "caps": 84,
+        "intlGoals": 8,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Andrey_Santos",
+        "playerName": "Andrey Santos",
+        "pos": "MF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Fabinho_(footballer,_born_1993)",
+        "playerName": "Fabinho",
+        "pos": "MF",
+        "caps": 31,
+        "intlGoals": 0,
+        "club": "Al-Ittihad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Danilo_(footballer,_born_2001)",
+        "playerName": "Danilo Santos",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 1,
+        "club": "Botafogo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gabriel_Sara",
+        "playerName": "Gabriel Sara",
+        "pos": "MF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Galatasaray",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Matheus_Cunha",
+        "playerName": "Matheus Cunha",
+        "pos": "FW",
+        "caps": 21,
+        "intlGoals": 1,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "playerName": "João Pedro",
+        "pos": "FW",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Vin%C3%ADcius_J%C3%BAnior",
+        "playerName": "Vinícius Júnior",
+        "pos": "FW",
+        "caps": 47,
+        "intlGoals": 8,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Endrick_(footballer,_born_2006)",
+        "playerName": "Endrick",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 3,
+        "club": "Lyon",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luiz_Henrique_(footballer,_born_2001)",
+        "playerName": "Luiz Henrique",
+        "pos": "FW",
+        "caps": 13,
+        "intlGoals": 2,
+        "club": "Zenit Saint Petersburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Igor_Thiago",
+        "playerName": "Igor Thiago",
+        "pos": "FW",
+        "caps": 2,
+        "intlGoals": 1,
+        "club": "Brentford",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gabriel_Martinelli",
+        "playerName": "Gabriel Martinelli",
+        "pos": "FW",
+        "caps": 22,
+        "intlGoals": 4,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rayan_(footballer,_born_2006)",
+        "playerName": "Rayan",
+        "pos": "FW",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Bournemouth",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alisson_Becker",
+        "playerName": "Alisson",
+        "pos": "GK",
+        "caps": 76,
+        "intlGoals": 0,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Alex_Sandro",
+        "playerName": "Alex Sandro",
+        "pos": "DEF",
+        "caps": 43,
+        "intlGoals": 2,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Gabriel_Magalh%C3%A3es",
+        "playerName": "Gabriel Magalhães",
+        "pos": "DEF",
+        "caps": 17,
+        "intlGoals": 1,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "%C3%89der_Milit%C3%A3o",
+        "playerName": "Éder Militão",
+        "pos": "DEF",
+        "caps": 38,
+        "intlGoals": 2,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Lucas_Paquet%C3%A1",
+        "playerName": "Lucas Paquetá",
+        "pos": "MF",
+        "caps": 61,
+        "intlGoals": 12,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Bruno_Guimar%C3%A3es",
+        "playerName": "Bruno Guimarães",
+        "pos": "MF",
+        "caps": 41,
+        "intlGoals": 2,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Raphinha",
+        "playerName": "Raphinha",
+        "pos": "FW",
+        "caps": 37,
+        "intlGoals": 11,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Richarlison",
+        "playerName": "Richarlison",
+        "pos": "FW",
+        "caps": 54,
+        "intlGoals": 20,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Rodrygo",
+        "playerName": "Rodrygo",
+        "pos": "FW",
+        "caps": 37,
+        "intlGoals": 9,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Est%C3%AAv%C3%A3o_Willian",
+        "playerName": "Estêvão",
+        "pos": "FW",
+        "caps": 11,
+        "intlGoals": 5,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Antony_(footballer,_born_2000)",
+        "playerName": "Antony",
+        "pos": "FW",
+        "caps": 16,
+        "intlGoals": 2,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Neymar",
+        "playerName": "Neymar",
+        "pos": "FWD",
+        "caps": 128,
+        "intlGoals": 79,
+        "club": "Santos",
+        "age": null,
+        "squadSource": "manual_supplement"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Croatia": {
+    "wikipediaPage": "Croatia_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 31,
+    "players": [
+      {
+        "wikiSlug": "Dominik_Livakovi%C4%87",
+        "playerName": "Dominik Livaković",
+        "pos": "GK",
+        "caps": 73,
+        "intlGoals": 0,
+        "club": "Dinamo Zagreb",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ivor_Pandur",
+        "playerName": "Ivor Pandur",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Hull City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Karlo_Letica",
+        "playerName": "Karlo Letica",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Lausanne-Sport",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Josip_Stani%C5%A1i%C4%87",
+        "playerName": "Josip Stanišić",
+        "pos": "DEF",
+        "caps": 29,
+        "intlGoals": 0,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marin_Pongra%C4%8Di%C4%87",
+        "playerName": "Marin Pongračić",
+        "pos": "DEF",
+        "caps": 18,
+        "intlGoals": 0,
+        "club": "Fiorentina",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ivan_Smol%C4%8Di%C4%87",
+        "playerName": "Ivan Smolčić",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Como",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Duje_%C4%86aleta-Car",
+        "playerName": "Duje Ćaleta-Car",
+        "pos": "DEF",
+        "caps": 38,
+        "intlGoals": 1,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Josip_%C5%A0utalo",
+        "playerName": "Josip Šutalo",
+        "pos": "DEF",
+        "caps": 31,
+        "intlGoals": 0,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luka_Vu%C5%A1kovi%C4%87",
+        "playerName": "Luka Vušković",
+        "pos": "DEF",
+        "caps": 4,
+        "intlGoals": 1,
+        "club": "Hamburger SV",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Martin_Erli%C4%87",
+        "playerName": "Martin Erlić",
+        "pos": "DEF",
+        "caps": 12,
+        "intlGoals": 1,
+        "club": "Midtjylland",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lovro_Majer",
+        "playerName": "Lovro Majer",
+        "pos": "MF",
+        "caps": 38,
+        "intlGoals": 9,
+        "club": "VfL Wolfsburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nikola_Moro",
+        "playerName": "Nikola Moro",
+        "pos": "MF",
+        "caps": 9,
+        "intlGoals": 0,
+        "club": "Bologna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luka_Modri%C4%87",
+        "playerName": "Luka Modrić",
+        "pos": "MF",
+        "caps": 196,
+        "intlGoals": 28,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nikola_Vla%C5%A1i%C4%87",
+        "playerName": "Nikola Vlašić",
+        "pos": "MF",
+        "caps": 61,
+        "intlGoals": 10,
+        "club": "Torino",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mario_Pa%C5%A1ali%C4%87",
+        "playerName": "Mario Pašalić",
+        "pos": "MF",
+        "caps": 83,
+        "intlGoals": 11,
+        "club": "Atalanta",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Martin_Baturina",
+        "playerName": "Martin Baturina",
+        "pos": "MF",
+        "caps": 17,
+        "intlGoals": 1,
+        "club": "Como",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Petar_Su%C4%8Di%C4%87",
+        "playerName": "Petar Sučić",
+        "pos": "MF",
+        "caps": 15,
+        "intlGoals": 1,
+        "club": "Inter Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kristijan_Jaki%C4%87",
+        "playerName": "Kristijan Jakić",
+        "pos": "MF",
+        "caps": 16,
+        "intlGoals": 2,
+        "club": "FC Augsburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Toni_Fruk",
+        "playerName": "Toni Fruk",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 1,
+        "club": "Rijeka",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luka_Su%C4%8Di%C4%87",
+        "playerName": "Luka Sučić",
+        "pos": "MF",
+        "caps": 19,
+        "intlGoals": 1,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Andrej_Kramari%C4%87",
+        "playerName": "Andrej Kramarić",
+        "pos": "FW",
+        "caps": 114,
+        "intlGoals": 36,
+        "club": "TSG Hoffenheim",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ante_Budimir",
+        "playerName": "Ante Budimir",
+        "pos": "FW",
+        "caps": 36,
+        "intlGoals": 6,
+        "club": "Osasuna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ivan_Peri%C5%A1i%C4%87",
+        "playerName": "Ivan Perišić",
+        "pos": "FW",
+        "caps": 152,
+        "intlGoals": 38,
+        "club": "PSV Eindhoven",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Igor_Matanovi%C4%87",
+        "playerName": "Igor Matanović",
+        "pos": "FW",
+        "caps": 8,
+        "intlGoals": 2,
+        "club": "SC Freiburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marco_Pa%C5%A1ali%C4%87",
+        "playerName": "Marco Pašalić",
+        "pos": "FW",
+        "caps": 13,
+        "intlGoals": 1,
+        "club": "Orlando City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Petar_Musa",
+        "playerName": "Petar Musa",
+        "pos": "FW",
+        "caps": 10,
+        "intlGoals": 1,
+        "club": "FC Dallas",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C5%A1ko_Gvardiol",
+        "playerName": "Joško Gvardiol",
+        "pos": "DEF",
+        "caps": 46,
+        "intlGoals": 4,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Borna_Sosa",
+        "playerName": "Borna Sosa",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 2,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Josip_Juranovi%C4%87",
+        "playerName": "Josip Juranović",
+        "pos": "DEF",
+        "caps": 40,
+        "intlGoals": 0,
+        "club": "Union Berlin",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Mateo_Kova%C4%8Di%C4%87",
+        "playerName": "Mateo Kovačić",
+        "pos": "MF",
+        "caps": 111,
+        "intlGoals": 5,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Mislav_Or%C5%A1i%C4%87",
+        "playerName": "Mislav Oršić",
+        "pos": "FW",
+        "caps": 28,
+        "intlGoals": 2,
+        "club": "Pafos",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "England": {
+    "wikipediaPage": "England_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 37,
+    "players": [
+      {
+        "wikiSlug": "Jordan_Pickford",
+        "playerName": "Jordan Pickford",
+        "pos": "GK",
+        "caps": 82,
+        "intlGoals": 0,
+        "club": "Everton",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dean_Henderson",
+        "playerName": "Dean Henderson",
+        "pos": "GK",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "James_Trafford",
+        "playerName": "James Trafford",
+        "pos": "GK",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jason_Steele_(footballer)",
+        "playerName": "Jason Steele",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ezri_Konsa",
+        "playerName": "Ezri Konsa",
+        "pos": "DEF",
+        "caps": 18,
+        "intlGoals": 1,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nico_O%27Reilly",
+        "playerName": "Nico O'Reilly",
+        "pos": "DEF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marc_Gu%C3%A9hi",
+        "playerName": "Marc Guéhi",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 1,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Harry_Maguire",
+        "playerName": "Harry Maguire",
+        "pos": "DEF",
+        "caps": 66,
+        "intlGoals": 7,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ben_White_(footballer)",
+        "playerName": "Ben White",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 1,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dan_Burn",
+        "playerName": "Dan Burn",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Djed_Spence",
+        "playerName": "Djed Spence",
+        "pos": "DEF",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tino_Livramento",
+        "playerName": "Tino Livramento",
+        "pos": "DEF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lewis_Hall_(footballer)",
+        "playerName": "Lewis Hall",
+        "pos": "DEF",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Elliot_Anderson_(footballer)",
+        "playerName": "Elliot Anderson",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Nottingham Forest",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Cole_Palmer",
+        "playerName": "Cole Palmer",
+        "pos": "MF",
+        "caps": 14,
+        "intlGoals": 2,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kobbie_Mainoo",
+        "playerName": "Kobbie Mainoo",
+        "pos": "MF",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jude_Bellingham",
+        "playerName": "Jude Bellingham",
+        "pos": "MF",
+        "caps": 46,
+        "intlGoals": 6,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Morgan_Rogers",
+        "playerName": "Morgan Rogers",
+        "pos": "MF",
+        "caps": 13,
+        "intlGoals": 1,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "James_Garner_(footballer,_born_2001)",
+        "playerName": "James Garner",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Everton",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jordan_Henderson",
+        "playerName": "Jordan Henderson",
+        "pos": "MF",
+        "caps": 89,
+        "intlGoals": 3,
+        "club": "Brentford",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Phil_Foden",
+        "playerName": "Phil Foden",
+        "pos": "FW",
+        "caps": 49,
+        "intlGoals": 4,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marcus_Rashford",
+        "playerName": "Marcus Rashford",
+        "pos": "FW",
+        "caps": 70,
+        "intlGoals": 18,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Anthony_Gordon_(footballer)",
+        "playerName": "Anthony Gordon",
+        "pos": "FW",
+        "caps": 17,
+        "intlGoals": 2,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dominic_Solanke",
+        "playerName": "Dominic Solanke",
+        "pos": "FW",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Harvey_Barnes",
+        "playerName": "Harvey Barnes",
+        "pos": "FW",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jarrod_Bowen",
+        "playerName": "Jarrod Bowen",
+        "pos": "FW",
+        "caps": 22,
+        "intlGoals": 1,
+        "club": "West Ham United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Harry_Kane",
+        "playerName": "Harry Kane",
+        "pos": "FW",
+        "caps": 112,
+        "intlGoals": 78,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "John_Stones",
+        "playerName": "John Stones",
+        "pos": "DEF",
+        "caps": 87,
+        "intlGoals": 3,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Reece_James",
+        "playerName": "Reece James",
+        "pos": "DEF",
+        "caps": 22,
+        "intlGoals": 1,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Kyle_Walker",
+        "playerName": "Kyle Walker",
+        "pos": "DEF",
+        "caps": 96,
+        "intlGoals": 1,
+        "club": "Burnley",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Trent_Alexander-Arnold",
+        "playerName": "Trent Alexander-Arnold",
+        "pos": "DEF",
+        "caps": 34,
+        "intlGoals": 4,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Declan_Rice",
+        "playerName": "Declan Rice",
+        "pos": "MF",
+        "caps": 72,
+        "intlGoals": 6,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Conor_Gallagher",
+        "playerName": "Conor Gallagher",
+        "pos": "MF",
+        "caps": 22,
+        "intlGoals": 1,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Bukayo_Saka",
+        "playerName": "Bukayo Saka",
+        "pos": "FW",
+        "caps": 48,
+        "intlGoals": 14,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Dominic_Calvert-Lewin",
+        "playerName": "Dominic Calvert-Lewin",
+        "pos": "FW",
+        "caps": 12,
+        "intlGoals": 4,
+        "club": "Leeds United",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Eberechi_Eze",
+        "playerName": "Eberechi Eze",
+        "pos": "FW",
+        "caps": 16,
+        "intlGoals": 3,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Ollie_Watkins",
+        "playerName": "Ollie Watkins",
+        "pos": "FW",
+        "caps": 20,
+        "intlGoals": 6,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "France": {
+    "wikipediaPage": "France_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 32,
+    "players": [
+      {
+        "wikiSlug": "Brice_Samba",
+        "playerName": "Brice Samba",
+        "pos": "GK",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Rennes",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mike_Maignan",
+        "playerName": "Mike Maignan",
+        "pos": "GK",
+        "caps": 38,
+        "intlGoals": 0,
+        "club": "AC Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lucas_Chevalier",
+        "playerName": "Lucas Chevalier",
+        "pos": "GK",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Malo_Gusto",
+        "playerName": "Malo Gusto",
+        "pos": "DEF",
+        "caps": 9,
+        "intlGoals": 0,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lucas_Digne",
+        "playerName": "Lucas Digne",
+        "pos": "DEF",
+        "caps": 56,
+        "intlGoals": 0,
+        "club": "Aston Villa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dayot_Upamecano",
+        "playerName": "Dayot Upamecano",
+        "pos": "DEF",
+        "caps": 36,
+        "intlGoals": 2,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pierre_Kalulu",
+        "playerName": "Pierre Kalulu",
+        "pos": "DEF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ibrahima_Konat%C3%A9",
+        "playerName": "Ibrahima Konaté",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 0,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maxence_Lacroix",
+        "playerName": "Maxence Lacroix",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Th%C3%A9o_Hernandez",
+        "playerName": "Théo Hernandez",
+        "pos": "DEF",
+        "caps": 42,
+        "intlGoals": 2,
+        "club": "Al-Hilal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lucas_Hernandez",
+        "playerName": "Lucas Hernandez",
+        "pos": "DEF",
+        "caps": 41,
+        "intlGoals": 0,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Eduardo_Camavinga",
+        "playerName": "Eduardo Camavinga",
+        "pos": "MF",
+        "caps": 29,
+        "intlGoals": 2,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Aur%C3%A9lien_Tchouam%C3%A9ni",
+        "playerName": "Aurélien Tchouaméni",
+        "pos": "MF",
+        "caps": 44,
+        "intlGoals": 3,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "N%27Golo_Kant%C3%A9",
+        "playerName": "N'Golo Kanté",
+        "pos": "MF",
+        "caps": 67,
+        "intlGoals": 2,
+        "club": "Fenerbahçe",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Adrien_Rabiot",
+        "playerName": "Adrien Rabiot",
+        "pos": "MF",
+        "caps": 57,
+        "intlGoals": 7,
+        "club": "AC Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Warren_Za%C3%AFre-Emery",
+        "playerName": "Warren Zaïre-Emery",
+        "pos": "MF",
+        "caps": 10,
+        "intlGoals": 1,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ousmane_Demb%C3%A9l%C3%A9",
+        "playerName": "Ousmane Dembélé",
+        "pos": "FW",
+        "caps": 58,
+        "intlGoals": 7,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marcus_Thuram",
+        "playerName": "Marcus Thuram",
+        "pos": "FW",
+        "caps": 33,
+        "intlGoals": 3,
+        "club": "Inter Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kylian_Mbapp%C3%A9",
+        "playerName": "Kylian Mbappé",
+        "pos": "FW",
+        "caps": 96,
+        "intlGoals": 56,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Michael_Olise",
+        "playerName": "Michael Olise",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 4,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Randal_Kolo_Muani",
+        "playerName": "Randal Kolo Muani",
+        "pos": "FW",
+        "caps": 32,
+        "intlGoals": 9,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "D%C3%A9sir%C3%A9_Dou%C3%A9",
+        "playerName": "Désiré Doué",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 2,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Hugo_Ekitike",
+        "playerName": "Hugo Ekitike",
+        "pos": "FW",
+        "caps": 8,
+        "intlGoals": 2,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rayan_Cherki",
+        "playerName": "Rayan Cherki",
+        "pos": "FW",
+        "caps": 5,
+        "intlGoals": 1,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maghnes_Akliouche",
+        "playerName": "Maghnes Akliouche",
+        "pos": "FW",
+        "caps": 7,
+        "intlGoals": 1,
+        "club": "Monaco &#91; b &#93;",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "William_Saliba",
+        "playerName": "William Saliba",
+        "pos": "DEF",
+        "caps": 31,
+        "intlGoals": 0,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jules_Kound%C3%A9",
+        "playerName": "Jules Koundé",
+        "pos": "DEF",
+        "caps": 46,
+        "intlGoals": 0,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Benjamin_Pavard",
+        "playerName": "Benjamin Pavard",
+        "pos": "DEF",
+        "caps": 55,
+        "intlGoals": 5,
+        "club": "Marseille",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Cl%C3%A9ment_Lenglet",
+        "playerName": "Clément Lenglet",
+        "pos": "DEF",
+        "caps": 16,
+        "intlGoals": 1,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Bradley_Barcola",
+        "playerName": "Bradley Barcola",
+        "pos": "FW",
+        "caps": 18,
+        "intlGoals": 3,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Christopher_Nkunku",
+        "playerName": "Christopher Nkunku",
+        "pos": "FW",
+        "caps": 18,
+        "intlGoals": 2,
+        "club": "AC Milan",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Kingsley_Coman",
+        "playerName": "Kingsley Coman",
+        "pos": "FW",
+        "caps": 61,
+        "intlGoals": 8,
+        "club": "Al-Nassr",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Germany": {
+    "wikipediaPage": "Germany_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 33,
+    "players": [
+      {
+        "wikiSlug": "Oliver_Baumann",
+        "playerName": "Oliver Baumann",
+        "pos": "GK",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "TSG Hoffenheim",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alexander_N%C3%BCbel",
+        "playerName": "Alexander Nübel",
+        "pos": "GK",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Finn_Dahmen",
+        "playerName": "Finn Dahmen",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "FC Augsburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Antonio_R%C3%BCdiger",
+        "playerName": "Antonio Rüdiger",
+        "pos": "DEF",
+        "caps": 82,
+        "intlGoals": 3,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Waldemar_Anton",
+        "playerName": "Waldemar Anton",
+        "pos": "DEF",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Borussia Dortmund",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jonathan_Tah",
+        "playerName": "Jonathan Tah",
+        "pos": "DEF",
+        "caps": 45,
+        "intlGoals": 1,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nico_Schlotterbeck",
+        "playerName": "Nico Schlotterbeck",
+        "pos": "DEF",
+        "caps": 25,
+        "intlGoals": 0,
+        "club": "Borussia Dortmund",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nathaniel_Brown_(footballer)",
+        "playerName": "Nathaniel Brown",
+        "pos": "DEF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "David_Raum",
+        "playerName": "David Raum",
+        "pos": "DEF",
+        "caps": 36,
+        "intlGoals": 1,
+        "club": "RB Leipzig",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Josha_Vagnoman",
+        "playerName": "Josha Vagnoman",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Malick_Thiaw",
+        "playerName": "Malick Thiaw",
+        "pos": "DEF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pascal_Gro%C3%9F",
+        "playerName": "Pascal Groß",
+        "pos": "MF",
+        "caps": 18,
+        "intlGoals": 1,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joshua_Kimmich",
+        "playerName": "Joshua Kimmich",
+        "pos": "MF",
+        "caps": 108,
+        "intlGoals": 10,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kai_Havertz",
+        "playerName": "Kai Havertz",
+        "pos": "MF",
+        "caps": 57,
+        "intlGoals": 21,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Leon_Goretzka",
+        "playerName": "Leon Goretzka",
+        "pos": "MF",
+        "caps": 69,
+        "intlGoals": 15,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kevin_Schade",
+        "playerName": "Kevin Schade",
+        "pos": "MF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Brentford",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Chris_F%C3%BChrich",
+        "playerName": "Chris Führich",
+        "pos": "MF",
+        "caps": 9,
+        "intlGoals": 0,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Angelo_Stiller",
+        "playerName": "Angelo Stiller",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Florian_Wirtz",
+        "playerName": "Florian Wirtz",
+        "pos": "MF",
+        "caps": 39,
+        "intlGoals": 10,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Leroy_San%C3%A9",
+        "playerName": "Leroy Sané",
+        "pos": "MF",
+        "caps": 74,
+        "intlGoals": 16,
+        "club": "Galatasaray",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Serge_Gnabry",
+        "playerName": "Serge Gnabry",
+        "pos": "MF",
+        "caps": 59,
+        "intlGoals": 26,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Anton_Stach",
+        "playerName": "Anton Stach",
+        "pos": "MF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Leeds United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lennart_Karl",
+        "playerName": "Lennart Karl",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nick_Woltemade",
+        "playerName": "Nick Woltemade",
+        "pos": "FW",
+        "caps": 10,
+        "intlGoals": 4,
+        "club": "Newcastle United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Deniz_Undav",
+        "playerName": "Deniz Undav",
+        "pos": "FW",
+        "caps": 7,
+        "intlGoals": 4,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marc-Andr%C3%A9_ter_Stegen",
+        "playerName": "Marc-André ter Stegen",
+        "pos": "GK",
+        "caps": 44,
+        "intlGoals": 0,
+        "club": "Girona",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Robert_Andrich",
+        "playerName": "Robert Andrich",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 0,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Robin_Koch",
+        "playerName": "Robin Koch",
+        "pos": "DEF",
+        "caps": 15,
+        "intlGoals": 0,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Maximilian_Mittelst%C3%A4dt",
+        "playerName": "Maximilian Mittelstädt",
+        "pos": "DEF",
+        "caps": 15,
+        "intlGoals": 1,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Thilo_Kehrer",
+        "playerName": "Thilo Kehrer",
+        "pos": "DEF",
+        "caps": 28,
+        "intlGoals": 0,
+        "club": "Monaco &#91; g &#93;",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Robin_Gosens",
+        "playerName": "Robin Gosens",
+        "pos": "MF",
+        "caps": 24,
+        "intlGoals": 2,
+        "club": "Fiorentina",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Niclas_F%C3%BCllkrug",
+        "playerName": "Niclas Füllkrug",
+        "pos": "FW",
+        "caps": 24,
+        "intlGoals": 14,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jamal_Musiala",
+        "playerName": "Jamal Musiala",
+        "pos": "MID",
+        "caps": 40,
+        "intlGoals": 8,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "manual_supplement"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Japan": {
+    "wikipediaPage": "Japan_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 40,
+    "players": [
+      {
+        "wikiSlug": "Zion_Suzuki",
+        "playerName": "Zion Suzuki",
+        "pos": "GK",
+        "caps": 23,
+        "intlGoals": 0,
+        "club": "Parma",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Keisuke_%C5%8Csako",
+        "playerName": "Keisuke Ōsako",
+        "pos": "GK",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "Sanfrecce Hiroshima",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tomoki_Hayakawa",
+        "playerName": "Tomoki Hayakawa",
+        "pos": "GK",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Kashima Antlers",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Yukinari_Sugawara",
+        "playerName": "Yukinari Sugawara",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 2,
+        "club": "Werder Bremen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sh%C5%8Dgo_Taniguchi",
+        "playerName": "Shōgo Taniguchi",
+        "pos": "DEF",
+        "caps": 37,
+        "intlGoals": 1,
+        "club": "Sint-Truiden",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ayumu_Seko",
+        "playerName": "Ayumu Seko",
+        "pos": "DEF",
+        "caps": 13,
+        "intlGoals": 0,
+        "club": "Le Havre",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tsuyoshi_Watanabe",
+        "playerName": "Tsuyoshi Watanabe",
+        "pos": "DEF",
+        "caps": 10,
+        "intlGoals": 0,
+        "club": "Feyenoord",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Daiki_Hashioka",
+        "playerName": "Daiki Hashioka",
+        "pos": "DEF",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Gent",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Hiroki_Ito_(footballer,_born_1999)",
+        "playerName": "Hiroki Ito",
+        "pos": "DEF",
+        "caps": 23,
+        "intlGoals": 1,
+        "club": "Bayern Munich",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Junnosuke_Suzuki",
+        "playerName": "Junnosuke Suzuki",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Copenhagen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joel_Chima_Fujita",
+        "playerName": "Joel Chima Fujita",
+        "pos": "MF",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "FC St. Pauli",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kaoru_Mitoma",
+        "playerName": "Kaoru Mitoma",
+        "pos": "MF",
+        "caps": 31,
+        "intlGoals": 9,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ritsu_D%C5%8Dan",
+        "playerName": "Ritsu Dōan",
+        "pos": "MF",
+        "caps": 64,
+        "intlGoals": 11,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Keito_Nakamura",
+        "playerName": "Keito Nakamura",
+        "pos": "MF",
+        "caps": 24,
+        "intlGoals": 10,
+        "club": "Reims",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Junya_It%C5%8D",
+        "playerName": "Junya Itō",
+        "pos": "MF",
+        "caps": 68,
+        "intlGoals": 15,
+        "club": "Genk",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Daichi_Kamada",
+        "playerName": "Daichi Kamada",
+        "pos": "MF",
+        "caps": 49,
+        "intlGoals": 12,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ao_Tanaka",
+        "playerName": "Ao Tanaka",
+        "pos": "MF",
+        "caps": 37,
+        "intlGoals": 8,
+        "club": "Leeds United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kodai_Sano_(footballer)",
+        "playerName": "Kodai Sano",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "NEC Nijmegen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kaishu_Sano",
+        "playerName": "Kaishu Sano",
+        "pos": "MF",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Mainz 05",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ry%C5%ABnosuke_Sat%C5%8D",
+        "playerName": "Ryūnosuke Satō",
+        "pos": "MF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "FC Tokyo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Yuito_Suzuki",
+        "playerName": "Yuito Suzuki",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "SC Freiburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sh%C5%ABto_Machino",
+        "playerName": "Shūto Machino",
+        "pos": "FW",
+        "caps": 14,
+        "intlGoals": 5,
+        "club": "Borussia Mönchengladbach",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Daizen_Maeda",
+        "playerName": "Daizen Maeda",
+        "pos": "FW",
+        "caps": 27,
+        "intlGoals": 4,
+        "club": "Celtic",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ayase_Ueda",
+        "playerName": "Ayase Ueda",
+        "pos": "FW",
+        "caps": 38,
+        "intlGoals": 16,
+        "club": "Feyenoord",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "K%C5%8Dki_Ogawa_(footballer)",
+        "playerName": "Kōki Ogawa",
+        "pos": "FW",
+        "caps": 14,
+        "intlGoals": 10,
+        "club": "NEC Nijmegen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kento_Shiogai",
+        "playerName": "Kento Shiogai",
+        "pos": "FW",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "VfL Wolfsburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Keisuke_Got%C5%8D",
+        "playerName": "Keisuke Gotō",
+        "pos": "FW",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Sint-Truiden",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Takehiro_Tomiyasu",
+        "playerName": "Takehiro Tomiyasu",
+        "pos": "DEF",
+        "caps": 42,
+        "intlGoals": 1,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Ko_Itakura",
+        "playerName": "Ko Itakura",
+        "pos": "DEF",
+        "caps": 39,
+        "intlGoals": 2,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Y%C5%ABto_Nagatomo",
+        "playerName": "Yūto Nagatomo",
+        "pos": "DEF",
+        "caps": 144,
+        "intlGoals": 4,
+        "club": "FC Tokyo",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Naomichi_Ueda",
+        "playerName": "Naomichi Ueda",
+        "pos": "DEF",
+        "caps": 18,
+        "intlGoals": 1,
+        "club": "Kashima Antlers",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "K%C5%8Dki_Machida",
+        "playerName": "Kōki Machida",
+        "pos": "DEF",
+        "caps": 17,
+        "intlGoals": 0,
+        "club": "TSG Hoffenheim",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Takumi_Minamino",
+        "playerName": "Takumi Minamino",
+        "pos": "MF",
+        "caps": 73,
+        "intlGoals": 26,
+        "club": "Monaco &#91; b &#93;",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Wataru_Endo",
+        "playerName": "Wataru Endo",
+        "pos": "MF",
+        "caps": 72,
+        "intlGoals": 4,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Takefusa_Kubo",
+        "playerName": "Takefusa Kubo",
+        "pos": "MF",
+        "caps": 48,
+        "intlGoals": 7,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Y%C5%ABki_S%C5%8Dma",
+        "playerName": "Yūki Sōma",
+        "pos": "MF",
+        "caps": 19,
+        "intlGoals": 5,
+        "club": "Machida Zelvia",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Sho_Inagaki",
+        "playerName": "Sho Inagaki",
+        "pos": "MF",
+        "caps": 4,
+        "intlGoals": 3,
+        "club": "Nagoya Grampus",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Mao_Hosoya",
+        "playerName": "Mao Hosoya",
+        "pos": "FW",
+        "caps": 9,
+        "intlGoals": 3,
+        "club": "Kashiwa Reysol",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Takuma_Nishimura_(footballer)",
+        "playerName": "Takuma Nishimura",
+        "pos": "FW",
+        "caps": 5,
+        "intlGoals": 3,
+        "club": "Machida Zelvia",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Ryo_Germain",
+        "playerName": "Ryo Germain",
+        "pos": "FW",
+        "caps": 3,
+        "intlGoals": 5,
+        "club": "Sanfrecce Hiroshima",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Mexico": {
+    "wikipediaPage": "Mexico_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 44,
+    "players": [
+      {
+        "wikiSlug": "Ra%C3%BAl_Rangel_(footballer)",
+        "playerName": "Raúl Rangel",
+        "pos": "GK",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Carlos_Acevedo",
+        "playerName": "Carlos Acevedo",
+        "pos": "GK",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Santos Laguna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "%C3%93scar_Garc%C3%ADa_(footballer,_born_2003)",
+        "playerName": "Óscar García",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "León",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jes%C3%BAs_Gallardo",
+        "playerName": "Jesús Gallardo",
+        "pos": "DEF",
+        "caps": 118,
+        "intlGoals": 3,
+        "club": "Toluca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Israel_Reyes",
+        "playerName": "Israel Reyes",
+        "pos": "DEF",
+        "caps": 31,
+        "intlGoals": 2,
+        "club": "América",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Denzell_Garc%C3%ADa",
+        "playerName": "Denzell García",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Juárez",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Eduardo_%C3%81guila",
+        "playerName": "Eduardo Águila",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Atlético San Luis",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alejandro_G%C3%B3mez_(Mexican_footballer)",
+        "playerName": "Alejandro Gómez",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Tijuana",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luis_Rey_(footballer)",
+        "playerName": "Luis Rey",
+        "pos": "DEF",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Puebla",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Roberto_Alvarado",
+        "playerName": "Roberto Alvarado",
+        "pos": "MF",
+        "caps": 65,
+        "intlGoals": 5,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luis_Romo",
+        "playerName": "Luis Romo",
+        "pos": "MF",
+        "caps": 60,
+        "intlGoals": 4,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "%C3%89rik_Lira",
+        "playerName": "Érik Lira",
+        "pos": "MF",
+        "caps": 22,
+        "intlGoals": 0,
+        "club": "Cruz Azul",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brian_Guti%C3%A9rrez",
+        "playerName": "Brian Gutiérrez",
+        "pos": "MF",
+        "caps": 5,
+        "intlGoals": 1,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gilberto_Mora_(footballer,_born_2008)",
+        "playerName": "Gilberto Mora",
+        "pos": "MF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Tijuana",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kevin_Casta%C3%B1eda",
+        "playerName": "Kevin Castañeda",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Tijuana",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jairo_Torres",
+        "playerName": "Jairo Torres",
+        "pos": "MF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Juárez",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Iker_Fimbres",
+        "playerName": "Iker Fimbres",
+        "pos": "MF",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Monterrey",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alexis_Vega_(Mexican_footballer)",
+        "playerName": "Alexis Vega",
+        "pos": "FW",
+        "caps": 49,
+        "intlGoals": 7,
+        "club": "Toluca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Guillermo_Mart%C3%ADnez_(footballer)",
+        "playerName": "Guillermo Martínez",
+        "pos": "FW",
+        "caps": 9,
+        "intlGoals": 2,
+        "club": "UNAM",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Armando_Gonz%C3%A1lez_(footballer,_born_2003)",
+        "playerName": "Armando González",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 1,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Guillermo_Ochoa",
+        "playerName": "Guillermo Ochoa",
+        "pos": "GK",
+        "caps": 151,
+        "intlGoals": 0,
+        "club": "AEL Limassol",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Luis_Malag%C3%B3n",
+        "playerName": "Luis Malagón",
+        "pos": "GK",
+        "caps": 19,
+        "intlGoals": 0,
+        "club": "América",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "C%C3%A9sar_Montes",
+        "playerName": "César Montes",
+        "pos": "DEF",
+        "caps": 65,
+        "intlGoals": 4,
+        "club": "Lokomotiv Moscow",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jorge_S%C3%A1nchez_(footballer,_born_1997)",
+        "playerName": "Jorge Sánchez",
+        "pos": "DEF",
+        "caps": 56,
+        "intlGoals": 3,
+        "club": "PAOK",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Johan_V%C3%A1squez_(footballer,_born_1998)",
+        "playerName": "Johan Vásquez",
+        "pos": "DEF",
+        "caps": 44,
+        "intlGoals": 1,
+        "club": "Genoa",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jes%C3%BAs_Alberto_Angulo",
+        "playerName": "Jesús Alberto Angulo",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 0,
+        "club": "UANL",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Kevin_%C3%81lvarez_(footballer,_born_1999)",
+        "playerName": "Kevin Álvarez",
+        "pos": "DEF",
+        "caps": 16,
+        "intlGoals": 1,
+        "club": "América",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Gerardo_Arteaga",
+        "playerName": "Gerardo Arteaga",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 2,
+        "club": "Monterrey",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Juli%C3%A1n_Araujo",
+        "playerName": "Julián Araujo",
+        "pos": "DEF",
+        "caps": 16,
+        "intlGoals": 0,
+        "club": "Celtic",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Carlos_Rodr%C3%ADguez_(footballer,_born_1997)",
+        "playerName": "Carlos Rodríguez",
+        "pos": "MF",
+        "caps": 67,
+        "intlGoals": 0,
+        "club": "Cruz Azul",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Orbel%C3%ADn_Pineda",
+        "playerName": "Orbelín Pineda",
+        "pos": "MF",
+        "caps": 90,
+        "intlGoals": 12,
+        "club": "AEK Athens",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "%C3%89rick_S%C3%A1nchez",
+        "playerName": "Érick Sánchez",
+        "pos": "MF",
+        "caps": 38,
+        "intlGoals": 3,
+        "club": "América",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Marcel_Ruiz_(footballer)",
+        "playerName": "Marcel Ruiz",
+        "pos": "MF",
+        "caps": 17,
+        "intlGoals": 0,
+        "club": "Toluca",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Diego_Lainez",
+        "playerName": "Diego Lainez",
+        "pos": "MF",
+        "caps": 33,
+        "intlGoals": 3,
+        "club": "UANL",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Edson_%C3%81lvarez",
+        "playerName": "Edson Álvarez",
+        "pos": "MF",
+        "caps": 95,
+        "intlGoals": 7,
+        "club": "Fenerbahçe",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Luis_Ch%C3%A1vez_(footballer)",
+        "playerName": "Luis Chávez",
+        "pos": "MF",
+        "caps": 42,
+        "intlGoals": 4,
+        "club": "Dynamo Moscow",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Sebasti%C3%A1n_C%C3%B3rdova",
+        "playerName": "Sebastián Córdova",
+        "pos": "MF",
+        "caps": 18,
+        "intlGoals": 3,
+        "club": "Toluca",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Ra%C3%BAl_Jim%C3%A9nez",
+        "playerName": "Raúl Jiménez",
+        "pos": "FW",
+        "caps": 123,
+        "intlGoals": 44,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Juli%C3%A1n_Qui%C3%B1ones",
+        "playerName": "Julián Quiñones",
+        "pos": "FW",
+        "caps": 20,
+        "intlGoals": 2,
+        "club": "Al-Qadsiah",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "%C3%81ngel_Sep%C3%BAlveda",
+        "playerName": "Ángel Sepúlveda",
+        "pos": "FW",
+        "caps": 12,
+        "intlGoals": 3,
+        "club": "Guadalajara",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Hirving_Lozano",
+        "playerName": "Hirving Lozano",
+        "pos": "FW",
+        "caps": 75,
+        "intlGoals": 18,
+        "club": "San Diego",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Santiago_Gim%C3%A9nez",
+        "playerName": "Santiago Giménez",
+        "pos": "FW",
+        "caps": 46,
+        "intlGoals": 6,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "C%C3%A9sar_Huerta",
+        "playerName": "César Huerta",
+        "pos": "FW",
+        "caps": 25,
+        "intlGoals": 3,
+        "club": "Anderlecht",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Henry_Mart%C3%ADn",
+        "playerName": "Henry Martín",
+        "pos": "FW",
+        "caps": 46,
+        "intlGoals": 11,
+        "club": "América",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Morocco": {
+    "wikipediaPage": "Morocco_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 43,
+    "players": [
+      {
+        "wikiSlug": "Yassine_Bounou",
+        "playerName": "Yassine Bounou",
+        "pos": "GK",
+        "caps": 89,
+        "intlGoals": 0,
+        "club": "Al-Hilal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "El_Mehdi_Al_Harrar",
+        "playerName": "El Mehdi Al Harrar",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Raja Casablanca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mehdi_Benabid",
+        "playerName": "Mehdi Benabid",
+        "pos": "GK",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Wydad Casablanca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Achraf_Hakimi",
+        "playerName": "Achraf Hakimi",
+        "pos": "DEF",
+        "caps": 95,
+        "intlGoals": 11,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Noussair_Mazraoui",
+        "playerName": "Noussair Mazraoui",
+        "pos": "DEF",
+        "caps": 43,
+        "intlGoals": 2,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Isma%C3%ABl_Baouf",
+        "playerName": "Ismaël Baouf",
+        "pos": "DEF",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Cambuur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Issa_Diop_(footballer)",
+        "playerName": "Issa Diop",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Zakaria_El_Ouahdi",
+        "playerName": "Zakaria El Ouahdi",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Genk",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Souffian_El_Karouani",
+        "playerName": "Souffian El Karouani",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Utrecht",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Chadi_Riad",
+        "playerName": "Chadi Riad",
+        "pos": "DEF",
+        "caps": 4,
+        "intlGoals": 1,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Redouane_Halhal",
+        "playerName": "Redouane Halhal",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Mechelen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Anass_Salah-Eddine",
+        "playerName": "Anass Salah-Eddine",
+        "pos": "DEF",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "PSV",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Abdelhamid_A%C3%AFt_Boudlal",
+        "playerName": "Abdelhamid Aït Boudlal",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Rennes",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mohamed_Rabie_Hrimat",
+        "playerName": "Mohamed Rabie Hrimat",
+        "pos": "MF",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "AS FAR",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Azzedine_Ounahi",
+        "playerName": "Azzedine Ounahi",
+        "pos": "MF",
+        "caps": 47,
+        "intlGoals": 9,
+        "club": "Girona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ismael_Saibari",
+        "playerName": "Ismael Saibari",
+        "pos": "MF",
+        "caps": 27,
+        "intlGoals": 7,
+        "club": "PSV",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Oussama_Targhalline",
+        "playerName": "Oussama Targhalline",
+        "pos": "MF",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "Feyenoord",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Bilal_El_Khannouss",
+        "playerName": "Bilal El Khannouss",
+        "pos": "MF",
+        "caps": 35,
+        "intlGoals": 3,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Neil_El_Aynaoui",
+        "playerName": "Neil El Aynaoui",
+        "pos": "MF",
+        "caps": 15,
+        "intlGoals": 2,
+        "club": "Roma",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Samir_El_Mourabet",
+        "playerName": "Samir El Mourabet",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Strasbourg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rayane_Bounida",
+        "playerName": "Rayane Bounida",
+        "pos": "MF",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Chemsdine_Talbi",
+        "playerName": "Chemsdine Talbi",
+        "pos": "FW",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Sunderland",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Soufiane_Rahimi",
+        "playerName": "Soufiane Rahimi",
+        "pos": "FW",
+        "caps": 25,
+        "intlGoals": 5,
+        "club": "Al Ain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brahim_D%C3%ADaz",
+        "playerName": "Brahim Díaz",
+        "pos": "FW",
+        "caps": 24,
+        "intlGoals": 13,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gessime_Yassine",
+        "playerName": "Gessime Yassine",
+        "pos": "FW",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Strasbourg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Abde_Ezzalzouli",
+        "playerName": "Abde Ezzalzouli",
+        "pos": "FW",
+        "caps": 35,
+        "intlGoals": 2,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Yassir_Zabiri",
+        "playerName": "Yassir Zabiri",
+        "pos": "FW",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Rennes",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ayoub_El_Kaabi",
+        "playerName": "Ayoub El Kaabi",
+        "pos": "FW",
+        "caps": 55,
+        "intlGoals": 20,
+        "club": "Olympiacos",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Amine_Adli",
+        "playerName": "Amine Adli",
+        "pos": "FW",
+        "caps": 17,
+        "intlGoals": 1,
+        "club": "Bournemouth",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Munir_Mohamedi",
+        "playerName": "Munir Mohamedi",
+        "pos": "GK",
+        "caps": 50,
+        "intlGoals": 0,
+        "club": "RS Berkane",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Romain_Sa%C3%AFss",
+        "playerName": "Romain Saïss",
+        "pos": "DEF",
+        "caps": 86,
+        "intlGoals": 3,
+        "club": "Al-Sadd",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Nayef_Aguerd",
+        "playerName": "Nayef Aguerd",
+        "pos": "DEF",
+        "caps": 64,
+        "intlGoals": 2,
+        "club": "Marseille",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jawad_El_Yamiq",
+        "playerName": "Jawad El Yamiq",
+        "pos": "DEF",
+        "caps": 31,
+        "intlGoals": 3,
+        "club": "Zaragoza",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Adam_Masina",
+        "playerName": "Adam Masina",
+        "pos": "DEF",
+        "caps": 29,
+        "intlGoals": 0,
+        "club": "Unattached",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Soufiane_Bouftini",
+        "playerName": "Soufiane Bouftini",
+        "pos": "DEF",
+        "caps": 13,
+        "intlGoals": 3,
+        "club": "Al Wasl",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Sofyan_Amrabat",
+        "playerName": "Sofyan Amrabat",
+        "pos": "MF",
+        "caps": 73,
+        "intlGoals": 0,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Walid_El_Karti",
+        "playerName": "Walid El Karti",
+        "pos": "MF",
+        "caps": 25,
+        "intlGoals": 3,
+        "club": "Pyramids",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Oussama_Tannane",
+        "playerName": "Oussama Tannane",
+        "pos": "MF",
+        "caps": 15,
+        "intlGoals": 3,
+        "club": "Umm-Salal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Youssef_En-Nesyri",
+        "playerName": "Youssef En-Nesyri",
+        "pos": "FW",
+        "caps": 92,
+        "intlGoals": 25,
+        "club": "Al-Ittihad",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Eliesse_Ben_Seghir",
+        "playerName": "Eliesse Ben Seghir",
+        "pos": "FW",
+        "caps": 20,
+        "intlGoals": 3,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Abderrazak_Hamdallah",
+        "playerName": "Abderrazak Hamdallah",
+        "pos": "FW",
+        "caps": 29,
+        "intlGoals": 10,
+        "club": "Al-Shabab",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Tarik_Tissoudali",
+        "playerName": "Tarik Tissoudali",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 3,
+        "club": "Khor Fakkan",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Karim_El_Berkaoui",
+        "playerName": "Karim El Berkaoui",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 3,
+        "club": "Al Dhafra",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Netherlands": {
+    "wikipediaPage": "Netherlands_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 29,
+    "players": [
+      {
+        "wikiSlug": "Bart_Verbruggen",
+        "playerName": "Bart Verbruggen",
+        "pos": "GK",
+        "caps": 27,
+        "intlGoals": 0,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Justin_Bijlow",
+        "playerName": "Justin Bijlow",
+        "pos": "GK",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "Genoa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mark_Flekken",
+        "playerName": "Mark Flekken",
+        "pos": "GK",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lutsharel_Geertruida",
+        "playerName": "Lutsharel Geertruida",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 0,
+        "club": "Sunderland",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jan_Paul_van_Hecke",
+        "playerName": "Jan Paul van Hecke",
+        "pos": "DEF",
+        "caps": 10,
+        "intlGoals": 0,
+        "club": "Brighton & Hove Albion",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Virgil_van_Dijk",
+        "playerName": "Virgil van Dijk",
+        "pos": "DEF",
+        "caps": 90,
+        "intlGoals": 12,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nathan_Ak%C3%A9",
+        "playerName": "Nathan Aké",
+        "pos": "DEF",
+        "caps": 58,
+        "intlGoals": 5,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Stefan_de_Vrij",
+        "playerName": "Stefan de Vrij",
+        "pos": "DEF",
+        "caps": 79,
+        "intlGoals": 4,
+        "club": "Internazionale",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jeremie_Frimpong",
+        "playerName": "Jeremie Frimpong",
+        "pos": "DEF",
+        "caps": 15,
+        "intlGoals": 1,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Micky_van_de_Ven",
+        "playerName": "Micky van de Ven",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 1,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Denzel_Dumfries",
+        "playerName": "Denzel Dumfries",
+        "pos": "DEF",
+        "caps": 71,
+        "intlGoals": 11,
+        "club": "Internazionale",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jorrel_Hato",
+        "playerName": "Jorrel Hato",
+        "pos": "DEF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Xavi_Simons",
+        "playerName": "Xavi Simons",
+        "pos": "MF",
+        "caps": 34,
+        "intlGoals": 6,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ryan_Gravenberch",
+        "playerName": "Ryan Gravenberch",
+        "pos": "MF",
+        "caps": 25,
+        "intlGoals": 1,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luciano_Valente",
+        "playerName": "Luciano Valente",
+        "pos": "MF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Feyenoord",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tijjani_Reijnders",
+        "playerName": "Tijjani Reijnders",
+        "pos": "MF",
+        "caps": 30,
+        "intlGoals": 7,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jerdy_Schouten",
+        "playerName": "Jerdy Schouten",
+        "pos": "MF",
+        "caps": 17,
+        "intlGoals": 0,
+        "club": "PSV",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Teun_Koopmeiners",
+        "playerName": "Teun Koopmeiners",
+        "pos": "MF",
+        "caps": 27,
+        "intlGoals": 3,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kees_Smit",
+        "playerName": "Kees Smit",
+        "pos": "MF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "AZ",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Quinten_Timber",
+        "playerName": "Quinten Timber",
+        "pos": "MF",
+        "caps": 10,
+        "intlGoals": 1,
+        "club": "Marseille",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Wout_Weghorst",
+        "playerName": "Wout Weghorst",
+        "pos": "FW",
+        "caps": 51,
+        "intlGoals": 14,
+        "club": "Ajax",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Cody_Gakpo",
+        "playerName": "Cody Gakpo",
+        "pos": "FW",
+        "caps": 48,
+        "intlGoals": 19,
+        "club": "Liverpool",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Noa_Lang",
+        "playerName": "Noa Lang",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 3,
+        "club": "Galatasaray",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Donyell_Malen",
+        "playerName": "Donyell Malen",
+        "pos": "FW",
+        "caps": 51,
+        "intlGoals": 13,
+        "club": "Roma",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brian_Brobbey",
+        "playerName": "Brian Brobbey",
+        "pos": "FW",
+        "caps": 10,
+        "intlGoals": 1,
+        "club": "Sunderland",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Memphis_Depay",
+        "playerName": "Memphis Depay",
+        "pos": "FW",
+        "caps": 108,
+        "intlGoals": 55,
+        "club": "Corinthians",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jurri%C3%ABn_Timber",
+        "playerName": "Jurriën Timber",
+        "pos": "DEF",
+        "caps": 23,
+        "intlGoals": 0,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Matthijs_de_Ligt",
+        "playerName": "Matthijs de Ligt",
+        "pos": "DEF",
+        "caps": 52,
+        "intlGoals": 2,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Frenkie_de_Jong",
+        "playerName": "Frenkie de Jong",
+        "pos": "MF",
+        "caps": 64,
+        "intlGoals": 2,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Norway": {
+    "wikipediaPage": "Norway_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 28,
+    "players": [
+      {
+        "wikiSlug": "%C3%98rjan_Nyland",
+        "playerName": "Ørjan Nyland",
+        "pos": "GK",
+        "caps": 69,
+        "intlGoals": 0,
+        "club": "Sevilla",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Viljar_Myhra",
+        "playerName": "Viljar Myhra",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "OB",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Egil_Selvik",
+        "playerName": "Egil Selvik",
+        "pos": "GK",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Watford",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kristoffer_Ajer",
+        "playerName": "Kristoffer Ajer",
+        "pos": "DEF",
+        "caps": 50,
+        "intlGoals": 2,
+        "club": "Brentford",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Leo_%C3%98stig%C3%A5rd",
+        "playerName": "Leo Skiri Østigård",
+        "pos": "DEF",
+        "caps": 36,
+        "intlGoals": 1,
+        "club": "Genoa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "David_M%C3%B8ller_Wolfe",
+        "playerName": "David Møller Wolfe",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 1,
+        "club": "Wolverhampton Wanderers",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Julian_Ryerson",
+        "playerName": "Julian Ryerson",
+        "pos": "DEF",
+        "caps": 41,
+        "intlGoals": 1,
+        "club": "Borussia Dortmund",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Fredrik_Andr%C3%A9_Bj%C3%B8rkan",
+        "playerName": "Fredrik André Bjørkan",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 1,
+        "club": "Bodø/Glimt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marcus_Holmgren_Pedersen",
+        "playerName": "Marcus Holmgren Pedersen",
+        "pos": "DEF",
+        "caps": 31,
+        "intlGoals": 0,
+        "club": "Torino",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Torbj%C3%B8rn_Heggem",
+        "playerName": "Torbjørn Heggem",
+        "pos": "DEF",
+        "caps": 13,
+        "intlGoals": 0,
+        "club": "Bologna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Odin_Bj%C3%B8rtuft",
+        "playerName": "Odin Bjørtuft",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Bodø/Glimt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Henrik_Falchener",
+        "playerName": "Henrik Falchener",
+        "pos": "DEF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Viking",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Morten_Thorsby",
+        "playerName": "Morten Thorsby",
+        "pos": "MF",
+        "caps": 30,
+        "intlGoals": 0,
+        "club": "Cremonese",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Patrick_Berg",
+        "playerName": "Patrick Berg",
+        "pos": "MF",
+        "caps": 41,
+        "intlGoals": 0,
+        "club": "Bodø/Glimt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sander_Berge",
+        "playerName": "Sander Berge",
+        "pos": "MF",
+        "caps": 64,
+        "intlGoals": 1,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jens_Petter_Hauge",
+        "playerName": "Jens Petter Hauge",
+        "pos": "MF",
+        "caps": 14,
+        "intlGoals": 1,
+        "club": "Bodø/Glimt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Kristian_Thorstvedt",
+        "playerName": "Kristian Thorstvedt",
+        "pos": "MF",
+        "caps": 35,
+        "intlGoals": 4,
+        "club": "Sassuolo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Felix_Horn_Myhre",
+        "playerName": "Felix Horn Myhre",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 2,
+        "club": "Brann",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Antonio_Nusa",
+        "playerName": "Antonio Nusa",
+        "pos": "MF",
+        "caps": 22,
+        "intlGoals": 7,
+        "club": "RB Leipzig",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Andreas_Schjelderup",
+        "playerName": "Andreas Schjelderup",
+        "pos": "MF",
+        "caps": 10,
+        "intlGoals": 1,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Oscar_Bobb",
+        "playerName": "Oscar Bobb",
+        "pos": "MF",
+        "caps": 18,
+        "intlGoals": 2,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alexander_S%C3%B8rloth",
+        "playerName": "Alexander Sørloth",
+        "pos": "FW",
+        "caps": 70,
+        "intlGoals": 26,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Erling_Haaland",
+        "playerName": "Erling Haaland",
+        "pos": "FW",
+        "caps": 49,
+        "intlGoals": 55,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "J%C3%B8rgen_Strand_Larsen",
+        "playerName": "Jørgen Strand Larsen",
+        "pos": "FW",
+        "caps": 26,
+        "intlGoals": 4,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Andreas_Hanche-Olsen",
+        "playerName": "Andreas Hanche-Olsen",
+        "pos": "DEF",
+        "caps": 22,
+        "intlGoals": 0,
+        "club": "Mainz 05",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Aron_D%C3%B8nnum",
+        "playerName": "Aron Dønnum",
+        "pos": "MF",
+        "caps": 18,
+        "intlGoals": 2,
+        "club": "Toulouse",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Thelo_Aasgaard",
+        "playerName": "Thelo Aasgaard",
+        "pos": "MF",
+        "caps": 6,
+        "intlGoals": 5,
+        "club": "Rangers",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Martin_%C3%98degaard",
+        "playerName": "Martin Ødegaard",
+        "pos": "MF",
+        "caps": 67,
+        "intlGoals": 4,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Portugal": {
+    "wikipediaPage": "Portugal_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 33,
+    "players": [
+      {
+        "wikiSlug": "Ricardo_Velho",
+        "playerName": "Ricardo Velho",
+        "pos": "GK",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Gençlerbirliği",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jos%C3%A9_S%C3%A1",
+        "playerName": "José Sá",
+        "pos": "GK",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Wolverhampton Wanderers",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rui_Silva_(footballer,_born_1994)",
+        "playerName": "Rui Silva",
+        "pos": "GK",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Diogo_Dalot",
+        "playerName": "Diogo Dalot",
+        "pos": "DEF",
+        "caps": 33,
+        "intlGoals": 3,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tom%C3%A1s_Ara%C3%BAjo",
+        "playerName": "Tomás Araújo",
+        "pos": "DEF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ant%C3%B3nio_Silva_(footballer)",
+        "playerName": "António Silva",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 0,
+        "club": "Benfica",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Renato_Veiga",
+        "playerName": "Renato Veiga",
+        "pos": "DEF",
+        "caps": 11,
+        "intlGoals": 1,
+        "club": "Villarreal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gon%C3%A7alo_In%C3%A1cio",
+        "playerName": "Gonçalo Inácio",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 2,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C3%A3o_Cancelo",
+        "playerName": "João Cancelo",
+        "pos": "DEF",
+        "caps": 66,
+        "intlGoals": 12,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nuno_Mendes_(footballer,_born_2002)",
+        "playerName": "Nuno Mendes",
+        "pos": "DEF",
+        "caps": 43,
+        "intlGoals": 1,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sam%C3%BA_Costa",
+        "playerName": "Samú Costa",
+        "pos": "MF",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Mallorca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Matheus_Nunes",
+        "playerName": "Matheus Nunes",
+        "pos": "MF",
+        "caps": 19,
+        "intlGoals": 2,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Bruno_Fernandes",
+        "playerName": "Bruno Fernandes",
+        "pos": "MF",
+        "caps": 87,
+        "intlGoals": 28,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mateus_Fernandes_(footballer)",
+        "playerName": "Mateus Fernandes",
+        "pos": "MF",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "West Ham United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C3%A3o_Neves",
+        "playerName": "João Neves",
+        "pos": "MF",
+        "caps": 21,
+        "intlGoals": 3,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Francisco_Trinc%C3%A3o",
+        "playerName": "Francisco Trincão",
+        "pos": "MF",
+        "caps": 17,
+        "intlGoals": 3,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "R%C3%BAben_Neves",
+        "playerName": "Rúben Neves",
+        "pos": "MF",
+        "caps": 65,
+        "intlGoals": 1,
+        "club": "Al-Hilal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Vitinha_(footballer,_born_February_2000)",
+        "playerName": "Vitinha",
+        "pos": "MF",
+        "caps": 37,
+        "intlGoals": 0,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gon%C3%A7alo_Guedes",
+        "playerName": "Gonçalo Guedes",
+        "pos": "FW",
+        "caps": 33,
+        "intlGoals": 7,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Gon%C3%A7alo_Ramos",
+        "playerName": "Gonçalo Ramos",
+        "pos": "FW",
+        "caps": 24,
+        "intlGoals": 10,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C3%A3o_F%C3%A9lix",
+        "playerName": "João Félix",
+        "pos": "FW",
+        "caps": 52,
+        "intlGoals": 12,
+        "club": "Al-Nassr",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Paulinho_(footballer,_born_November_1992)",
+        "playerName": "Paulinho",
+        "pos": "FW",
+        "caps": 5,
+        "intlGoals": 2,
+        "club": "Toluca",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pedro_Neto",
+        "playerName": "Pedro Neto",
+        "pos": "FW",
+        "caps": 23,
+        "intlGoals": 2,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pedro_Gon%C3%A7alves",
+        "playerName": "Pedro Gonçalves",
+        "pos": "FW",
+        "caps": 4,
+        "intlGoals": 0,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ricardo_Horta",
+        "playerName": "Ricardo Horta",
+        "pos": "FW",
+        "caps": 13,
+        "intlGoals": 4,
+        "club": "Braga",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Francisco_Concei%C3%A7%C3%A3o",
+        "playerName": "Francisco Conceição",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 3,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Diogo_Costa",
+        "playerName": "Diogo Costa",
+        "pos": "GK",
+        "caps": 42,
+        "intlGoals": 0,
+        "club": "Porto",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "R%C3%BAben_Dias",
+        "playerName": "Rúben Dias",
+        "pos": "DEF",
+        "caps": 74,
+        "intlGoals": 3,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "N%C3%A9lson_Semedo",
+        "playerName": "Nélson Semedo",
+        "pos": "DEF",
+        "caps": 48,
+        "intlGoals": 0,
+        "club": "Fenerbahçe",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Bernardo_Silva",
+        "playerName": "Bernardo Silva",
+        "pos": "MF",
+        "caps": 107,
+        "intlGoals": 14,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Jo%C3%A3o_Palhinha",
+        "playerName": "João Palhinha",
+        "pos": "MF",
+        "caps": 38,
+        "intlGoals": 2,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Rafael_Le%C3%A3o",
+        "playerName": "Rafael Leão",
+        "pos": "FW",
+        "caps": 43,
+        "intlGoals": 5,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Cristiano_Ronaldo",
+        "playerName": "Cristiano Ronaldo",
+        "pos": "FW",
+        "caps": 226,
+        "intlGoals": 143,
+        "club": "Al-Nassr",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Spain": {
+    "wikipediaPage": "Spain_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 36,
+    "players": [
+      {
+        "wikiSlug": "David_Raya",
+        "playerName": "David Raya",
+        "pos": "GK",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "%C3%81lex_Remiro",
+        "playerName": "Álex Remiro",
+        "pos": "GK",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joan_Garcia",
+        "playerName": "Joan Garcia",
+        "pos": "GK",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Unai_Sim%C3%B3n",
+        "playerName": "Unai Simón",
+        "pos": "GK",
+        "caps": 57,
+        "intlGoals": 0,
+        "club": "Athletic Bilbao",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Cristhian_Mosquera",
+        "playerName": "Cristhian Mosquera",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "%C3%81lex_Grimaldo",
+        "playerName": "Álex Grimaldo",
+        "pos": "DEF",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pau_Cubars%C3%AD",
+        "playerName": "Pau Cubarsí",
+        "pos": "DEF",
+        "caps": 11,
+        "intlGoals": 0,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marcos_Llorente",
+        "playerName": "Marcos Llorente",
+        "pos": "DEF",
+        "caps": 23,
+        "intlGoals": 0,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dean_Huijsen",
+        "playerName": "Dean Huijsen",
+        "pos": "DEF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pedro_Porro",
+        "playerName": "Pedro Porro",
+        "pos": "DEF",
+        "caps": 16,
+        "intlGoals": 0,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Aymeric_Laporte",
+        "playerName": "Aymeric Laporte",
+        "pos": "DEF",
+        "caps": 44,
+        "intlGoals": 2,
+        "club": "Athletic Bilbao",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marc_Cucurella",
+        "playerName": "Marc Cucurella",
+        "pos": "DEF",
+        "caps": 23,
+        "intlGoals": 1,
+        "club": "Chelsea",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Carlos_Soler",
+        "playerName": "Carlos Soler",
+        "pos": "MF",
+        "caps": 15,
+        "intlGoals": 4,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dani_Olmo",
+        "playerName": "Dani Olmo",
+        "pos": "MF",
+        "caps": 48,
+        "intlGoals": 12,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rodri_(footballer,_born_1996)",
+        "playerName": "Rodri",
+        "pos": "MF",
+        "caps": 61,
+        "intlGoals": 4,
+        "club": "Manchester City",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pablo_Fornals",
+        "playerName": "Pablo Fornals",
+        "pos": "MF",
+        "caps": 9,
+        "intlGoals": 1,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Pedri",
+        "playerName": "Pedri",
+        "pos": "MF",
+        "caps": 40,
+        "intlGoals": 5,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ferm%C3%ADn_L%C3%B3pez",
+        "playerName": "Fermín López",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ferran_Torres",
+        "playerName": "Ferran Torres",
+        "pos": "FW",
+        "caps": 55,
+        "intlGoals": 23,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Borja_Iglesias",
+        "playerName": "Borja Iglesias",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Celta Vigo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Y%C3%A9remy_Pino",
+        "playerName": "Yéremy Pino",
+        "pos": "FW",
+        "caps": 21,
+        "intlGoals": 4,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "%C3%81lex_Baena",
+        "playerName": "Álex Baena",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 2,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Lamine_Yamal",
+        "playerName": "Lamine Yamal",
+        "pos": "FW",
+        "caps": 25,
+        "intlGoals": 6,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mikel_Oyarzabal",
+        "playerName": "Mikel Oyarzabal",
+        "pos": "FW",
+        "caps": 52,
+        "intlGoals": 24,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "V%C3%ADctor_Mu%C3%B1oz_(footballer,_born_2003)",
+        "playerName": "Víctor Muñoz",
+        "pos": "FW",
+        "caps": 2,
+        "intlGoals": 1,
+        "club": "Osasuna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ander_Barrenetxea_(footballer)",
+        "playerName": "Ander Barrenetxea",
+        "pos": "FW",
+        "caps": 1,
+        "intlGoals": 0,
+        "club": "Real Sociedad",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Robin_Le_Normand",
+        "playerName": "Robin Le Normand",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 1,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Dani_Carvajal",
+        "playerName": "Dani Carvajal",
+        "pos": "DEF",
+        "caps": 52,
+        "intlGoals": 1,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Mart%C3%ADn_Zubimendi",
+        "playerName": "Martín Zubimendi",
+        "pos": "MF",
+        "caps": 25,
+        "intlGoals": 3,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Fabi%C3%A1n_Ruiz",
+        "playerName": "Fabián Ruiz",
+        "pos": "MF",
+        "caps": 41,
+        "intlGoals": 6,
+        "club": "Paris Saint-Germain",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Mikel_Merino",
+        "playerName": "Mikel Merino",
+        "pos": "MF",
+        "caps": 41,
+        "intlGoals": 10,
+        "club": "Arsenal",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Gavi_(footballer)",
+        "playerName": "Gavi",
+        "pos": "MF",
+        "caps": 28,
+        "intlGoals": 5,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Isco",
+        "playerName": "Isco",
+        "pos": "MF",
+        "caps": 39,
+        "intlGoals": 12,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "%C3%81lvaro_Morata",
+        "playerName": "Álvaro Morata",
+        "pos": "FW",
+        "caps": 87,
+        "intlGoals": 37,
+        "club": "Como",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Nico_Williams",
+        "playerName": "Nico Williams",
+        "pos": "FW",
+        "caps": 30,
+        "intlGoals": 6,
+        "club": "Athletic Bilbao",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Alejandro_Balde",
+        "playerName": "Alejandro Balde",
+        "pos": "DEF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "manual_supplement"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Switzerland": {
+    "wikipediaPage": "Switzerland_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 30,
+    "players": [
+      {
+        "wikiSlug": "Gregor_Kobel",
+        "playerName": "Gregor Kobel",
+        "pos": "GK",
+        "caps": 20,
+        "intlGoals": 0,
+        "club": "Borussia Dortmund",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Yvon_Mvogo",
+        "playerName": "Yvon Mvogo",
+        "pos": "GK",
+        "caps": 12,
+        "intlGoals": 0,
+        "club": "Lorient",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Marvin_Keller_(footballer)",
+        "playerName": "Marvin Keller",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Young Boys",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Miro_Muheim",
+        "playerName": "Miro Muheim",
+        "pos": "DEF",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "Hamburger SV",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Silvan_Widmer",
+        "playerName": "Silvan Widmer",
+        "pos": "DEF",
+        "caps": 58,
+        "intlGoals": 5,
+        "club": "Mainz 05",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nico_Elvedi",
+        "playerName": "Nico Elvedi",
+        "pos": "DEF",
+        "caps": 65,
+        "intlGoals": 3,
+        "club": "Borussia Mönchengladbach",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Manuel_Akanji",
+        "playerName": "Manuel Akanji",
+        "pos": "DEF",
+        "caps": 79,
+        "intlGoals": 4,
+        "club": "Inter Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ricardo_Rodriguez_(footballer)",
+        "playerName": "Ricardo Rodriguez",
+        "pos": "DEF",
+        "caps": 136,
+        "intlGoals": 9,
+        "club": "Betis",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Eray_C%C3%B6mert",
+        "playerName": "Eray Cömert",
+        "pos": "DEF",
+        "caps": 20,
+        "intlGoals": 0,
+        "club": "Valencia",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Luca_Jaquez",
+        "playerName": "Luca Jaquez",
+        "pos": "DEF",
+        "caps": 2,
+        "intlGoals": 0,
+        "club": "VfB Stuttgart",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Aur%C3%A8le_Amenda",
+        "playerName": "Aurèle Amenda",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Eintracht Frankfurt",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Denis_Zakaria",
+        "playerName": "Denis Zakaria",
+        "pos": "MF",
+        "caps": 63,
+        "intlGoals": 3,
+        "club": "Monaco &#91; a &#93;",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Remo_Freuler",
+        "playerName": "Remo Freuler",
+        "pos": "MF",
+        "caps": 86,
+        "intlGoals": 11,
+        "club": "Bologna",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Johan_Manzambi",
+        "playerName": "Johan Manzambi",
+        "pos": "MF",
+        "caps": 10,
+        "intlGoals": 3,
+        "club": "SC Freiburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Granit_Xhaka",
+        "playerName": "Granit Xhaka",
+        "pos": "MF",
+        "caps": 144,
+        "intlGoals": 16,
+        "club": "Sunderland",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ardon_Jashari",
+        "playerName": "Ardon Jashari",
+        "pos": "MF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Djibril_Sow",
+        "playerName": "Djibril Sow",
+        "pos": "MF",
+        "caps": 50,
+        "intlGoals": 0,
+        "club": "Sevilla",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Vincent_Sierro",
+        "playerName": "Vincent Sierro",
+        "pos": "MF",
+        "caps": 15,
+        "intlGoals": 1,
+        "club": "Al-Shabab",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alvyn_Sanches",
+        "playerName": "Alvyn Sanches",
+        "pos": "MF",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Young Boys",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Michel_Aebischer",
+        "playerName": "Michel Aebischer",
+        "pos": "MF",
+        "caps": 38,
+        "intlGoals": 2,
+        "club": "Pisa",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Fabian_Rieder",
+        "playerName": "Fabian Rieder",
+        "pos": "MF",
+        "caps": 27,
+        "intlGoals": 1,
+        "club": "FC Augsburg",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jo%C3%ABl_Monteiro",
+        "playerName": "Joël Monteiro",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 2,
+        "club": "Young Boys",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Breel_Embolo",
+        "playerName": "Breel Embolo",
+        "pos": "FW",
+        "caps": 85,
+        "intlGoals": 23,
+        "club": "Rennes",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Dan_Ndoye",
+        "playerName": "Dan Ndoye",
+        "pos": "FW",
+        "caps": 29,
+        "intlGoals": 6,
+        "club": "Nottingham Forest",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rub%C3%A9n_Vargas",
+        "playerName": "Rubén Vargas",
+        "pos": "FW",
+        "caps": 60,
+        "intlGoals": 11,
+        "club": "Sevilla",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Noah_Okafor",
+        "playerName": "Noah Okafor",
+        "pos": "FW",
+        "caps": 24,
+        "intlGoals": 2,
+        "club": "Leeds United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Christian_Fassnacht",
+        "playerName": "Christian Fassnacht",
+        "pos": "MF",
+        "caps": 21,
+        "intlGoals": 4,
+        "club": "Young Boys",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Andi_Zeqiri",
+        "playerName": "Andi Zeqiri",
+        "pos": "FW",
+        "caps": 18,
+        "intlGoals": 1,
+        "club": "Widzew Łódź",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Cedric_Itten",
+        "playerName": "Cedric Itten",
+        "pos": "FW",
+        "caps": 13,
+        "intlGoals": 5,
+        "club": "Fortuna Düsseldorf",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Zeki_Amdouni",
+        "playerName": "Zeki Amdouni",
+        "pos": "FW",
+        "caps": 27,
+        "intlGoals": 11,
+        "club": "Burnley",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "Uruguay": {
+    "wikipediaPage": "Uruguay_national_football_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 31,
+    "players": [
+      {
+        "wikiSlug": "Sergio_Rochet",
+        "playerName": "Sergio Rochet",
+        "pos": "GK",
+        "caps": 35,
+        "intlGoals": 0,
+        "club": "Internacional",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Santiago_Mele",
+        "playerName": "Santiago Mele",
+        "pos": "GK",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "Monterrey",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Fernando_Muslera",
+        "playerName": "Fernando Muslera",
+        "pos": "GK",
+        "caps": 134,
+        "intlGoals": 0,
+        "club": "Estudiantes",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez",
+        "playerName": "José María Giménez",
+        "pos": "DEF",
+        "caps": 99,
+        "intlGoals": 8,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sebasti%C3%A1n_C%C3%A1ceres",
+        "playerName": "Sebastián Cáceres",
+        "pos": "DEF",
+        "caps": 24,
+        "intlGoals": 0,
+        "club": "América",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ronald_Ara%C3%BAjo",
+        "playerName": "Ronald Araújo",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 1,
+        "club": "Barcelona",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Guillermo_Varela",
+        "playerName": "Guillermo Varela",
+        "pos": "DEF",
+        "caps": 28,
+        "intlGoals": 0,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Math%C3%ADas_Olivera",
+        "playerName": "Mathías Olivera",
+        "pos": "DEF",
+        "caps": 35,
+        "intlGoals": 2,
+        "club": "Napoli",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mat%C3%ADas_Vi%C3%B1a",
+        "playerName": "Matías Viña",
+        "pos": "DEF",
+        "caps": 43,
+        "intlGoals": 1,
+        "club": "River Plate",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Santiago_Bueno",
+        "playerName": "Santiago Bueno",
+        "pos": "DEF",
+        "caps": 8,
+        "intlGoals": 0,
+        "club": "Wolverhampton Wanderers",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Jos%C3%A9_Luis_Rodr%C3%ADguez_(footballer,_born_1997)",
+        "playerName": "José Luis Rodríguez",
+        "pos": "DEF",
+        "caps": 5,
+        "intlGoals": 0,
+        "club": "Vasco da Gama",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joaqu%C3%ADn_Piquerez",
+        "playerName": "Joaquín Piquerez",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 0,
+        "club": "Palmeiras",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Manuel_Ugarte_(footballer)",
+        "playerName": "Manuel Ugarte",
+        "pos": "MF",
+        "caps": 36,
+        "intlGoals": 1,
+        "club": "Manchester United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Juan_Manuel_Sanabria",
+        "playerName": "Juan Manuel Sanabria",
+        "pos": "MF",
+        "caps": 5,
+        "intlGoals": 1,
+        "club": "Real Salt Lake",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicol%C3%A1s_de_la_Cruz",
+        "playerName": "Nicolás de la Cruz",
+        "pos": "MF",
+        "caps": 34,
+        "intlGoals": 5,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Emiliano_Mart%C3%ADnez_(footballer,_born_1999)",
+        "playerName": "Emiliano Martínez",
+        "pos": "MF",
+        "caps": 10,
+        "intlGoals": 0,
+        "club": "Palmeiras",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Giorgian_de_Arrascaeta",
+        "playerName": "Giorgian de Arrascaeta",
+        "pos": "MF",
+        "caps": 60,
+        "intlGoals": 13,
+        "club": "Flamengo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Federico_Valverde",
+        "playerName": "Federico Valverde",
+        "pos": "MF",
+        "caps": 73,
+        "intlGoals": 9,
+        "club": "Real Madrid",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maximiliano_Ara%C3%BAjo",
+        "playerName": "Maximiliano Araújo",
+        "pos": "MF",
+        "caps": 28,
+        "intlGoals": 3,
+        "club": "Sporting CP",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Nicol%C3%A1s_Fonseca",
+        "playerName": "Nicolás Fonseca",
+        "pos": "MF",
+        "caps": 7,
+        "intlGoals": 0,
+        "club": "Oviedo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Darwin_N%C3%BA%C3%B1ez",
+        "playerName": "Darwin Núñez",
+        "pos": "FW",
+        "caps": 38,
+        "intlGoals": 13,
+        "club": "Al-Hilal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Facundo_Pellistri",
+        "playerName": "Facundo Pellistri",
+        "pos": "FW",
+        "caps": 39,
+        "intlGoals": 2,
+        "club": "Panathinaikos",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Agust%C3%ADn_Canobbio",
+        "playerName": "Agustín Canobbio",
+        "pos": "FW",
+        "caps": 15,
+        "intlGoals": 1,
+        "club": "Fluminense",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brian_Rodr%C3%ADguez",
+        "playerName": "Brian Rodríguez",
+        "pos": "FW",
+        "caps": 32,
+        "intlGoals": 4,
+        "club": "América",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Federico_Vi%C3%B1as",
+        "playerName": "Federico Viñas",
+        "pos": "FW",
+        "caps": 11,
+        "intlGoals": 2,
+        "club": "Oviedo",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Facundo_Torres",
+        "playerName": "Facundo Torres",
+        "pos": "FW",
+        "caps": 23,
+        "intlGoals": 2,
+        "club": "Austin FC",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Agust%C3%ADn_%C3%81lvarez_(footballer,_born_May_2001)",
+        "playerName": "Agustín Álvarez",
+        "pos": "FW",
+        "caps": 6,
+        "intlGoals": 1,
+        "club": "Monza",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rodrigo_Aguirre",
+        "playerName": "Rodrigo Aguirre",
+        "pos": "FW",
+        "caps": 10,
+        "intlGoals": 3,
+        "club": "UANL",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Rodrigo_Bentancur",
+        "playerName": "Rodrigo Bentancur",
+        "pos": "MF",
+        "caps": 74,
+        "intlGoals": 3,
+        "club": "Tottenham Hotspur",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Nahitan_N%C3%A1ndez",
+        "playerName": "Nahitan Nández",
+        "pos": "MF",
+        "caps": 72,
+        "intlGoals": 0,
+        "club": "Al-Qadsiah",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Lucas_Torreira",
+        "playerName": "Lucas Torreira",
+        "pos": "MF",
+        "caps": 40,
+        "intlGoals": 0,
+        "club": "Galatasaray",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  },
+  "USA": {
+    "wikipediaPage": "United_States_men's_national_soccer_team",
+    "snapshot": "2026-05-10",
+    "squadSize": 41,
+    "players": [
+      {
+        "wikiSlug": "Matt_Turner_(soccer)",
+        "playerName": "Matt Turner",
+        "pos": "GK",
+        "caps": 53,
+        "intlGoals": 0,
+        "club": "New England Revolution",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Matt_Freese",
+        "playerName": "Matt Freese",
+        "pos": "GK",
+        "caps": 14,
+        "intlGoals": 0,
+        "club": "New York City FC",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Chris_Brady_(soccer)",
+        "playerName": "Chris Brady",
+        "pos": "GK",
+        "caps": 0,
+        "intlGoals": 0,
+        "club": "Chicago Fire",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Patrick_Schulte",
+        "playerName": "Patrick Schulte",
+        "pos": "GK",
+        "caps": 3,
+        "intlGoals": 0,
+        "club": "Columbus Crew",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Auston_Trusty",
+        "playerName": "Auston Trusty",
+        "pos": "DEF",
+        "caps": 6,
+        "intlGoals": 0,
+        "club": "Celtic",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Chris_Richards_(soccer)",
+        "playerName": "Chris Richards",
+        "pos": "DEF",
+        "caps": 36,
+        "intlGoals": 3,
+        "club": "Crystal Palace",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Antonee_Robinson",
+        "playerName": "Antonee Robinson",
+        "pos": "DEF",
+        "caps": 52,
+        "intlGoals": 4,
+        "club": "Fulham",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Miles_Robinson_(soccer)",
+        "playerName": "Miles Robinson",
+        "pos": "DEF",
+        "caps": 38,
+        "intlGoals": 3,
+        "club": "FC Cincinnati",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tim_Ream",
+        "playerName": "Tim Ream",
+        "pos": "DEF",
+        "caps": 80,
+        "intlGoals": 1,
+        "club": "Charlotte FC",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Alex_Freeman",
+        "playerName": "Alex Freeman",
+        "pos": "DEF",
+        "caps": 15,
+        "intlGoals": 2,
+        "club": "Villarreal",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Maximilian_Arfsten",
+        "playerName": "Maximilian Arfsten",
+        "pos": "DEF",
+        "caps": 18,
+        "intlGoals": 1,
+        "club": "Columbus Crew",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Joe_Scally",
+        "playerName": "Joe Scally",
+        "pos": "DEF",
+        "caps": 24,
+        "intlGoals": 0,
+        "club": "Borussia Mönchengladbach",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Mark_McKenzie_(soccer,_born_1999)",
+        "playerName": "Mark McKenzie",
+        "pos": "DEF",
+        "caps": 27,
+        "intlGoals": 0,
+        "club": "Toulouse",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Cristian_Roldan",
+        "playerName": "Cristian Roldan",
+        "pos": "MF",
+        "caps": 45,
+        "intlGoals": 0,
+        "club": "Seattle Sounders",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Tanner_Tessmann",
+        "playerName": "Tanner Tessmann",
+        "pos": "MF",
+        "caps": 14,
+        "intlGoals": 1,
+        "club": "Lyon",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Giovanni_Reyna",
+        "playerName": "Giovanni Reyna",
+        "pos": "MF",
+        "caps": 36,
+        "intlGoals": 9,
+        "club": "Borussia Mönchengladbach",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Weston_McKennie",
+        "playerName": "Weston McKennie",
+        "pos": "MF",
+        "caps": 64,
+        "intlGoals": 12,
+        "club": "Juventus",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Sebastian_Berhalter",
+        "playerName": "Sebastian Berhalter",
+        "pos": "MF",
+        "caps": 11,
+        "intlGoals": 1,
+        "club": "Vancouver Whitecaps",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Malik_Tillman",
+        "playerName": "Malik Tillman",
+        "pos": "MF",
+        "caps": 28,
+        "intlGoals": 3,
+        "club": "Bayer Leverkusen",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Aidan_Morris",
+        "playerName": "Aidan Morris",
+        "pos": "MF",
+        "caps": 14,
+        "intlGoals": 0,
+        "club": "Middlesbrough",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Ricardo_Pepi",
+        "playerName": "Ricardo Pepi",
+        "pos": "FW",
+        "caps": 35,
+        "intlGoals": 13,
+        "club": "PSV Eindhoven",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Christian_Pulisic",
+        "playerName": "Christian Pulisic",
+        "pos": "FW",
+        "caps": 84,
+        "intlGoals": 32,
+        "club": "AC Milan",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Brenden_Aaronson",
+        "playerName": "Brenden Aaronson",
+        "pos": "FW",
+        "caps": 57,
+        "intlGoals": 9,
+        "club": "Leeds United",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Folarin_Balogun",
+        "playerName": "Folarin Balogun",
+        "pos": "FW",
+        "caps": 25,
+        "intlGoals": 8,
+        "club": "Monaco &#91; a &#93;",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Timothy_Weah",
+        "playerName": "Timothy Weah",
+        "pos": "FW",
+        "caps": 49,
+        "intlGoals": 7,
+        "club": "Marseille",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Patrick_Agyemang_(soccer,_born_2000)",
+        "playerName": "Patrick Agyemang",
+        "pos": "FW",
+        "caps": 14,
+        "intlGoals": 6,
+        "club": "Derby County",
+        "age": null,
+        "squadSource": "current"
+      },
+      {
+        "wikiSlug": "Zack_Steffen",
+        "playerName": "Zack Steffen",
+        "pos": "GK",
+        "caps": 30,
+        "intlGoals": 0,
+        "club": "Colorado Rapids",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Sergi%C3%B1o_Dest",
+        "playerName": "Sergiño Dest",
+        "pos": "DEF",
+        "caps": 37,
+        "intlGoals": 2,
+        "club": "PSV Eindhoven",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Cameron_Carter-Vickers",
+        "playerName": "Cameron Carter-Vickers",
+        "pos": "DEF",
+        "caps": 19,
+        "intlGoals": 0,
+        "club": "Celtic",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Walker_Zimmerman",
+        "playerName": "Walker Zimmerman",
+        "pos": "DEF",
+        "caps": 46,
+        "intlGoals": 3,
+        "club": "Toronto FC",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Shaq_Moore",
+        "playerName": "Shaq Moore",
+        "pos": "DEF",
+        "caps": 21,
+        "intlGoals": 1,
+        "club": "FC Dallas",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Johnny_Cardoso",
+        "playerName": "Johnny Cardoso",
+        "pos": "MF",
+        "caps": 23,
+        "intlGoals": 0,
+        "club": "Atlético Madrid",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Tyler_Adams",
+        "playerName": "Tyler Adams",
+        "pos": "MF",
+        "caps": 52,
+        "intlGoals": 2,
+        "club": "Bournemouth",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Luca_de_la_Torre",
+        "playerName": "Luca de la Torre",
+        "pos": "MF",
+        "caps": 32,
+        "intlGoals": 1,
+        "club": "Charlotte FC",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Gianluca_Busio",
+        "playerName": "Gianluca Busio",
+        "pos": "MF",
+        "caps": 17,
+        "intlGoals": 1,
+        "club": "Venezia",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Djordje_Mihailovic",
+        "playerName": "Djordje Mihailovic",
+        "pos": "MF",
+        "caps": 11,
+        "intlGoals": 3,
+        "club": "Toronto FC",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Haji_Wright",
+        "playerName": "Haji Wright",
+        "pos": "FW",
+        "caps": 20,
+        "intlGoals": 7,
+        "club": "Coventry City",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Diego_Luna_(soccer,_born_2003)",
+        "playerName": "Diego Luna",
+        "pos": "FW",
+        "caps": 18,
+        "intlGoals": 4,
+        "club": "Real Salt Lake",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Josh_Sargent",
+        "playerName": "Josh Sargent",
+        "pos": "FW",
+        "caps": 29,
+        "intlGoals": 5,
+        "club": "Toronto FC",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Yunus_Musah",
+        "playerName": "Yunus Musah",
+        "pos": "FW",
+        "caps": 47,
+        "intlGoals": 1,
+        "club": "Atalanta",
+        "age": null,
+        "squadSource": "recent_callup"
+      },
+      {
+        "wikiSlug": "Brandon_V%C3%A1zquez",
+        "playerName": "Brandon Vázquez",
+        "pos": "FW",
+        "caps": 11,
+        "intlGoals": 4,
+        "club": "Austin FC",
+        "age": null,
+        "squadSource": "recent_callup"
+      }
+    ],
+    "squad_unverified": false
+  }
+}

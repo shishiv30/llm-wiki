@@ -1,0 +1,291 @@
+{
+  "placements": {
+    "A": [
+      "Mexico",
+      "South Africa",
+      "South Korea",
+      "Czech Republic"
+    ],
+    "B": [
+      "Canada",
+      "Bosnia and Herzegovina",
+      "Qatar",
+      "Switzerland"
+    ],
+    "C": [
+      "USA",
+      "Paraguay",
+      "Australia",
+      "Turkey"
+    ],
+    "D": [
+      "Brazil",
+      "Morocco",
+      "Haiti",
+      "Scotland"
+    ],
+    "E": [
+      "Germany",
+      "Curaçao",
+      "Ivory Coast",
+      "Ecuador"
+    ],
+    "F": [
+      "Netherlands",
+      "Sweden",
+      "Tunisia",
+      "Japan"
+    ],
+    "G": [
+      "Belgium",
+      "Egypt",
+      "Iran",
+      "New Zealand"
+    ],
+    "H": [
+      "Spain",
+      "Cape Verde",
+      "Saudi Arabia",
+      "Uruguay"
+    ],
+    "I": [
+      "Argentina",
+      "Algeria",
+      "Austria",
+      "Jordan"
+    ],
+    "J": [
+      "France",
+      "Norway",
+      "Senegal",
+      "Iraq"
+    ],
+    "K": [
+      "England",
+      "Croatia",
+      "Ghana",
+      "Panama"
+    ],
+    "L": [
+      "Portugal",
+      "DR Congo",
+      "Uzbekistan",
+      "Colombia"
+    ]
+  },
+  "r32": [
+    {
+      "id": 73,
+      "label": "2A vs 2B",
+      "home": "South Africa",
+      "away": "Bosnia and Herzegovina",
+      "winner": "South Africa"
+    },
+    {
+      "id": 74,
+      "label": "1C vs 2F",
+      "home": "USA",
+      "away": "Sweden",
+      "winner": "USA"
+    },
+    {
+      "id": 75,
+      "label": "1E vs 3(A/B/C/D/F)",
+      "home": "Germany",
+      "away": "South Korea",
+      "winner": "Germany"
+    },
+    {
+      "id": 76,
+      "label": "1F vs 2C",
+      "home": "Netherlands",
+      "away": "Paraguay",
+      "winner": "Netherlands"
+    },
+    {
+      "id": 77,
+      "label": "1A vs 3(C/E/F/H/I)",
+      "home": "Mexico",
+      "away": "Australia",
+      "winner": "Mexico"
+    },
+    {
+      "id": 78,
+      "label": "1I vs 3(C/D/F/G/H)",
+      "home": "Argentina",
+      "away": "Haiti",
+      "winner": "Argentina"
+    },
+    {
+      "id": 79,
+      "label": "2E vs 2I",
+      "home": "Curaçao",
+      "away": "Algeria",
+      "winner": "Curaçao"
+    },
+    {
+      "id": 80,
+      "label": "1D vs 3(B/E/F/I/J)",
+      "home": "Brazil",
+      "away": "Qatar",
+      "winner": "Brazil"
+    },
+    {
+      "id": 81,
+      "label": "1G vs 3(A/E/H/I/J)",
+      "home": "Belgium",
+      "away": "Ivory Coast",
+      "winner": "Belgium"
+    },
+    {
+      "id": 82,
+      "label": "1L vs 3(E/H/I/J/K)",
+      "home": "Portugal",
+      "away": "Saudi Arabia",
+      "winner": "Portugal"
+    },
+    {
+      "id": 83,
+      "label": "1B vs 3(E/F/G/I/J)",
+      "home": "Canada",
+      "away": "Tunisia",
+      "winner": "Canada"
+    },
+    {
+      "id": 84,
+      "label": "1H vs 2J",
+      "home": "Spain",
+      "away": "Norway",
+      "winner": "Spain"
+    },
+    {
+      "id": 85,
+      "label": "2K vs 2L",
+      "home": "Croatia",
+      "away": "DR Congo",
+      "winner": "Croatia"
+    },
+    {
+      "id": 86,
+      "label": "1J vs 2H",
+      "home": "France",
+      "away": "Cape Verde",
+      "winner": "France"
+    },
+    {
+      "id": 87,
+      "label": "1K vs 3(D/E/I/J/L)",
+      "home": "England",
+      "away": "Austria",
+      "winner": "England"
+    },
+    {
+      "id": 88,
+      "label": "2D vs 2G",
+      "home": "Morocco",
+      "away": "Egypt",
+      "winner": "Morocco"
+    }
+  ],
+  "r16": [
+    {
+      "code": "W73 vs W75",
+      "left": "South Africa",
+      "right": "Germany",
+      "winner": "Germany"
+    },
+    {
+      "code": "W74 vs W77",
+      "left": "USA",
+      "right": "Mexico",
+      "winner": "USA"
+    },
+    {
+      "code": "W76 vs W78",
+      "left": "Netherlands",
+      "right": "Argentina",
+      "winner": "Argentina"
+    },
+    {
+      "code": "W79 vs W80",
+      "left": "Curaçao",
+      "right": "Brazil",
+      "winner": "Brazil"
+    },
+    {
+      "code": "W81 vs W82",
+      "left": "Belgium",
+      "right": "Portugal",
+      "winner": "Portugal"
+    },
+    {
+      "code": "W83 vs W84",
+      "left": "Canada",
+      "right": "Spain",
+      "winner": "Spain"
+    },
+    {
+      "code": "W85 vs W87",
+      "left": "Croatia",
+      "right": "England",
+      "winner": "England"
+    },
+    {
+      "code": "W86 vs W88",
+      "left": "France",
+      "right": "Morocco",
+      "winner": "France"
+    }
+  ],
+  "qf": [
+    {
+      "code": "W89 vs W90",
+      "left": "Germany",
+      "right": "USA",
+      "winner": "Germany"
+    },
+    {
+      "code": "W93 vs W94",
+      "left": "Portugal",
+      "right": "Spain",
+      "winner": "Portugal"
+    },
+    {
+      "code": "W91 vs W92",
+      "left": "Argentina",
+      "right": "Brazil",
+      "winner": "Argentina"
+    },
+    {
+      "code": "W95 vs W96",
+      "left": "England",
+      "right": "France",
+      "winner": "England"
+    }
+  ],
+  "sf": [
+    {
+      "code": "W97 vs W98",
+      "left": "Germany",
+      "right": "Portugal",
+      "winner": "Portugal"
+    },
+    {
+      "code": "W99 vs W100",
+      "left": "Argentina",
+      "right": "England",
+      "winner": "Argentina"
+    }
+  ],
+  "final": {
+    "code": "W101 vs W102",
+    "left": "Portugal",
+    "right": "Argentina",
+    "winner": "Argentina"
+  },
+  "top3InQuarterFinals": [
+    "Argentina",
+    "Portugal"
+  ],
+  "collisionNotes": []
+}

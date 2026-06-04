@@ -1,0 +1,114 @@
+{
+  "generated": "2026-05-10T16:24:19.631Z",
+  "totals": {
+    "players": 586,
+    "layered": 586,
+    "wikiSnippet": 586,
+    "stillMissing": 0
+  },
+  "byCountry": {
+    "Argentina": {
+      "layered": 31,
+      "wikiSnippet": 31,
+      "stillMissing": 0,
+      "squadSize": 31
+    },
+    "Belgium": {
+      "layered": 31,
+      "wikiSnippet": 31,
+      "stillMissing": 0,
+      "squadSize": 31
+    },
+    "Brazil": {
+      "layered": 36,
+      "wikiSnippet": 36,
+      "stillMissing": 0,
+      "squadSize": 36
+    },
+    "Croatia": {
+      "layered": 31,
+      "wikiSnippet": 31,
+      "stillMissing": 0,
+      "squadSize": 31
+    },
+    "England": {
+      "layered": 37,
+      "wikiSnippet": 37,
+      "stillMissing": 0,
+      "squadSize": 37
+    },
+    "France": {
+      "layered": 32,
+      "wikiSnippet": 32,
+      "stillMissing": 0,
+      "squadSize": 32
+    },
+    "Germany": {
+      "layered": 33,
+      "wikiSnippet": 33,
+      "stillMissing": 0,
+      "squadSize": 33
+    },
+    "Japan": {
+      "layered": 40,
+      "wikiSnippet": 40,
+      "stillMissing": 0,
+      "squadSize": 40
+    },
+    "Mexico": {
+      "layered": 44,
+      "wikiSnippet": 44,
+      "stillMissing": 0,
+      "squadSize": 44
+    },
+    "Morocco": {
+      "layered": 43,
+      "wikiSnippet": 43,
+      "stillMissing": 0,
+      "squadSize": 43
+    },
+    "Netherlands": {
+      "layered": 29,
+      "wikiSnippet": 29,
+      "stillMissing": 0,
+      "squadSize": 29
+    },
+    "Norway": {
+      "layered": 28,
+      "wikiSnippet": 28,
+      "stillMissing": 0,
+      "squadSize": 28
+    },
+    "Portugal": {
+      "layered": 33,
+      "wikiSnippet": 33,
+      "stillMissing": 0,
+      "squadSize": 33
+    },
+    "Spain": {
+      "layered": 36,
+      "wikiSnippet": 36,
+      "stillMissing": 0,
+      "squadSize": 36
+    },
+    "Switzerland": {
+      "layered": 30,
+      "wikiSnippet": 30,
+      "stillMissing": 0,
+      "squadSize": 30
+    },
+    "Uruguay": {
+      "layered": 31,
+      "wikiSnippet": 31,
+      "stillMissing": 0,
+      "squadSize": 31
+    },
+    "USA": {
+      "layered": 41,
+      "wikiSnippet": 41,
+      "stillMissing": 0,
+      "squadSize": 41
+    }
+  },
+  "stillMissing": []
+}

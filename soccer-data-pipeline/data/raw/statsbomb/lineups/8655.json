@@ -1,0 +1,797 @@
+[
+  {
+    "team_id": 771,
+    "team_name": "France",
+    "lineup": [
+      {
+        "player_id": 3099,
+        "player_name": "Hugo Lloris",
+        "player_nickname": null,
+        "jersey_number": 1,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 1,
+            "position": "Goalkeeper",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 5476,
+        "player_name": "Benjamin Pavard",
+        "player_nickname": null,
+        "jersey_number": 2,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 2,
+            "position": "Right Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 2999,
+        "player_name": "Presnel Kimpembe",
+        "player_nickname": null,
+        "jersey_number": 3,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 5485,
+        "player_name": "Raphaël Varane",
+        "player_nickname": null,
+        "jersey_number": 4,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 3,
+            "position": "Right Center Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 5492,
+        "player_name": "Samuel Yves Umtiti",
+        "player_nickname": null,
+        "jersey_number": 5,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 5,
+            "position": "Left Center Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 20004,
+        "player_name": "Paul Pogba",
+        "player_nickname": null,
+        "jersey_number": 6,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 15,
+            "position": "Left Center Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 5487,
+        "player_name": "Antoine Griezmann",
+        "player_nickname": null,
+        "jersey_number": 7,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 19,
+            "position": "Center Attacking Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 3245,
+        "player_name": "Thomas Lemar",
+        "player_nickname": null,
+        "jersey_number": 8,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3604,
+        "player_name": "Olivier Giroud",
+        "player_nickname": null,
+        "jersey_number": 9,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 23,
+            "position": "Center Forward",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 3009,
+        "player_name": "Kylian Mbappé Lottin",
+        "player_nickname": null,
+        "jersey_number": 10,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 17,
+            "position": "Right Wing",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 5477,
+        "player_name": "Ousmane Dembélé",
+        "player_nickname": null,
+        "jersey_number": 11,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 5480,
+        "player_name": "Corentin Tolisso",
+        "player_nickname": null,
+        "jersey_number": 12,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3961,
+        "player_name": "N'Golo Kanté",
+        "player_nickname": null,
+        "jersey_number": 13,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 13,
+            "position": "Right Center Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90001,
+        "player_name": "Blaise Matuidi",
+        "player_nickname": null,
+        "jersey_number": 14,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 15,
+            "position": "Left Center Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 5737,
+        "player_name": "Steven Nzonzi",
+        "player_nickname": null,
+        "jersey_number": 15,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3543,
+        "player_name": "Steve Mandanda",
+        "player_nickname": null,
+        "jersey_number": 16,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3253,
+        "player_name": "Adil Rami",
+        "player_nickname": null,
+        "jersey_number": 17,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 2948,
+        "player_name": "Nabil Fekir",
+        "player_nickname": null,
+        "jersey_number": 18,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3446,
+        "player_name": "Djibril Sidibé",
+        "player_nickname": null,
+        "jersey_number": 19,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3254,
+        "player_name": "Florian Thauvin",
+        "player_nickname": null,
+        "jersey_number": 20,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 5484,
+        "player_name": "Lucas Hernández Pi",
+        "player_nickname": null,
+        "jersey_number": 21,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 6,
+            "position": "Left Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 3261,
+        "player_name": "Benjamin Mendy",
+        "player_nickname": null,
+        "jersey_number": 22,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 3379,
+        "player_name": "Alphonse Areola",
+        "player_nickname": null,
+        "jersey_number": 23,
+        "country": {
+          "id": 60,
+          "name": "France"
+        },
+        "cards": [],
+        "positions": []
+      }
+    ]
+  },
+  {
+    "team_id": 781,
+    "team_name": "Belgium",
+    "lineup": [
+      {
+        "player_id": 90200,
+        "player_name": "Thibaut Courtois",
+        "player_nickname": null,
+        "jersey_number": 1,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 1,
+            "position": "Goalkeeper",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90201,
+        "player_name": "Toby Alderweireld",
+        "player_nickname": null,
+        "jersey_number": 2,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 3,
+            "position": "Right Center Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90202,
+        "player_name": "Thomas Meunier",
+        "player_nickname": null,
+        "jersey_number": 3,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 2,
+            "position": "Right Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90203,
+        "player_name": "Vincent Kompany",
+        "player_nickname": null,
+        "jersey_number": 4,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90204,
+        "player_name": "Jan Vertonghen",
+        "player_nickname": null,
+        "jersey_number": 5,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 5,
+            "position": "Left Center Back",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90205,
+        "player_name": "Axel Witsel",
+        "player_nickname": null,
+        "jersey_number": 6,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 11,
+            "position": "Center Defensive Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90206,
+        "player_name": "Kevin De Bruyne",
+        "player_nickname": null,
+        "jersey_number": 7,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 19,
+            "position": "Center Attacking Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90207,
+        "player_name": "Marouane Fellaini",
+        "player_nickname": null,
+        "jersey_number": 8,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90208,
+        "player_name": "Romelu Lukaku",
+        "player_nickname": null,
+        "jersey_number": 9,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 23,
+            "position": "Center Forward",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90209,
+        "player_name": "Eden Hazard",
+        "player_nickname": null,
+        "jersey_number": 10,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 21,
+            "position": "Left Wing",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90210,
+        "player_name": "Dries Mertens",
+        "player_nickname": null,
+        "jersey_number": 11,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90211,
+        "player_name": "Nacer Chadli",
+        "player_nickname": null,
+        "jersey_number": 12,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 6332,
+        "player_name": "Thomas Vermaelen",
+        "player_nickname": null,
+        "jersey_number": 14,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90213,
+        "player_name": "Yannick Ferreira Carrasco",
+        "player_nickname": null,
+        "jersey_number": 13,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 21,
+            "position": "Left Wing",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90214,
+        "player_name": "Leander Dendoncker",
+        "player_nickname": null,
+        "jersey_number": 15,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90215,
+        "player_name": "Mousa Dembélé",
+        "player_nickname": null,
+        "jersey_number": 16,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": [
+          {
+            "position_id": 13,
+            "position": "Right Center Midfield",
+            "from": "00:00",
+            "to": null,
+            "from_period": 1,
+            "to_period": null,
+            "start_reason": "Starting XI",
+            "end_reason": "Final Whistle"
+          }
+        ]
+      },
+      {
+        "player_id": 90216,
+        "player_name": "Thorgan Hazard",
+        "player_nickname": null,
+        "jersey_number": 17,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90217,
+        "player_name": "Adnan Januzaj",
+        "player_nickname": null,
+        "jersey_number": 18,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90218,
+        "player_name": "Simon Mignolet",
+        "player_nickname": null,
+        "jersey_number": 19,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90219,
+        "player_name": "Michy Batshuayi",
+        "player_nickname": null,
+        "jersey_number": 20,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90220,
+        "player_name": "Dedryck Boyata",
+        "player_nickname": null,
+        "jersey_number": 21,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90221,
+        "player_name": "Christian Benteke",
+        "player_nickname": null,
+        "jersey_number": 22,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      },
+      {
+        "player_id": 90222,
+        "player_name": "Koen Casteels",
+        "player_nickname": null,
+        "jersey_number": 23,
+        "country": {
+          "id": 26,
+          "name": "Belgium"
+        },
+        "cards": [],
+        "positions": []
+      }
+    ]
+  }
+]

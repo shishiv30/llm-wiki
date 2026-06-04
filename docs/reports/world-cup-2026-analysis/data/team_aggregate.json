@@ -1,0 +1,4192 @@
+[
+  {
+    "country": "Argentina",
+    "intlGoals": 220,
+    "intlCaps": 1316,
+    "eplPlayersMatched": 0,
+    "squadSize": 31,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 713,
+    "defWorkComposite": 1960.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 26.46,
+    "gkWikiWeighted": 26.46,
+    "wikiGkAppsFallback": 63,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 31,
+    "wikiLeagueGoals": 155,
+    "wikiLeagueApps": 776,
+    "clubLeagueGoals": 155,
+    "clubLeagueApps": 776,
+    "clubGoalsPerApp": 0.2,
+    "clubSourceCounts": {
+      "split_2025_26": 23,
+      "split_2024_25": 4,
+      "stale_wikipedia_last_row": 1,
+      "calendar_year_league": 3
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.032,
+    "squadFormTop26Mean": 22.09,
+    "eliteTop11Mean": 41.49,
+    "eliteTop11ClubGoals": 119,
+    "eliteTop11IntlGoals": 204,
+    "recentFormScore": 122,
+    "recentFormFinishes": {
+      "WC 2022": "Champion"
+    },
+    "recentFormBreakdown": {
+      "score": 122,
+      "weightSum": 3.45,
+      "numeratorSum": 420.9,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 3.45,
+          "weightedProduct": 420.9
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 11,
+    "uclKnockoutRoster2425": 12,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 22.09,
+        "normalized0to100": 82.09,
+        "contribution": 22.99,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 41.49,
+        "normalized0to100": 90.31,
+        "contribution": 9.03,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 220,
+        "normalized0to100": 77.13,
+        "contribution": 7.71,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 42.45,
+        "normalized0to100": 100,
+        "contribution": 5,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.879,
+        "normalized0to100": 87.9,
+        "contribution": 4.4,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 155,
+        "normalized0to100": 62.55,
+        "contribution": 3.75,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 25.03,
+        "normalized0to100": 72.21,
+        "contribution": 5.05,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.2,
+        "normalized0to100": 94.12,
+        "contribution": 5.65,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1960.75,
+        "normalized0to100": 46.56,
+        "contribution": 0.93,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 26.46,
+        "normalized0to100": 19.05,
+        "contribution": 0.19,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 64.7,
+    "dataScoreBreakdownSumCheck": 64.7,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 122,
+      "dataScore": 64.7,
+      "products": {
+        "recentForm": 54.22,
+        "data": 35.94
+      },
+      "blendedScore": 90.17
+    },
+    "blendedScore": 90.17
+  },
+  {
+    "country": "Portugal",
+    "intlGoals": 263,
+    "intlCaps": 1201,
+    "eplPlayersMatched": 0,
+    "squadSize": 33,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 800,
+    "defWorkComposite": 2200,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 41.58,
+    "gkWikiWeighted": 41.58,
+    "wikiGkAppsFallback": 99,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 33,
+    "wikiLeagueGoals": 185,
+    "wikiLeagueApps": 899,
+    "clubLeagueGoals": 185,
+    "clubLeagueApps": 899,
+    "clubGoalsPerApp": 0.206,
+    "clubSourceCounts": {
+      "stale_wikipedia_last_row": 1,
+      "split_2025_26": 32
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.03,
+    "squadFormTop26Mean": 24.4,
+    "eliteTop11Mean": 43.92,
+    "eliteTop11ClubGoals": 110,
+    "eliteTop11IntlGoals": 239,
+    "recentFormScore": 64.6,
+    "recentFormFinishes": {
+      "WC 2022": "QF",
+      "Euro 2024": "QF",
+      "Nations League 2024-25": "Champion"
+    },
+    "recentFormBreakdown": {
+      "score": 64.6,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 765.1,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 3.55,
+          "weightedProduct": 433.1
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 1,
+        "qf": 1,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0.75
+      },
+      "season202425": {
+        "r16": 1,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0.25
+      }
+    },
+    "ucl2526Points": 0.75,
+    "ucl2425Points": 0.25,
+    "uclKnockoutRoster2526": 14,
+    "uclKnockoutRoster2425": 8,
+    "uefaComp": {
+      "ucl": {
+        "titles": 4,
+        "runnersUp": 5
+      },
+      "uel": {
+        "titles": 2,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 1
+      },
+      "weightedPoints": 41
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0.75,
+        "normalized0to100": 13.64,
+        "contribution": 2.45,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0.25,
+        "normalized0to100": 3.13,
+        "contribution": 0.06,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 24.4,
+        "normalized0to100": 100,
+        "contribution": 28,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 43.92,
+        "normalized0to100": 100,
+        "contribution": 10,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 263,
+        "normalized0to100": 100,
+        "contribution": 10,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 36.39,
+        "normalized0to100": 63.49,
+        "contribution": 3.17,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.909,
+        "normalized0to100": 90.91,
+        "contribution": 4.55,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 185,
+        "normalized0to100": 84.36,
+        "contribution": 5.06,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 27.24,
+        "normalized0to100": 100,
+        "contribution": 7,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.21,
+        "normalized0to100": 100,
+        "contribution": 6,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2200,
+        "normalized0to100": 68.7,
+        "contribution": 1.37,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 41.58,
+        "normalized0to100": 61.9,
+        "contribution": 0.62,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 78.29,
+    "dataScoreBreakdownSumCheck": 78.28,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 64.6,
+      "dataScore": 78.29,
+      "products": {
+        "recentForm": 28.71,
+        "data": 43.49
+      },
+      "blendedScore": 72.21
+    },
+    "blendedScore": 72.21
+  },
+  {
+    "country": "Spain",
+    "intlGoals": 170,
+    "intlCaps": 944,
+    "eplPlayersMatched": 0,
+    "squadSize": 36,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 793,
+    "defWorkComposite": 2180.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 55.02,
+    "gkWikiWeighted": 55.02,
+    "wikiGkAppsFallback": 131,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 36,
+    "wikiLeagueGoals": 124.6,
+    "wikiLeagueApps": 924,
+    "clubLeagueGoals": 124.6,
+    "clubLeagueApps": 924,
+    "clubGoalsPerApp": 0.135,
+    "clubSourceCounts": {
+      "split_2025_26": 36
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 18.14,
+    "eliteTop11Mean": 30.36,
+    "eliteTop11ClubGoals": 72,
+    "eliteTop11IntlGoals": 141,
+    "recentFormScore": 83.9,
+    "recentFormFinishes": {
+      "WC 2022": "R16",
+      "Euro 2024": "Champion",
+      "Nations League 2024-25": "Final"
+    },
+    "recentFormBreakdown": {
+      "score": 83.9,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 994.4,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 4.85,
+          "weightedProduct": 591.7
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 3.55,
+          "weightedProduct": 333.7
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 3,
+        "qf": 3,
+        "sf": 1,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 3.25
+      },
+      "season202425": {
+        "r16": 3,
+        "qf": 2,
+        "sf": 1,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 2.75
+      }
+    },
+    "ucl2526Points": 3.25,
+    "ucl2425Points": 2.75,
+    "uclKnockoutRoster2526": 23,
+    "uclKnockoutRoster2425": 20,
+    "uefaComp": {
+      "ucl": {
+        "titles": 20,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 14,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 7,
+        "runnersUp": 7
+      },
+      "weightedPoints": 165
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 3.25,
+        "normalized0to100": 59.09,
+        "contribution": 10.64,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 2.75,
+        "normalized0to100": 34.38,
+        "contribution": 0.69,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 18.14,
+        "normalized0to100": 51.47,
+        "contribution": 14.41,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 30.36,
+        "normalized0to100": 45.91,
+        "contribution": 4.59,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 170,
+        "normalized0to100": 50.53,
+        "contribution": 5.05,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 26.22,
+        "normalized0to100": 2.18,
+        "contribution": 0.11,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.883,
+        "normalized0to100": 88.33,
+        "contribution": 4.42,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 124.6,
+        "normalized0to100": 40.44,
+        "contribution": 2.43,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 25.67,
+        "normalized0to100": 80.18,
+        "contribution": 5.61,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.14,
+        "normalized0to100": 30.39,
+        "contribution": 1.82,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2180.75,
+        "normalized0to100": 66.92,
+        "contribution": 1.34,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 55.02,
+        "normalized0to100": 100,
+        "contribution": 1,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 52.11,
+    "dataScoreBreakdownSumCheck": 52.11,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 83.9,
+      "dataScore": 52.11,
+      "products": {
+        "recentForm": 37.29,
+        "data": 28.95
+      },
+      "blendedScore": 66.24
+    },
+    "blendedScore": 66.24
+  },
+  {
+    "country": "England",
+    "intlGoals": 168,
+    "intlCaps": 1115,
+    "eplPlayersMatched": 0,
+    "squadSize": 37,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 869,
+    "defWorkComposite": 2389.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 29.82,
+    "gkWikiWeighted": 29.82,
+    "wikiGkAppsFallback": 71,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 37,
+    "wikiLeagueGoals": 152,
+    "wikiLeagueApps": 940,
+    "clubLeagueGoals": 152,
+    "clubLeagueApps": 940,
+    "clubGoalsPerApp": 0.162,
+    "clubSourceCounts": {
+      "split_2025_26": 37
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 19.08,
+    "eliteTop11Mean": 33.73,
+    "eliteTop11ClubGoals": 101,
+    "eliteTop11IntlGoals": 147,
+    "recentFormScore": 63.3,
+    "recentFormFinishes": {
+      "WC 2022": "QF",
+      "Euro 2024": "Final",
+      "Nations League 2024-25": "LeaguePhase1st"
+    },
+    "recentFormBreakdown": {
+      "score": 63.3,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 750.1,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 4.85,
+          "weightedProduct": 455.9
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "LeaguePhase1st",
+          "basePoints": 44,
+          "medalBonus": 0,
+          "points": 44,
+          "weight": 3.55,
+          "weightedProduct": 156.2
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 6,
+        "qf": 2,
+        "sf": 1,
+        "finalists": 1,
+        "champion": 0,
+        "weightedPoints": 5.5
+      },
+      "season202425": {
+        "r16": 3,
+        "qf": 2,
+        "sf": 1,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 2.75
+      }
+    },
+    "ucl2526Points": 5.5,
+    "ucl2425Points": 2.75,
+    "uclKnockoutRoster2526": 23,
+    "uclKnockoutRoster2425": 11,
+    "uefaComp": {
+      "ucl": {
+        "titles": 15,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 10,
+        "runnersUp": 9
+      },
+      "cwc": {
+        "titles": 8,
+        "runnersUp": 5
+      },
+      "weightedPoints": 139.4
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 5.5,
+        "normalized0to100": 100,
+        "contribution": 18,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 2.75,
+        "normalized0to100": 34.38,
+        "contribution": 0.69,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 19.08,
+        "normalized0to100": 58.76,
+        "contribution": 16.45,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 33.73,
+        "normalized0to100": 59.35,
+        "contribution": 5.94,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 168,
+        "normalized0to100": 49.47,
+        "contribution": 4.95,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 30.14,
+        "normalized0to100": 25.76,
+        "contribution": 1.29,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.907,
+        "normalized0to100": 90.68,
+        "contribution": 4.53,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 152,
+        "normalized0to100": 60.36,
+        "contribution": 3.62,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 25.41,
+        "normalized0to100": 76.9,
+        "contribution": 5.38,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.16,
+        "normalized0to100": 56.86,
+        "contribution": 3.41,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2389.75,
+        "normalized0to100": 86.26,
+        "contribution": 1.73,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 29.82,
+        "normalized0to100": 28.57,
+        "contribution": 0.29,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 66.27,
+    "dataScoreBreakdownSumCheck": 66.28,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 63.3,
+      "dataScore": 66.27,
+      "products": {
+        "recentForm": 28.13,
+        "data": 36.82
+      },
+      "blendedScore": 64.95
+    },
+    "blendedScore": 64.95
+  },
+  {
+    "country": "France",
+    "intlGoals": 123,
+    "intlCaps": 971,
+    "eplPlayersMatched": 0,
+    "squadSize": 32,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 784,
+    "defWorkComposite": 2156,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 34.02,
+    "gkWikiWeighted": 34.02,
+    "wikiGkAppsFallback": 81,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 32,
+    "wikiLeagueGoals": 142,
+    "wikiLeagueApps": 865,
+    "clubLeagueGoals": 142,
+    "clubLeagueApps": 865,
+    "clubGoalsPerApp": 0.164,
+    "clubSourceCounts": {
+      "split_2025_26": 32
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 16.97,
+    "eliteTop11Mean": 29.32,
+    "eliteTop11ClubGoals": 105,
+    "eliteTop11IntlGoals": 106,
+    "recentFormScore": 76.5,
+    "recentFormFinishes": {
+      "WC 2022": "Final",
+      "Euro 2024": "SF",
+      "Nations League 2024-25": "Third"
+    },
+    "recentFormBreakdown": {
+      "score": 76.5,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 906.4,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 3.45,
+          "weightedProduct": 324.3
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 4.85,
+          "weightedProduct": 291
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Third",
+          "basePoints": 72,
+          "medalBonus": 10,
+          "points": 82,
+          "weight": 3.55,
+          "weightedProduct": 291.1
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 1,
+        "qf": 1,
+        "sf": 1,
+        "finalists": 1,
+        "champion": 0,
+        "weightedPoints": 3.75
+      },
+      "season202425": {
+        "r16": 2,
+        "qf": 1,
+        "sf": 1,
+        "finalists": 1,
+        "champion": 1,
+        "weightedPoints": 8
+      }
+    },
+    "ucl2526Points": 3.75,
+    "ucl2425Points": 8,
+    "uclKnockoutRoster2526": 19,
+    "uclKnockoutRoster2425": 21,
+    "uefaComp": {
+      "ucl": {
+        "titles": 2,
+        "runnersUp": 6
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 5
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 2
+      },
+      "weightedPoints": 30.2
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 3.75,
+        "normalized0to100": 68.18,
+        "contribution": 12.27,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 8,
+        "normalized0to100": 100,
+        "contribution": 2,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 16.97,
+        "normalized0to100": 42.4,
+        "contribution": 11.87,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 29.32,
+        "normalized0to100": 41.76,
+        "contribution": 4.18,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 123,
+        "normalized0to100": 25.53,
+        "contribution": 2.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 30.34,
+        "normalized0to100": 27.02,
+        "contribution": 1.35,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.925,
+        "normalized0to100": 92.5,
+        "contribution": 4.63,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 142,
+        "normalized0to100": 53.09,
+        "contribution": 3.19,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 27.03,
+        "normalized0to100": 97.34,
+        "contribution": 6.81,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.16,
+        "normalized0to100": 58.82,
+        "contribution": 3.53,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2156,
+        "normalized0to100": 64.63,
+        "contribution": 1.29,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 34.02,
+        "normalized0to100": 40.48,
+        "contribution": 0.4,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 54.08,
+    "dataScoreBreakdownSumCheck": 54.07,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 76.5,
+      "dataScore": 54.08,
+      "products": {
+        "recentForm": 34,
+        "data": 30.04
+      },
+      "blendedScore": 64.04
+    },
+    "blendedScore": 64.04
+  },
+  {
+    "country": "Brazil",
+    "intlGoals": 182,
+    "intlCaps": 1042,
+    "eplPlayersMatched": 0,
+    "squadSize": 36,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 777,
+    "defWorkComposite": 2136.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 44.52,
+    "gkWikiWeighted": 44.52,
+    "wikiGkAppsFallback": 106,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 36,
+    "wikiLeagueGoals": 158.2,
+    "wikiLeagueApps": 883,
+    "clubLeagueGoals": 158.2,
+    "clubLeagueApps": 883,
+    "clubGoalsPerApp": 0.179,
+    "clubSourceCounts": {
+      "calendar_year_league": 4,
+      "split_2025_26": 28,
+      "split_2024_25": 3,
+      "infobox_senior_stint": 1
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.028,
+    "squadFormTop26Mean": 18.74,
+    "eliteTop11Mean": 32.07,
+    "eliteTop11ClubGoals": 95.7,
+    "eliteTop11IntlGoals": 157,
+    "recentFormScore": 40,
+    "recentFormFinishes": {
+      "WC 2022": "QF"
+    },
+    "recentFormBreakdown": {
+      "score": 40,
+      "weightSum": 3.45,
+      "numeratorSum": 138,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 14,
+    "uclKnockoutRoster2425": 8,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 18.74,
+        "normalized0to100": 56.12,
+        "contribution": 15.71,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 32.07,
+        "normalized0to100": 52.73,
+        "contribution": 5.27,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 182,
+        "normalized0to100": 56.91,
+        "contribution": 5.69,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 28.94,
+        "normalized0to100": 18.59,
+        "contribution": 0.93,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.9,
+        "normalized0to100": 90,
+        "contribution": 4.5,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 158.2,
+        "normalized0to100": 64.87,
+        "contribution": 3.89,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.53,
+        "normalized0to100": 65.86,
+        "contribution": 4.61,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.18,
+        "normalized0to100": 73.53,
+        "contribution": 4.41,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2136.75,
+        "normalized0to100": 62.85,
+        "contribution": 1.26,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 44.52,
+        "normalized0to100": 70.24,
+        "contribution": 0.7,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 46.98,
+    "dataScoreBreakdownSumCheck": 46.97,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 40,
+      "dataScore": 46.98,
+      "products": {
+        "recentForm": 17.78,
+        "data": 26.1
+      },
+      "blendedScore": 43.88
+    },
+    "blendedScore": 43.88
+  },
+  {
+    "country": "Morocco",
+    "intlGoals": 137,
+    "intlCaps": 1112,
+    "eplPlayersMatched": 0,
+    "squadSize": 43,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 801,
+    "defWorkComposite": 2202.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 34.44,
+    "gkWikiWeighted": 34.44,
+    "wikiGkAppsFallback": 82,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 43,
+    "wikiLeagueGoals": 144,
+    "wikiLeagueApps": 883,
+    "clubLeagueGoals": 144,
+    "clubLeagueApps": 883,
+    "clubGoalsPerApp": 0.163,
+    "clubSourceCounts": {
+      "split_2025_26": 30,
+      "infobox_senior_stint": 9,
+      "split_2024_25": 4
+    },
+    "weakSourceCount": 9,
+    "weakRatio": 0.209,
+    "squadFormTop26Mean": 15.73,
+    "eliteTop11Mean": 26.2,
+    "eliteTop11ClubGoals": 90,
+    "eliteTop11IntlGoals": 105,
+    "recentFormScore": 60,
+    "recentFormFinishes": {
+      "WC 2022": "SF"
+    },
+    "recentFormBreakdown": {
+      "score": 60,
+      "weightSum": 3.45,
+      "numeratorSum": 207,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 3.45,
+          "weightedProduct": 207
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 3,
+    "uclKnockoutRoster2425": 4,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 15.73,
+        "normalized0to100": 32.79,
+        "contribution": 9.18,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 26.2,
+        "normalized0to100": 29.32,
+        "contribution": 2.93,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 137,
+        "normalized0to100": 32.98,
+        "contribution": 3.3,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 25.86,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.881,
+        "normalized0to100": 88.14,
+        "contribution": 4.41,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 144,
+        "normalized0to100": 54.55,
+        "contribution": 3.27,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 20.53,
+        "normalized0to100": 15.65,
+        "contribution": 1.1,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.16,
+        "normalized0to100": 57.84,
+        "contribution": 3.47,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2202.75,
+        "normalized0to100": 68.96,
+        "contribution": 1.38,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 34.44,
+        "normalized0to100": 41.67,
+        "contribution": 0.42,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 29.45,
+    "dataScoreBreakdownSumCheck": 29.46,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 60,
+      "dataScore": 29.45,
+      "products": {
+        "recentForm": 26.67,
+        "data": 16.36
+      },
+      "blendedScore": 43.03
+    },
+    "blendedScore": 43.03
+  },
+  {
+    "country": "Germany",
+    "intlGoals": 137,
+    "intlCaps": 900,
+    "eplPlayersMatched": 0,
+    "squadSize": 33,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 755,
+    "defWorkComposite": 2076.25,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 42,
+    "gkWikiWeighted": 42,
+    "wikiGkAppsFallback": 100,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 33,
+    "wikiLeagueGoals": 121,
+    "wikiLeagueApps": 855,
+    "clubLeagueGoals": 121,
+    "clubLeagueApps": 855,
+    "clubGoalsPerApp": 0.142,
+    "clubSourceCounts": {
+      "split_2025_26": 33
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 16.15,
+    "eliteTop11Mean": 27.76,
+    "eliteTop11ClubGoals": 64,
+    "eliteTop11IntlGoals": 129,
+    "recentFormScore": 37.3,
+    "recentFormFinishes": {
+      "WC 2022": "Group",
+      "Euro 2024": "QF",
+      "Nations League 2024-25": "Fourth"
+    },
+    "recentFormBreakdown": {
+      "score": 37.3,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 441.5,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Fourth",
+          "basePoints": 56,
+          "medalBonus": 4,
+          "points": 60,
+          "weight": 3.55,
+          "weightedProduct": 213
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 2,
+        "qf": 1,
+        "sf": 1,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 2
+      },
+      "season202425": {
+        "r16": 3,
+        "qf": 2,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 1.75
+      }
+    },
+    "ucl2526Points": 2,
+    "ucl2425Points": 1.75,
+    "uclKnockoutRoster2526": 13,
+    "uclKnockoutRoster2425": 13,
+    "uefaComp": {
+      "ucl": {
+        "titles": 8,
+        "runnersUp": 11
+      },
+      "uel": {
+        "titles": 7,
+        "runnersUp": 9
+      },
+      "cwc": {
+        "titles": 4,
+        "runnersUp": 4
+      },
+      "weightedPoints": 95.8
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 2,
+        "normalized0to100": 36.36,
+        "contribution": 6.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 1.75,
+        "normalized0to100": 21.88,
+        "contribution": 0.44,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 16.15,
+        "normalized0to100": 36.05,
+        "contribution": 10.09,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 27.76,
+        "normalized0to100": 35.54,
+        "contribution": 3.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 137,
+        "normalized0to100": 32.98,
+        "contribution": 3.3,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 27.27,
+        "normalized0to100": 8.51,
+        "contribution": 0.43,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.9,
+        "normalized0to100": 90,
+        "contribution": 4.5,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 121,
+        "normalized0to100": 37.82,
+        "contribution": 2.27,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 25.91,
+        "normalized0to100": 83.23,
+        "contribution": 5.83,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.14,
+        "normalized0to100": 37.25,
+        "contribution": 2.24,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2076.25,
+        "normalized0to100": 57.25,
+        "contribution": 1.15,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 42,
+        "normalized0to100": 63.1,
+        "contribution": 0.63,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 40.96,
+    "dataScoreBreakdownSumCheck": 40.98,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 37.3,
+      "dataScore": 40.96,
+      "products": {
+        "recentForm": 16.58,
+        "data": 22.76
+      },
+      "blendedScore": 39.33
+    },
+    "blendedScore": 39.33
+  },
+  {
+    "country": "Norway",
+    "intlGoals": 120,
+    "intlCaps": 786,
+    "eplPlayersMatched": 0,
+    "squadSize": 28,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 642,
+    "defWorkComposite": 1765.5,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 19.74,
+    "gkWikiWeighted": 19.74,
+    "wikiGkAppsFallback": 47,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 28,
+    "wikiLeagueGoals": 107,
+    "wikiLeagueApps": 689,
+    "clubLeagueGoals": 107,
+    "clubLeagueApps": 689,
+    "clubGoalsPerApp": 0.155,
+    "clubSourceCounts": {
+      "split_2025_26": 22,
+      "calendar_year": 6
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 15.86,
+    "eliteTop11Mean": 27.91,
+    "eliteTop11ClubGoals": 77,
+    "eliteTop11IntlGoals": 109,
+    "recentFormScore": 44,
+    "recentFormFinishes": {
+      "Nations League 2024-25": "LeaguePhase1st"
+    },
+    "recentFormBreakdown": {
+      "score": 44,
+      "weightSum": 3.55,
+      "numeratorSum": 156.2,
+      "terms": [
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "LeaguePhase1st",
+          "basePoints": 44,
+          "medalBonus": 0,
+          "points": 44,
+          "weight": 3.55,
+          "weightedProduct": 156.2
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 1,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0.25
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0.25,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 7,
+    "uclKnockoutRoster2425": 4,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0.25,
+        "normalized0to100": 4.55,
+        "contribution": 0.82,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 15.86,
+        "normalized0to100": 33.8,
+        "contribution": 9.46,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 27.91,
+        "normalized0to100": 36.14,
+        "contribution": 3.61,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 120,
+        "normalized0to100": 23.94,
+        "contribution": 2.39,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 28.07,
+        "normalized0to100": 13.33,
+        "contribution": 0.67,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.957,
+        "normalized0to100": 95.71,
+        "contribution": 4.79,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 107,
+        "normalized0to100": 27.64,
+        "contribution": 1.66,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.61,
+        "normalized0to100": 66.86,
+        "contribution": 4.68,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.16,
+        "normalized0to100": 50,
+        "contribution": 3,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1765.5,
+        "normalized0to100": 28.5,
+        "contribution": 0.57,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 19.74,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 31.65,
+    "dataScoreBreakdownSumCheck": 31.65,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 44,
+      "dataScore": 31.65,
+      "products": {
+        "recentForm": 19.56,
+        "data": 17.58
+      },
+      "blendedScore": 37.14
+    },
+    "blendedScore": 37.14
+  },
+  {
+    "country": "Netherlands",
+    "intlGoals": 161,
+    "intlCaps": 983,
+    "eplPlayersMatched": 0,
+    "squadSize": 29,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 634,
+    "defWorkComposite": 1743.5,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 27.72,
+    "gkWikiWeighted": 27.72,
+    "wikiGkAppsFallback": 66,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 29,
+    "wikiLeagueGoals": 75,
+    "wikiLeagueApps": 700,
+    "clubLeagueGoals": 75,
+    "clubLeagueApps": 700,
+    "clubGoalsPerApp": 0.107,
+    "clubSourceCounts": {
+      "split_2025_26": 28,
+      "calendar_year_league": 1
+    },
+    "weakSourceCount": 0,
+    "weakRatio": 0,
+    "squadFormTop26Mean": 16.36,
+    "eliteTop11Mean": 29.61,
+    "eliteTop11ClubGoals": 47,
+    "eliteTop11IntlGoals": 147,
+    "recentFormScore": 39.2,
+    "recentFormFinishes": {
+      "WC 2022": "QF",
+      "Euro 2024": "SF",
+      "Nations League 2024-25": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 39.2,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 464.5,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 4.85,
+          "weightedProduct": 291
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 2,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0.5
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0.5,
+    "uclKnockoutRoster2526": 13,
+    "uclKnockoutRoster2425": 8,
+    "uefaComp": {
+      "ucl": {
+        "titles": 6,
+        "runnersUp": 2
+      },
+      "uel": {
+        "titles": 4,
+        "runnersUp": 3
+      },
+      "cwc": {
+        "titles": 1,
+        "runnersUp": 1
+      },
+      "weightedPoints": 45.8
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0.5,
+        "normalized0to100": 6.25,
+        "contribution": 0.13,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 16.36,
+        "normalized0to100": 37.67,
+        "contribution": 10.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 29.61,
+        "normalized0to100": 42.92,
+        "contribution": 4.29,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 161,
+        "normalized0to100": 45.74,
+        "contribution": 4.57,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 33.9,
+        "normalized0to100": 48.44,
+        "contribution": 2.42,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.917,
+        "normalized0to100": 91.72,
+        "contribution": 4.59,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 75,
+        "normalized0to100": 4.36,
+        "contribution": 0.26,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.14,
+        "normalized0to100": 60.96,
+        "contribution": 4.27,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.11,
+        "normalized0to100": 2.94,
+        "contribution": 0.18,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1743.5,
+        "normalized0to100": 26.46,
+        "contribution": 0.53,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 27.72,
+        "normalized0to100": 22.62,
+        "contribution": 0.23,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 32.01,
+    "dataScoreBreakdownSumCheck": 32.02,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 39.2,
+      "dataScore": 32.01,
+      "products": {
+        "recentForm": 17.42,
+        "data": 17.78
+      },
+      "blendedScore": 35.21
+    },
+    "blendedScore": 35.21
+  },
+  {
+    "country": "Croatia",
+    "intlGoals": 164,
+    "intlCaps": 1253,
+    "eplPlayersMatched": 0,
+    "squadSize": 31,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 696,
+    "defWorkComposite": 1914,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 31.08,
+    "gkWikiWeighted": 31.08,
+    "wikiGkAppsFallback": 74,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 31,
+    "wikiLeagueGoals": 127,
+    "wikiLeagueApps": 770,
+    "clubLeagueGoals": 127,
+    "clubLeagueApps": 770,
+    "clubGoalsPerApp": 0.165,
+    "clubSourceCounts": {
+      "split_2025_26": 28,
+      "infobox_senior_stint": 1,
+      "split_2024_25": 1,
+      "calendar_year_league": 1
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.032,
+    "squadFormTop26Mean": 16.89,
+    "eliteTop11Mean": 29.98,
+    "eliteTop11ClubGoals": 96,
+    "eliteTop11IntlGoals": 147,
+    "recentFormScore": 24.6,
+    "recentFormFinishes": {
+      "WC 2022": "SF",
+      "Euro 2024": "Group",
+      "Nations League 2024-25": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 24.6,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 291,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 3.45,
+          "weightedProduct": 207
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 4.85,
+          "weightedProduct": 48.5
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 4,
+    "uclKnockoutRoster2425": 4,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 16.89,
+        "normalized0to100": 41.78,
+        "contribution": 11.7,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 29.98,
+        "normalized0to100": 44.4,
+        "contribution": 4.44,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 164,
+        "normalized0to100": 47.34,
+        "contribution": 4.73,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 40.42,
+        "normalized0to100": 87.75,
+        "contribution": 4.39,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.903,
+        "normalized0to100": 90.32,
+        "contribution": 4.52,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 127,
+        "normalized0to100": 42.18,
+        "contribution": 2.53,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.84,
+        "normalized0to100": 69.77,
+        "contribution": 4.88,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.17,
+        "normalized0to100": 59.8,
+        "contribution": 3.59,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1914,
+        "normalized0to100": 42.24,
+        "contribution": 0.84,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 31.08,
+        "normalized0to100": 32.14,
+        "contribution": 0.32,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 41.95,
+    "dataScoreBreakdownSumCheck": 41.94,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 24.6,
+      "dataScore": 41.95,
+      "products": {
+        "recentForm": 10.93,
+        "data": 23.31
+      },
+      "blendedScore": 34.24
+    },
+    "blendedScore": 34.24
+  },
+  {
+    "country": "Belgium",
+    "intlGoals": 237,
+    "intlCaps": 1178,
+    "eplPlayersMatched": 0,
+    "squadSize": 31,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 661,
+    "defWorkComposite": 1817.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 40.74,
+    "gkWikiWeighted": 40.74,
+    "wikiGkAppsFallback": 97,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 31,
+    "wikiLeagueGoals": 78.5,
+    "wikiLeagueApps": 758,
+    "clubLeagueGoals": 78.5,
+    "clubLeagueApps": 758,
+    "clubGoalsPerApp": 0.104,
+    "clubSourceCounts": {
+      "split_2025_26": 30,
+      "infobox_senior_stint": 1
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.032,
+    "squadFormTop26Mean": 19.77,
+    "eliteTop11Mean": 36.17,
+    "eliteTop11ClubGoals": 44,
+    "eliteTop11IntlGoals": 216,
+    "recentFormScore": 14.1,
+    "recentFormFinishes": {
+      "WC 2022": "Group",
+      "Euro 2024": "R16",
+      "Nations League 2024-25": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 14.1,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 167,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 4.85,
+          "weightedProduct": 97
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 1,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0.25
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0.25,
+    "uclKnockoutRoster2526": 5,
+    "uclKnockoutRoster2425": 10,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 1
+      },
+      "uel": {
+        "titles": 1,
+        "runnersUp": 2
+      },
+      "cwc": {
+        "titles": 3,
+        "runnersUp": 4
+      },
+      "weightedPoints": 15.6
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0.25,
+        "normalized0to100": 3.13,
+        "contribution": 0.06,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 19.77,
+        "normalized0to100": 64.11,
+        "contribution": 17.95,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 36.17,
+        "normalized0to100": 69.09,
+        "contribution": 6.91,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 237,
+        "normalized0to100": 86.17,
+        "contribution": 8.62,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 38,
+        "normalized0to100": 73.17,
+        "contribution": 3.66,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.865,
+        "normalized0to100": 86.45,
+        "contribution": 4.32,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 78.5,
+        "normalized0to100": 6.91,
+        "contribution": 0.41,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.45,
+        "normalized0to100": 64.9,
+        "contribution": 4.54,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.1,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1817.75,
+        "normalized0to100": 33.33,
+        "contribution": 0.67,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 40.74,
+        "normalized0to100": 59.52,
+        "contribution": 0.6,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 47.74,
+    "dataScoreBreakdownSumCheck": 47.74,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 14.1,
+      "dataScore": 47.74,
+      "products": {
+        "recentForm": 6.27,
+        "data": 26.52
+      },
+      "blendedScore": 32.79
+    },
+    "blendedScore": 32.79
+  },
+  {
+    "country": "USA",
+    "intlGoals": 149,
+    "intlCaps": 1255,
+    "eplPlayersMatched": 0,
+    "squadSize": 41,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 889,
+    "defWorkComposite": 2444.75,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 53.34,
+    "gkWikiWeighted": 53.34,
+    "wikiGkAppsFallback": 127,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 41,
+    "wikiLeagueGoals": 134.8,
+    "wikiLeagueApps": 1016,
+    "clubLeagueGoals": 134.8,
+    "clubLeagueApps": 1016,
+    "clubGoalsPerApp": 0.133,
+    "clubSourceCounts": {
+      "split_2024_25": 3,
+      "calendar_year_league": 11,
+      "split_2025_26": 25,
+      "infobox_senior_stint": 2
+    },
+    "weakSourceCount": 2,
+    "weakRatio": 0.049,
+    "squadFormTop26Mean": 18.09,
+    "eliteTop11Mean": 28.82,
+    "eliteTop11ClubGoals": 90.3,
+    "eliteTop11IntlGoals": 112,
+    "recentFormScore": 20,
+    "recentFormFinishes": {
+      "WC 2022": "R16"
+    },
+    "recentFormBreakdown": {
+      "score": 20,
+      "weightSum": 3.45,
+      "numeratorSum": 69,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 3,
+    "uclKnockoutRoster2425": 5,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 18.09,
+        "normalized0to100": 51.09,
+        "contribution": 14.3,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 28.82,
+        "normalized0to100": 39.77,
+        "contribution": 3.98,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 149,
+        "normalized0to100": 39.36,
+        "contribution": 3.94,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 30.61,
+        "normalized0to100": 28.63,
+        "contribution": 1.43,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.945,
+        "normalized0to100": 94.51,
+        "contribution": 4.73,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 134.8,
+        "normalized0to100": 47.85,
+        "contribution": 2.87,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 24.78,
+        "normalized0to100": 69.04,
+        "contribution": 4.83,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.13,
+        "normalized0to100": 28.43,
+        "contribution": 1.71,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2444.75,
+        "normalized0to100": 91.35,
+        "contribution": 1.83,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 53.34,
+        "normalized0to100": 95.24,
+        "contribution": 0.95,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 40.56,
+    "dataScoreBreakdownSumCheck": 40.57,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 20,
+      "dataScore": 40.56,
+      "products": {
+        "recentForm": 8.89,
+        "data": 22.53
+      },
+      "blendedScore": 31.42
+    },
+    "blendedScore": 31.42
+  },
+  {
+    "country": "Mexico",
+    "intlGoals": 155,
+    "intlCaps": 1554,
+    "eplPlayersMatched": 0,
+    "squadSize": 44,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 923,
+    "defWorkComposite": 2538.25,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 43.26,
+    "gkWikiWeighted": 43.26,
+    "wikiGkAppsFallback": 103,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 44,
+    "wikiLeagueGoals": 206.5,
+    "wikiLeagueApps": 1026,
+    "clubLeagueGoals": 206.5,
+    "clubLeagueApps": 1026,
+    "clubGoalsPerApp": 0.201,
+    "clubSourceCounts": {
+      "split_2025_26": 22,
+      "split_2024_25": 11,
+      "infobox_senior_stint": 10,
+      "most_recent_fallback": 1
+    },
+    "weakSourceCount": 11,
+    "weakRatio": 0.25,
+    "squadFormTop26Mean": 18.1,
+    "eliteTop11Mean": 30.17,
+    "eliteTop11ClubGoals": 160.5,
+    "eliteTop11IntlGoals": 113,
+    "recentFormScore": 10,
+    "recentFormFinishes": {
+      "WC 2022": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 10,
+      "weightSum": 3.45,
+      "numeratorSum": 34.5,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 0,
+    "uclKnockoutRoster2425": 1,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 18.1,
+        "normalized0to100": 51.16,
+        "contribution": 14.33,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 30.17,
+        "normalized0to100": 45.15,
+        "contribution": 4.52,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 155,
+        "normalized0to100": 42.55,
+        "contribution": 4.26,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 35.32,
+        "normalized0to100": 57,
+        "contribution": 2.85,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.918,
+        "normalized0to100": 91.82,
+        "contribution": 4.59,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 206.5,
+        "normalized0to100": 100,
+        "contribution": 6,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 23.32,
+        "normalized0to100": 50.65,
+        "contribution": 3.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.2,
+        "normalized0to100": 95.1,
+        "contribution": 5.71,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2538.25,
+        "normalized0to100": 100,
+        "contribution": 2,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 43.26,
+        "normalized0to100": 66.67,
+        "contribution": 0.67,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 48.46,
+    "dataScoreBreakdownSumCheck": 48.48,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 10,
+      "dataScore": 48.46,
+      "products": {
+        "recentForm": 4.44,
+        "data": 26.92
+      },
+      "blendedScore": 31.37
+    },
+    "blendedScore": 31.37
+  },
+  {
+    "country": "Japan",
+    "intlGoals": 168,
+    "intlCaps": 1054,
+    "eplPlayersMatched": 0,
+    "squadSize": 40,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 798,
+    "defWorkComposite": 2194.5,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 34.86,
+    "gkWikiWeighted": 34.86,
+    "wikiGkAppsFallback": 83,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 40,
+    "wikiLeagueGoals": 120.5,
+    "wikiLeagueApps": 881,
+    "clubLeagueGoals": 120.5,
+    "clubLeagueApps": 881,
+    "clubGoalsPerApp": 0.137,
+    "clubSourceCounts": {
+      "split_2025_26": 28,
+      "most_recent_fallback": 2,
+      "calendar_year_league": 7,
+      "split_2024_25": 2,
+      "infobox_senior_stint": 1
+    },
+    "weakSourceCount": 3,
+    "weakRatio": 0.075,
+    "squadFormTop26Mean": 17.61,
+    "eliteTop11Mean": 28.47,
+    "eliteTop11ClubGoals": 65,
+    "eliteTop11IntlGoals": 128,
+    "recentFormScore": 20,
+    "recentFormFinishes": {
+      "WC 2022": "R16"
+    },
+    "recentFormBreakdown": {
+      "score": 20,
+      "weightSum": 3.45,
+      "numeratorSum": 69,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 2,
+    "uclKnockoutRoster2425": 4,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 17.61,
+        "normalized0to100": 47.36,
+        "contribution": 13.26,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 28.47,
+        "normalized0to100": 38.37,
+        "contribution": 3.84,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 168,
+        "normalized0to100": 49.47,
+        "contribution": 4.95,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 26.35,
+        "normalized0to100": 2.95,
+        "contribution": 0.15,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.925,
+        "normalized0to100": 92.5,
+        "contribution": 4.63,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 120.5,
+        "normalized0to100": 37.45,
+        "contribution": 2.25,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 22.03,
+        "normalized0to100": 34.39,
+        "contribution": 2.41,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.14,
+        "normalized0to100": 32.35,
+        "contribution": 1.94,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 2194.5,
+        "normalized0to100": 68.19,
+        "contribution": 1.36,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 34.86,
+        "normalized0to100": 42.86,
+        "contribution": 0.43,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 35.21,
+    "dataScoreBreakdownSumCheck": 35.22,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 20,
+      "dataScore": 35.21,
+      "products": {
+        "recentForm": 8.89,
+        "data": 19.56
+      },
+      "blendedScore": 28.45
+    },
+    "blendedScore": 28.45
+  },
+  {
+    "country": "Switzerland",
+    "intlGoals": 123,
+    "intlCaps": 1132,
+    "eplPlayersMatched": 0,
+    "squadSize": 30,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 607,
+    "defWorkComposite": 1669.25,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 34.02,
+    "gkWikiWeighted": 34.02,
+    "wikiGkAppsFallback": 81,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 30,
+    "wikiLeagueGoals": 85,
+    "wikiLeagueApps": 688,
+    "clubLeagueGoals": 85,
+    "clubLeagueApps": 688,
+    "clubGoalsPerApp": 0.124,
+    "clubSourceCounts": {
+      "split_2025_26": 28,
+      "stale_wikipedia_last_row": 1,
+      "split_2024_25": 1
+    },
+    "weakSourceCount": 1,
+    "weakRatio": 0.033,
+    "squadFormTop26Mean": 14.37,
+    "eliteTop11Mean": 22.61,
+    "eliteTop11ClubGoals": 46,
+    "eliteTop11IntlGoals": 102,
+    "recentFormScore": 25.2,
+    "recentFormFinishes": {
+      "WC 2022": "R16",
+      "Euro 2024": "QF",
+      "Nations League 2024-25": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 25.2,
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 298.5,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 0,
+    "uclKnockoutRoster2425": 3,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 14.37,
+        "normalized0to100": 22.25,
+        "contribution": 6.23,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 22.61,
+        "normalized0to100": 15,
+        "contribution": 1.5,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 123,
+        "normalized0to100": 25.53,
+        "contribution": 2.55,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 37.73,
+        "normalized0to100": 71.56,
+        "contribution": 3.58,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.91,
+        "normalized0to100": 91,
+        "contribution": 4.55,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 85,
+        "normalized0to100": 11.64,
+        "contribution": 0.7,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 22.93,
+        "normalized0to100": 45.81,
+        "contribution": 3.21,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.12,
+        "normalized0to100": 19.61,
+        "contribution": 1.18,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1669.25,
+        "normalized0to100": 19.59,
+        "contribution": 0.39,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 34.02,
+        "normalized0to100": 40.48,
+        "contribution": 0.4,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 24.29,
+    "dataScoreBreakdownSumCheck": 24.29,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 25.2,
+      "dataScore": 24.29,
+      "products": {
+        "recentForm": 11.2,
+        "data": 13.49
+      },
+      "blendedScore": 24.69
+    },
+    "blendedScore": 24.69
+  },
+  {
+    "country": "Uruguay",
+    "intlGoals": 75,
+    "intlCaps": 1078,
+    "eplPlayersMatched": 0,
+    "squadSize": 31,
+    "coverageEpl": 0,
+    "eplGoals": 0,
+    "eplAssists": 0,
+    "eplXG": 0,
+    "eplXAG": 0,
+    "eplTackles": 0,
+    "eplDefActions": 0,
+    "wikiOutfieldAppsNonEpl": 530,
+    "defWorkComposite": 1457.5,
+    "eplGkSaves": 0,
+    "eplGkCleanSheets": 0,
+    "gkComposite": 28.56,
+    "gkWikiWeighted": 28.56,
+    "wikiGkAppsFallback": 68,
+    "eplThreat": 0,
+    "eplMinutes": 0,
+    "wikiPlayersSnippets": 31,
+    "wikiLeagueGoals": 69,
+    "wikiLeagueApps": 598,
+    "clubLeagueGoals": 69,
+    "clubLeagueApps": 598,
+    "clubGoalsPerApp": 0.115,
+    "clubSourceCounts": {
+      "calendar_year_league": 6,
+      "most_recent_fallback": 3,
+      "split_2024_25": 3,
+      "split_2025_26": 12,
+      "stale_wikipedia_last_row": 3,
+      "infobox_senior_stint": 4
+    },
+    "weakSourceCount": 10,
+    "weakRatio": 0.323,
+    "squadFormTop26Mean": 11.5,
+    "eliteTop11Mean": 18.85,
+    "eliteTop11ClubGoals": 52,
+    "eliteTop11IntlGoals": 62,
+    "recentFormScore": 10,
+    "recentFormFinishes": {
+      "WC 2022": "Group"
+    },
+    "recentFormBreakdown": {
+      "score": 10,
+      "weightSum": 3.45,
+      "numeratorSum": 34.5,
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        }
+      ]
+    },
+    "uclRecent": {
+      "season202526": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      },
+      "season202425": {
+        "r16": 0,
+        "qf": 0,
+        "sf": 0,
+        "finalists": 0,
+        "champion": 0,
+        "weightedPoints": 0
+      }
+    },
+    "ucl2526Points": 0,
+    "ucl2425Points": 0,
+    "uclKnockoutRoster2526": 6,
+    "uclKnockoutRoster2425": 3,
+    "uefaComp": {
+      "ucl": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "uel": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "cwc": {
+        "titles": 0,
+        "runnersUp": 0
+      },
+      "weightedPoints": 0
+    },
+    "dataScoreBreakdown": [
+      {
+        "key": "ucl2526",
+        "weight": 0.18,
+        "description": "Federation-level UCL 2025–26: weighted counts of clubs registered in each nation (R16→final). Structural depth only; player→national-team club output is in squadForm + league features plus uclKnockoutRoster2526 on teamAgg (diagnostic). Prefer data/ucl_recent_snapshot.json when present.",
+        "rawMetric": "ucl2526Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ucl2425",
+        "weight": 0.02,
+        "description": "Completed 2024-25 UCL season (same nation formula); low weight so the mix stays anchored on the current campaign.",
+        "rawMetric": "ucl2425Points",
+        "raw": 0,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "squadFormTop26",
+        "weight": 0.28,
+        "description": "Mean of the top 26 playerLatestFormScore on the modeled roster (player→nation): intl output + blended club league row (0.65×split 2025–26 + 0.35×calendar 2026 when both exist), age-weighted.",
+        "rawMetric": "squadFormTop26Mean",
+        "raw": 11.5,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "eliteTop11Form",
+        "weight": 0.1,
+        "description": "Mean of the top 11 playerLatestFormScore on the modeled roster (elite core / World Cup–sized group), same per-player formula as squadFormTop26.",
+        "rawMetric": "eliteTop11Mean",
+        "raw": 18.85,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlGoals",
+        "weight": 0.1,
+        "description": "Sum of Wikipedia squad table international goals.",
+        "rawMetric": "Sum of intl goals over modeled squad",
+        "raw": 75,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "intlCapsPerSlot",
+        "weight": 0.05,
+        "description": "Average caps per roster slot (experience proxy).",
+        "rawMetric": "intlCaps / squadSize",
+        "raw": 34.77,
+        "normalized0to100": 53.73,
+        "contribution": 2.69,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "ageCurve",
+        "weight": 0.05,
+        "description": "Squad mean of age weights: age 24–29 → 1.0; 20–23 or 30–32 → 0.85; other numeric ages → 0.7; missing → 0.85.",
+        "rawMetric": "Mean ageWeight(age) × 100",
+        "raw": 0.947,
+        "normalized0to100": 94.68,
+        "contribution": 4.73,
+        "scaledByMinMaxAcrossNations": false
+      },
+      {
+        "key": "clubGoals",
+        "weight": 0.06,
+        "description": "Sum of clubLayer league goals per roster (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueGoals",
+        "raw": 69,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubAppsPerSlot",
+        "weight": 0.07,
+        "description": "League apps per slot from clubLayer (after split/2026 blend when applicable).",
+        "rawMetric": "clubLeagueApps / squadSize",
+        "raw": 19.29,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "clubGoalsPerApp",
+        "weight": 0.06,
+        "description": "League goals per app (efficiency).",
+        "rawMetric": "clubGoalsPerApp",
+        "raw": 0.12,
+        "normalized0to100": 10.78,
+        "contribution": 0.65,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "defWork",
+        "weight": 0.02,
+        "description": "Outfield workload proxy: 2.75 × Σ clubLayer.apps (no Opta tackles); downweighted vs direct league production.",
+        "rawMetric": "defWorkComposite",
+        "raw": 1457.5,
+        "normalized0to100": 0,
+        "contribution": 0,
+        "scaledByMinMaxAcrossNations": true
+      },
+      {
+        "key": "gkComposite",
+        "weight": 0.01,
+        "description": "GK saves + 5×clean sheets (zero without Opta) + Σ (GK clubLayer.apps or fallback wiki primary leagueApps × 0.42); aligned with blended clubLayer used in playerLatestFormScore for GKs.",
+        "rawMetric": "gkComposite",
+        "raw": 28.56,
+        "normalized0to100": 25,
+        "contribution": 0.25,
+        "scaledByMinMaxAcrossNations": true
+      }
+    ],
+    "dataScore": 8.32,
+    "dataScoreBreakdownSumCheck": 8.32,
+    "blendBreakdown": {
+      "formula": "(4/9)×recentFormScore + (5/9)×dataScore",
+      "weights": {
+        "recentForm": 0.4444444444444444,
+        "data": 0.5555555555555556
+      },
+      "recentFormScore": 10,
+      "dataScore": 8.32,
+      "products": {
+        "recentForm": 4.44,
+        "data": 4.62
+      },
+      "blendedScore": 9.07
+    },
+    "blendedScore": 9.07
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-05-10T04:26:37.231Z",
+  "sources": {
+    "championsLeague": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+    "europaLeague": "https://en.wikipedia.org/wiki/UEFA_Europa_League",
+    "cupWinnersCup": "https://en.wikipedia.org/wiki/List_of_UEFA_Cup_Winners%27_Cup_finals",
+    "championsLeagueFinalsList": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+  },
+  "parseNotes": "UCL/UEL titles and runners-up from English Wikipedia 'Performance(s) in finals by nation' tables; CWC from repo static (no single aggregate table on wiki). Fetch log: Fetched knockout 2025–26 UEFA Champions League knockout phase; Fetched final 2026 UEFA Champions League final; Fetched knockout 2024–25 UEFA Champions League knockout phase; Fetched final 2025 UEFA Champions League final; Fetched List of European Cup and UEFA Champions League finals; Fetched UEFA Europa League.",
+  "ucl": {
+    "Spain": {
+      "titles": 20,
+      "runnersUp": 11
+    },
+    "England": {
+      "titles": 15,
+      "runnersUp": 11
+    },
+    "Italy": {
+      "titles": 12,
+      "runnersUp": 18
+    },
+    "Germany": {
+      "titles": 8,
+      "runnersUp": 11
+    },
+    "Netherlands": {
+      "titles": 6,
+      "runnersUp": 2
+    },
+    "Portugal": {
+      "titles": 4,
+      "runnersUp": 5
+    },
+    "France": {
+      "titles": 2,
+      "runnersUp": 6
+    },
+    "Belgium": {
+      "titles": 0,
+      "runnersUp": 1
+    }
+  },
+  "uel": {
+    "Spain": {
+      "titles": 14,
+      "runnersUp": 5
+    },
+    "England": {
+      "titles": 10,
+      "runnersUp": 9
+    },
+    "Italy": {
+      "titles": 10,
+      "runnersUp": 8
+    },
+    "Germany": {
+      "titles": 7,
+      "runnersUp": 9
+    },
+    "Netherlands": {
+      "titles": 4,
+      "runnersUp": 3
+    },
+    "Portugal": {
+      "titles": 2,
+      "runnersUp": 5
+    },
+    "France": {
+      "titles": 0,
+      "runnersUp": 5
+    },
+    "Belgium": {
+      "titles": 1,
+      "runnersUp": 2
+    },
+    "Switzerland": {
+      "titles": 0,
+      "runnersUp": 0
+    }
+  },
+  "cwc": {
+    "England": {
+      "titles": 8,
+      "runnersUp": 5
+    },
+    "Spain": {
+      "titles": 7,
+      "runnersUp": 7
+    },
+    "Italy": {
+      "titles": 7,
+      "runnersUp": 4
+    },
+    "Germany": {
+      "titles": 4,
+      "runnersUp": 4
+    },
+    "Belgium": {
+      "titles": 3,
+      "runnersUp": 4
+    },
+    "France": {
+      "titles": 1,
+      "runnersUp": 2
+    },
+    "Netherlands": {
+      "titles": 1,
+      "runnersUp": 1
+    },
+    "Portugal": {
+      "titles": 1,
+      "runnersUp": 1
+    }
+  }
+}

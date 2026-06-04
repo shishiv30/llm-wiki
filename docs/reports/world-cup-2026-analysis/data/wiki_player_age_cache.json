@@ -1,0 +1,10232 @@
+{
+  "Juan_Musso": {
+    "age": 31,
+    "bday": "1994-05-06",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ger%C3%B3nimo_Rulli": {
+    "age": 33,
+    "bday": "1992-05-20",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Emiliano_Mart%C3%ADnez": {
+    "age": 33,
+    "bday": "1992-09-02",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 6,
+      "afc": 0,
+      "total": 8
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Mart%C3%ADnez_Quarta": {
+    "age": 29,
+    "bday": "1996-05-10",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicol%C3%A1s_Tagliafico": {
+    "age": 33,
+    "bday": "1992-08-31",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Agust%C3%ADn_Giay": {
+    "age": 22,
+    "bday": "2004-01-16",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcos_Acu%C3%B1a": {
+    "age": 34,
+    "bday": "1991-10-28",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Cristian_Romero": {
+    "age": 28,
+    "bday": "1998-04-27",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 4,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicol%C3%A1s_Otamendi": {
+    "age": 38,
+    "bday": "1988-02-12",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 4,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Nahuel_Molina": {
+    "age": 28,
+    "bday": "1998-04-06",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Leandro_Paredes": {
+    "age": 31,
+    "bday": "1994-06-29",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 3,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Valent%C3%ADn_Barco": {
+    "age": 21,
+    "bday": "2004-07-23",
+    "height": 1.7,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rodrigo_De_Paul": {
+    "age": 31,
+    "bday": "1994-05-24",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 4,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Thiago_Almada": {
+    "age": 25,
+    "bday": "2001-04-26",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Exequiel_Palacios": {
+    "age": 27,
+    "bday": "1998-10-05",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "M%C3%A1ximo_Perrone": {
+    "age": 23,
+    "bday": "2003-01-07",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Giuliano_Simeone": {
+    "age": 23,
+    "bday": "2002-12-18",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nico_Paz": {
+    "age": 21,
+    "bday": "2004-09-08",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexis_Mac_Allister": {
+    "age": 27,
+    "bday": "1998-12-24",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Enzo_Fern%C3%A1ndez": {
+    "age": 25,
+    "bday": "2001-01-17",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 1,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Juli%C3%A1n_Alvarez": {
+    "age": 26,
+    "bday": "2000-01-31",
+    "height": 1.73,
+    "foot": "right",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Lionel_Messi": {
+    "age": 38,
+    "bday": "1987-06-24",
+    "height": 1.7,
+    "foot": "left",
+    "honours": {
+      "ucl": 10,
+      "euro": 0,
+      "wc": 6,
+      "copa": 5,
+      "afc": 0,
+      "total": 21
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicol%C3%A1s_Gonz%C3%A1lez_(footballer,_born_1998)": {
+    "age": 28,
+    "bday": "1998-04-06",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Jos%C3%A9_Manuel_L%C3%B3pez_(footballer)": {
+    "age": 25,
+    "bday": "2000-12-06",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Franco_Mastantuono": {
+    "age": 18,
+    "bday": "2007-08-14",
+    "height": 1.78,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gianluca_Prestianni": {
+    "age": 20,
+    "bday": "2006-01-31",
+    "height": 1.66,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Senne_Lammens": {
+    "age": 23,
+    "bday": "2002-07-07",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maarten_Vandevoordt": {
+    "age": 24,
+    "bday": "2002-02-26",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matz_Sels": {
+    "age": 34,
+    "bday": "1992-02-26",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Zeno_Debast": {
+    "age": 22,
+    "bday": "2003-10-24",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Arthur_Theate": {
+    "age": 25,
+    "bday": "2000-05-25",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Brandon_Mechele": {
+    "age": 33,
+    "bday": "1993-01-28",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maxim_De_Cuyper": {
+    "age": 25,
+    "bday": "2000-12-22",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Thomas_Meunier": {
+    "age": 34,
+    "bday": "1991-09-12",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Koni_De_Winter": {
+    "age": 23,
+    "bday": "2002-06-12",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joaquin_Seys": {
+    "age": 21,
+    "bday": "2005-03-28",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nathan_Ngoy": {
+    "age": 22,
+    "bday": "2003-06-10",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Timothy_Castagne": {
+    "age": 30,
+    "bday": "1995-12-05",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Axel_Witsel": {
+    "age": 37,
+    "bday": "1989-01-12",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_De_Bruyne": {
+    "age": 34,
+    "bday": "1991-06-28",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 7,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 9
+    },
+    "updated": "2026-05-04"
+  },
+  "Youri_Tielemans": {
+    "age": 28,
+    "bday": "1997-05-07",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Charles_De_Ketelaere": {
+    "age": 25,
+    "bday": "2001-03-10",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicolas_Raskin": {
+    "age": 25,
+    "bday": "2001-02-23",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Amadou_Onana": {
+    "age": 24,
+    "bday": "2001-08-16",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nathan_De_Cat": {
+    "age": 17,
+    "bday": "2008-07-19",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lo%C3%AFs_Openda": {
+    "age": 26,
+    "bday": "2000-02-16",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "J%C3%A9r%C3%A9my_Doku": {
+    "age": 23,
+    "bday": "2002-05-27",
+    "height": 1.73,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dodi_Luk%C3%A9bakio": {
+    "age": 28,
+    "bday": "1997-09-24",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Stassin": {
+    "age": 21,
+    "bday": "2004-11-29",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexis_Saelemaekers": {
+    "age": 26,
+    "bday": "1999-06-27",
+    "height": 1.8,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mika_Godts": {
+    "age": 20,
+    "bday": "2005-06-07",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Hugo_Souza": {
+    "age": 27,
+    "bday": "1999-01-31",
+    "height": 1.98,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bento_(footballer)": {
+    "age": 26,
+    "bday": "1999-06-10",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ederson_(footballer,_born_1993)": {
+    "age": 32,
+    "bday": "1993-08-17",
+    "height": 1.88,
+    "foot": "left",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Vitor_Reis": {
+    "age": 20,
+    "bday": "2006-01-12",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marquinhos": {
+    "age": 31,
+    "bday": "1994-05-14",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 4,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 6
+    },
+    "updated": "2026-05-04"
+  },
+  "Douglas_Santos_(footballer,_born_1994)": {
+    "age": 32,
+    "bday": "1994-03-22",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Danilo_(footballer,_born_July_1991)": {
+    "age": 34,
+    "bday": "1991-07-15",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Gleison_Bremer": {
+    "age": 29,
+    "bday": "1997-03-18",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "L%C3%A9o_Pereira_(footballer,_born_1996)": {
+    "age": 30,
+    "bday": "1996-01-31",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kaiki_Bruno": {
+    "age": 23,
+    "bday": "2003-03-08",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Roger_Iba%C3%B1ez": {
+    "age": 27,
+    "bday": "1998-11-23",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Casemiro": {
+    "age": 34,
+    "bday": "1992-02-23",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 7,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 10
+    },
+    "updated": "2026-05-04"
+  },
+  "Andrey_Santos": {
+    "age": 22,
+    "bday": "2004-05-03",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Fabinho_(footballer,_born_1993)": {
+    "age": 32,
+    "bday": "1993-10-23",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Danilo_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-04-29",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gabriel_Sara": {
+    "age": 26,
+    "bday": "1999-06-26",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matheus_Cunha": {
+    "age": 26,
+    "bday": "1999-05-27",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_Pedro_(footballer,_born_2001)": {
+    "age": 24,
+    "bday": "2001-09-26",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vin%C3%ADcius_J%C3%BAnior": {
+    "age": 25,
+    "bday": "2000-07-12",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 7,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 7
+    },
+    "updated": "2026-05-04"
+  },
+  "Endrick_(footballer,_born_2006)": {
+    "age": 19,
+    "bday": "2006-07-21",
+    "height": 1.73,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luiz_Henrique_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-01-02",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Igor_Thiago": {
+    "age": 24,
+    "bday": "2001-06-26",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gabriel_Martinelli": {
+    "age": 24,
+    "bday": "2001-06-18",
+    "height": 1.78,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rayan_(footballer,_born_2006)": {
+    "age": 19,
+    "bday": "2006-08-03",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dominik_Livakovi%C4%87": {
+    "age": 31,
+    "bday": "1995-01-09",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ivor_Pandur": {
+    "age": 26,
+    "bday": "2000-03-25",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Karlo_Letica": {
+    "age": 29,
+    "bday": "1997-02-11",
+    "height": 2.01,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Josip_Stani%C5%A1i%C4%87": {
+    "age": 26,
+    "bday": "2000-04-02",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Marin_Pongra%C4%8Di%C4%87": {
+    "age": 28,
+    "bday": "1997-09-11",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ivan_Smol%C4%8Di%C4%87": {
+    "age": 25,
+    "bday": "2000-08-17",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Duje_%C4%86aleta-Car": {
+    "age": 29,
+    "bday": "1996-09-17",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Josip_%C5%A0utalo": {
+    "age": 26,
+    "bday": "2000-02-28",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Luka_Vu%C5%A1kovi%C4%87": {
+    "age": 19,
+    "bday": "2007-02-24",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Martin_Erli%C4%87": {
+    "age": 28,
+    "bday": "1998-01-24",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Lovro_Majer": {
+    "age": 28,
+    "bday": "1998-01-17",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Nikola_Moro": {
+    "age": 28,
+    "bday": "1998-03-12",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luka_Modri%C4%87": {
+    "age": 40,
+    "bday": "1985-09-09",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 14,
+      "euro": 1,
+      "wc": 4,
+      "copa": 0,
+      "afc": 0,
+      "total": 19
+    },
+    "updated": "2026-05-04"
+  },
+  "Nikola_Vla%C5%A1i%C4%87": {
+    "age": 28,
+    "bday": "1997-10-04",
+    "height": null,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Mario_Pa%C5%A1ali%C4%87": {
+    "age": 31,
+    "bday": "1995-02-09",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Martin_Baturina": {
+    "age": 23,
+    "bday": "2003-02-16",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Petar_Su%C4%8Di%C4%87": {
+    "age": 22,
+    "bday": "2003-10-25",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kristijan_Jaki%C4%87": {
+    "age": 28,
+    "bday": "1997-05-14",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Toni_Fruk": {
+    "age": 25,
+    "bday": "2001-03-09",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luka_Su%C4%8Di%C4%87": {
+    "age": 23,
+    "bday": "2002-09-08",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Andrej_Kramari%C4%87": {
+    "age": 34,
+    "bday": "1991-06-19",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ante_Budimir": {
+    "age": 34,
+    "bday": "1991-07-22",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ivan_Peri%C5%A1i%C4%87": {
+    "age": 37,
+    "bday": "1989-02-02",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Igor_Matanovi%C4%87": {
+    "age": 23,
+    "bday": "2003-03-31",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marco_Pa%C5%A1ali%C4%87": {
+    "age": 25,
+    "bday": "2000-09-14",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Petar_Musa": {
+    "age": 28,
+    "bday": "1998-03-04",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jordan_Pickford": {
+    "age": 32,
+    "bday": "1994-03-07",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dean_Henderson": {
+    "age": 29,
+    "bday": "1997-03-12",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "James_Trafford": {
+    "age": 23,
+    "bday": "2002-10-10",
+    "height": 1.97,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jason_Steele_(footballer)": {
+    "age": 35,
+    "bday": "1990-08-18",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ezri_Konsa": {
+    "age": 28,
+    "bday": "1997-10-23",
+    "height": 1.83,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Nico_O%27Reilly": {
+    "age": 21,
+    "bday": "2005-03-21",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marc_Gu%C3%A9hi": {
+    "age": 25,
+    "bday": "2000-07-13",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Harry_Maguire": {
+    "age": 33,
+    "bday": "1993-03-05",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ben_White_(footballer)": {
+    "age": 28,
+    "bday": "1997-10-08",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dan_Burn": {
+    "age": 33,
+    "bday": "1992-05-09",
+    "height": 2.01,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Djed_Spence": {
+    "age": 25,
+    "bday": "2000-08-09",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tino_Livramento": {
+    "age": 23,
+    "bday": "2002-11-12",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lewis_Hall_(footballer)": {
+    "age": 21,
+    "bday": "2004-09-08",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Elliot_Anderson_(footballer)": {
+    "age": 23,
+    "bday": "2002-11-06",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cole_Palmer": {
+    "age": 23,
+    "bday": "2002-05-06",
+    "height": 1.85,
+    "foot": "left",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Kobbie_Mainoo": {
+    "age": 21,
+    "bday": "2005-04-19",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jude_Bellingham": {
+    "age": 22,
+    "bday": "2003-06-29",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Morgan_Rogers": {
+    "age": 23,
+    "bday": "2002-07-26",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "James_Garner_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-03-13",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jordan_Henderson": {
+    "age": 35,
+    "bday": "1990-06-17",
+    "height": 1.82,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Phil_Foden": {
+    "age": 25,
+    "bday": "2000-05-28",
+    "height": 1.71,
+    "foot": "left",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcus_Rashford": {
+    "age": 28,
+    "bday": "1997-10-31",
+    "height": 1.88,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Anthony_Gordon_(footballer)": {
+    "age": 25,
+    "bday": "2001-02-24",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dominic_Solanke": {
+    "age": 28,
+    "bday": "1997-09-14",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Harvey_Barnes": {
+    "age": 28,
+    "bday": "1997-12-09",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jarrod_Bowen": {
+    "age": 29,
+    "bday": "1996-12-20",
+    "height": 1.75,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Harry_Kane": {
+    "age": 32,
+    "bday": "1993-07-28",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 1,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Brice_Samba": {
+    "age": 32,
+    "bday": "1994-04-25",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mike_Maignan": {
+    "age": 30,
+    "bday": "1995-07-03",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Chevalier": {
+    "age": 24,
+    "bday": "2001-11-06",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Malo_Gusto": {
+    "age": 22,
+    "bday": "2003-05-19",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Digne": {
+    "age": 32,
+    "bday": "1993-07-20",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Dayot_Upamecano": {
+    "age": 27,
+    "bday": "1998-10-27",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Pierre_Kalulu": {
+    "age": 25,
+    "bday": "2000-06-05",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ibrahima_Konat%C3%A9": {
+    "age": 26,
+    "bday": "1999-05-25",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maxence_Lacroix": {
+    "age": 26,
+    "bday": "2000-04-06",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Th%C3%A9o_Hernandez": {
+    "age": 28,
+    "bday": "1997-10-06",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Hernandez": {
+    "age": 30,
+    "bday": "1996-02-14",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Eduardo_Camavinga": {
+    "age": 23,
+    "bday": "2002-11-10",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Aur%C3%A9lien_Tchouam%C3%A9ni": {
+    "age": 26,
+    "bday": "2000-01-27",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "N%27Golo_Kant%C3%A9": {
+    "age": 35,
+    "bday": "1991-03-29",
+    "height": 1.68,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Adrien_Rabiot": {
+    "age": 31,
+    "bday": "1995-04-03",
+    "height": 1.91,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Warren_Za%C3%AFre-Emery": {
+    "age": 20,
+    "bday": "2006-03-08",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ousmane_Demb%C3%A9l%C3%A9": {
+    "age": 28,
+    "bday": "1997-05-15",
+    "height": 1.78,
+    "foot": "both",
+    "honours": {
+      "ucl": 4,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcus_Thuram": {
+    "age": 28,
+    "bday": "1997-08-06",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kylian_Mbapp%C3%A9": {
+    "age": 27,
+    "bday": "1998-12-20",
+    "height": 1.8,
+    "foot": "both",
+    "honours": {
+      "ucl": 5,
+      "euro": 0,
+      "wc": 4,
+      "copa": 0,
+      "afc": 0,
+      "total": 9
+    },
+    "updated": "2026-05-04"
+  },
+  "Michael_Olise": {
+    "age": 24,
+    "bday": "2001-12-12",
+    "height": 1.8,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Randal_Kolo_Muani": {
+    "age": 27,
+    "bday": "1998-12-05",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "D%C3%A9sir%C3%A9_Dou%C3%A9": {
+    "age": 20,
+    "bday": "2005-06-03",
+    "height": 1.81,
+    "foot": "right",
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Hugo_Ekitike": {
+    "age": 23,
+    "bday": "2002-06-20",
+    "height": 1.9,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rayan_Cherki": {
+    "age": 22,
+    "bday": "2003-08-17",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maghnes_Akliouche": {
+    "age": 24,
+    "bday": "2002-02-25",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Oliver_Baumann": {
+    "age": 35,
+    "bday": "1990-06-02",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexander_N%C3%BCbel": {
+    "age": 29,
+    "bday": "1996-09-30",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Finn_Dahmen": {
+    "age": 28,
+    "bday": "1998-03-27",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Antonio_R%C3%BCdiger": {
+    "age": 33,
+    "bday": "1993-03-03",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 5,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Waldemar_Anton": {
+    "age": 29,
+    "bday": "1996-07-20",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jonathan_Tah": {
+    "age": 30,
+    "bday": "1996-02-11",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nico_Schlotterbeck": {
+    "age": 26,
+    "bday": "1999-12-01",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nathaniel_Brown_(footballer)": {
+    "age": 22,
+    "bday": "2003-06-16",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "David_Raum": {
+    "age": 28,
+    "bday": "1998-04-22",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Josha_Vagnoman": {
+    "age": 25,
+    "bday": "2000-12-11",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Malick_Thiaw": {
+    "age": 24,
+    "bday": "2001-08-08",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Pascal_Gro%C3%9F": {
+    "age": 34,
+    "bday": "1991-06-15",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joshua_Kimmich": {
+    "age": 31,
+    "bday": "1995-02-08",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 5,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 6
+    },
+    "updated": "2026-05-04"
+  },
+  "Kai_Havertz": {
+    "age": 26,
+    "bday": "1999-06-11",
+    "height": 1.93,
+    "foot": "both",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Leon_Goretzka": {
+    "age": 31,
+    "bday": "1995-02-06",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_Schade": {
+    "age": 24,
+    "bday": "2001-11-27",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Chris_F%C3%BChrich": {
+    "age": 28,
+    "bday": "1998-01-09",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Angelo_Stiller": {
+    "age": 25,
+    "bday": "2001-04-04",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Florian_Wirtz": {
+    "age": 23,
+    "bday": "2003-05-03",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Leroy_San%C3%A9": {
+    "age": 30,
+    "bday": "1996-01-11",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Serge_Gnabry": {
+    "age": 30,
+    "bday": "1995-07-14",
+    "height": 1.76,
+    "foot": "right",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Anton_Stach": {
+    "age": 27,
+    "bday": "1998-11-15",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lennart_Karl": {
+    "age": 18,
+    "bday": "2008-02-22",
+    "height": 1.68,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nick_Woltemade": {
+    "age": 24,
+    "bday": "2002-02-14",
+    "height": 1.98,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Deniz_Undav": {
+    "age": 29,
+    "bday": "1996-07-19",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bart_Verbruggen": {
+    "age": 23,
+    "bday": "2002-08-18",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Justin_Bijlow": {
+    "age": 28,
+    "bday": "1998-01-22",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mark_Flekken": {
+    "age": 32,
+    "bday": "1993-06-13",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lutsharel_Geertruida": {
+    "age": 25,
+    "bday": "2000-07-18",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jan_Paul_van_Hecke": {
+    "age": 25,
+    "bday": "2000-06-08",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Virgil_van_Dijk": {
+    "age": 34,
+    "bday": "1991-07-08",
+    "height": 1.95,
+    "foot": "right",
+    "honours": {
+      "ucl": 5,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Nathan_Ak%C3%A9": {
+    "age": 31,
+    "bday": "1995-02-18",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Stefan_de_Vrij": {
+    "age": 34,
+    "bday": "1992-02-05",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Jeremie_Frimpong": {
+    "age": 25,
+    "bday": "2000-12-10",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Micky_van_de_Ven": {
+    "age": 25,
+    "bday": "2001-04-19",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Denzel_Dumfries": {
+    "age": 30,
+    "bday": "1996-04-18",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jorrel_Hato": {
+    "age": 20,
+    "bday": "2006-03-07",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Xavi_Simons": {
+    "age": 23,
+    "bday": "2003-04-21",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ryan_Gravenberch": {
+    "age": 23,
+    "bday": "2002-05-16",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luciano_Valente": {
+    "age": 22,
+    "bday": "2003-10-04",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tijjani_Reijnders": {
+    "age": 27,
+    "bday": "1998-07-29",
+    "height": 1.78,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jerdy_Schouten": {
+    "age": 29,
+    "bday": "1997-01-12",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Teun_Koopmeiners": {
+    "age": 28,
+    "bday": "1998-02-28",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kees_Smit": {
+    "age": 20,
+    "bday": "2006-01-20",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Quinten_Timber": {
+    "age": 24,
+    "bday": "2001-06-17",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Wout_Weghorst": {
+    "age": 33,
+    "bday": "1992-08-07",
+    "height": 1.97,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cody_Gakpo": {
+    "age": 26,
+    "bday": "1999-05-07",
+    "height": 1.93,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Noa_Lang": {
+    "age": 26,
+    "bday": "1999-06-17",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Donyell_Malen": {
+    "age": 27,
+    "bday": "1999-01-19",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Brian_Brobbey": {
+    "age": 24,
+    "bday": "2002-02-01",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Memphis_Depay": {
+    "age": 32,
+    "bday": "1994-02-13",
+    "height": 1.78,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Ricardo_Velho": {
+    "age": 27,
+    "bday": "1998-08-20",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jos%C3%A9_S%C3%A1": {
+    "age": 33,
+    "bday": "1993-01-17",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rui_Silva_(footballer,_born_1994)": {
+    "age": 32,
+    "bday": "1994-02-07",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Diogo_Dalot": {
+    "age": 27,
+    "bday": "1999-03-18",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tom%C3%A1s_Ara%C3%BAjo": {
+    "age": 23,
+    "bday": "2002-05-16",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ant%C3%B3nio_Silva_(footballer)": {
+    "age": 22,
+    "bday": "2003-10-30",
+    "height": 1.87,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Renato_Veiga": {
+    "age": 22,
+    "bday": "2003-07-29",
+    "height": 1.9,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gon%C3%A7alo_In%C3%A1cio": {
+    "age": 24,
+    "bday": "2001-08-25",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_Cancelo": {
+    "age": 31,
+    "bday": "1994-05-27",
+    "height": 1.82,
+    "foot": "left",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Nuno_Mendes_(footballer,_born_2002)": {
+    "age": 23,
+    "bday": "2002-06-19",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Sam%C3%BA_Costa": {
+    "age": 25,
+    "bday": "2000-11-27",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matheus_Nunes": {
+    "age": 27,
+    "bday": "1998-08-27",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bruno_Fernandes": {
+    "age": 31,
+    "bday": "1994-09-08",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mateus_Fernandes_(footballer)": {
+    "age": 21,
+    "bday": "2004-07-10",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_Neves": {
+    "age": 21,
+    "bday": "2004-09-27",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Francisco_Trinc%C3%A3o": {
+    "age": 26,
+    "bday": "1999-12-29",
+    "height": 1.83,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "R%C3%BAben_Neves": {
+    "age": 29,
+    "bday": "1997-03-13",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vitinha_(footballer,_born_February_2000)": {
+    "age": 26,
+    "bday": "2000-02-13",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Gon%C3%A7alo_Guedes": {
+    "age": 29,
+    "bday": "1996-11-29",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gon%C3%A7alo_Ramos": {
+    "age": 24,
+    "bday": "2001-06-20",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_F%C3%A9lix": {
+    "age": 26,
+    "bday": "1999-11-10",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Paulinho_(footballer,_born_November_1992)": {
+    "age": 33,
+    "bday": "1992-11-09",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Pedro_Neto": {
+    "age": 26,
+    "bday": "2000-03-09",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Pedro_Gon%C3%A7alves": {
+    "age": 27,
+    "bday": "1998-06-28",
+    "height": 1.73,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ricardo_Horta": {
+    "age": 31,
+    "bday": "1994-09-15",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Francisco_Concei%C3%A7%C3%A3o": {
+    "age": 23,
+    "bday": "2002-12-14",
+    "height": 1.66,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "David_Raya": {
+    "age": 30,
+    "bday": "1995-09-15",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81lex_Remiro": {
+    "age": 31,
+    "bday": "1995-03-24",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Joan_Garcia": {
+    "age": 25,
+    "bday": "2001-05-04",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Unai_Sim%C3%B3n": {
+    "age": 28,
+    "bday": "1997-06-11",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Cristhian_Mosquera": {
+    "age": 21,
+    "bday": "2004-06-27",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81lex_Grimaldo": {
+    "age": 30,
+    "bday": "1995-09-20",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Pau_Cubars%C3%AD": {
+    "age": 19,
+    "bday": "2007-01-22",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcos_Llorente": {
+    "age": 31,
+    "bday": "1995-01-30",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Dean_Huijsen": {
+    "age": 21,
+    "bday": "2005-04-14",
+    "height": 1.96,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Pedro_Porro": {
+    "age": 26,
+    "bday": "1999-09-13",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Aymeric_Laporte": {
+    "age": 31,
+    "bday": "1994-05-27",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Marc_Cucurella": {
+    "age": 27,
+    "bday": "1998-07-22",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 2,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Carlos_Soler": {
+    "age": 29,
+    "bday": "1997-01-02",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dani_Olmo": {
+    "age": 27,
+    "bday": "1998-05-07",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 3,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Rodri_(footballer,_born_1996)": {
+    "age": 29,
+    "bday": "1996-06-22",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 3,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Pablo_Fornals": {
+    "age": 30,
+    "bday": "1996-02-22",
+    "height": 1.78,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Pedri": {
+    "age": 23,
+    "bday": "2002-11-25",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 3,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Ferm%C3%ADn_L%C3%B3pez": {
+    "age": 22,
+    "bday": "2003-05-11",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ferran_Torres": {
+    "age": 26,
+    "bday": "2000-02-29",
+    "height": 1.82,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Borja_Iglesias": {
+    "age": 33,
+    "bday": "1993-01-17",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Y%C3%A9remy_Pino": {
+    "age": 23,
+    "bday": "2002-10-20",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81lex_Baena": {
+    "age": 24,
+    "bday": "2001-07-20",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Lamine_Yamal": {
+    "age": 18,
+    "bday": "2007-07-13",
+    "height": 1.79,
+    "foot": "left",
+    "honours": {
+      "ucl": 1,
+      "euro": 5,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 6
+    },
+    "updated": "2026-05-04"
+  },
+  "Mikel_Oyarzabal": {
+    "age": 29,
+    "bday": "1997-04-21",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "V%C3%ADctor_Mu%C3%B1oz_(footballer,_born_2003)": {
+    "age": 22,
+    "bday": "2003-07-13",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ander_Barrenetxea_(footballer)": {
+    "age": 24,
+    "bday": "2001-12-27",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Zion_Suzuki": {
+    "age": 23,
+    "bday": "2002-08-21",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Keisuke_%C5%8Csako": {
+    "age": 26,
+    "bday": "1999-07-28",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tomoki_Hayakawa": {
+    "age": 27,
+    "bday": "1999-03-03",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Yukinari_Sugawara": {
+    "age": 25,
+    "bday": "2000-06-28",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sh%C5%8Dgo_Taniguchi": {
+    "age": 34,
+    "bday": "1991-07-15",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ayumu_Seko": {
+    "age": 25,
+    "bday": "2000-06-07",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tsuyoshi_Watanabe": {
+    "age": 29,
+    "bday": "1997-02-05",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Daiki_Hashioka": {
+    "age": 26,
+    "bday": "1999-05-17",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Hiroki_Ito_(footballer,_born_1999)": {
+    "age": 26,
+    "bday": "1999-05-12",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Junnosuke_Suzuki": {
+    "age": 22,
+    "bday": "2003-07-12",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joel_Chima_Fujita": {
+    "age": 24,
+    "bday": "2002-02-16",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 2,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Kaoru_Mitoma": {
+    "age": 28,
+    "bday": "1997-05-20",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ritsu_D%C5%8Dan": {
+    "age": 27,
+    "bday": "1998-06-16",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Keito_Nakamura": {
+    "age": 25,
+    "bday": "2000-07-28",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Junya_It%C5%8D": {
+    "age": 33,
+    "bday": "1993-03-09",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Daichi_Kamada": {
+    "age": 29,
+    "bday": "1996-08-05",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ao_Tanaka": {
+    "age": 27,
+    "bday": "1998-09-10",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kodai_Sano_(footballer)": {
+    "age": 22,
+    "bday": "2003-09-25",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kaishu_Sano": {
+    "age": 25,
+    "bday": "2000-12-30",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ry%C5%ABnosuke_Sat%C5%8D": {
+    "age": 19,
+    "bday": "2006-10-16",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 3,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Yuito_Suzuki": {
+    "age": 24,
+    "bday": "2001-10-25",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sh%C5%ABto_Machino": {
+    "age": 26,
+    "bday": "1999-09-30",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Daizen_Maeda": {
+    "age": 28,
+    "bday": "1997-10-20",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ayase_Ueda": {
+    "age": 27,
+    "bday": "1998-08-28",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "K%C5%8Dki_Ogawa_(footballer)": {
+    "age": 28,
+    "bday": "1997-08-08",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kento_Shiogai": {
+    "age": 21,
+    "bday": "2005-03-26",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Keisuke_Got%C5%8D": {
+    "age": 20,
+    "bday": "2005-06-03",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ra%C3%BAl_Rangel_(footballer)": {
+    "age": 26,
+    "bday": "2000-02-25",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Carlos_Acevedo": {
+    "age": 30,
+    "bday": "1996-04-19",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%93scar_Garc%C3%ADa_(footballer,_born_2003)": {
+    "age": 22,
+    "bday": "2003-07-02",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jes%C3%BAs_Gallardo": {
+    "age": 31,
+    "bday": "1994-08-15",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Israel_Reyes": {
+    "age": 25,
+    "bday": "2000-05-23",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Denzell_Garc%C3%ADa": {
+    "age": 22,
+    "bday": "2003-08-15",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Eduardo_%C3%81guila": {
+    "age": 23,
+    "bday": "2002-05-17",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alejandro_G%C3%B3mez_(Mexican_footballer)": {
+    "age": 24,
+    "bday": "2002-01-31",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Luis_Rey_(footballer)": {
+    "age": 23,
+    "bday": "2002-09-14",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Roberto_Alvarado": {
+    "age": 27,
+    "bday": "1998-09-07",
+    "height": 1.76,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luis_Romo": {
+    "age": 30,
+    "bday": "1995-06-05",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%89rik_Lira": {
+    "age": 25,
+    "bday": "2000-05-08",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Brian_Guti%C3%A9rrez": {
+    "age": 22,
+    "bday": "2003-06-17",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gilberto_Mora_(footballer,_born_2008)": {
+    "age": 17,
+    "bday": "2008-10-14",
+    "height": 1.68,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_Casta%C3%B1eda": {
+    "age": 26,
+    "bday": "1999-10-28",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jairo_Torres": {
+    "age": 25,
+    "bday": "2000-07-05",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Iker_Fimbres": {
+    "age": 20,
+    "bday": "2005-06-02",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexis_Vega_(Mexican_footballer)": {
+    "age": 28,
+    "bday": "1997-11-25",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Guillermo_Mart%C3%ADnez_(footballer)": {
+    "age": 31,
+    "bday": "1995-03-15",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Armando_Gonz%C3%A1lez_(footballer,_born_2003)": {
+    "age": 23,
+    "bday": "2003-04-20",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Yassine_Bounou": {
+    "age": 35,
+    "bday": "1991-04-05",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "El_Mehdi_Al_Harrar": {
+    "age": 25,
+    "bday": "2000-11-30",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mehdi_Benabid": {
+    "age": 28,
+    "bday": "1998-01-24",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Achraf_Hakimi": {
+    "age": 27,
+    "bday": "1998-11-04",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 4,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Noussair_Mazraoui": {
+    "age": 28,
+    "bday": "1997-11-14",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Isma%C3%ABl_Baouf": {
+    "age": 19,
+    "bday": "2006-09-17",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Issa_Diop_(footballer)": {
+    "age": 29,
+    "bday": "1997-01-09",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Zakaria_El_Ouahdi": {
+    "age": 24,
+    "bday": "2001-12-31",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Souffian_El_Karouani": {
+    "age": 25,
+    "bday": "2000-10-19",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Chadi_Riad": {
+    "age": 22,
+    "bday": "2003-06-17",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Redouane_Halhal": {
+    "age": 23,
+    "bday": "2003-03-05",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Anass_Salah-Eddine": {
+    "age": 24,
+    "bday": "2002-01-18",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Abdelhamid_A%C3%AFt_Boudlal": {
+    "age": 20,
+    "bday": "2006-04-16",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mohamed_Rabie_Hrimat": {
+    "age": 31,
+    "bday": "1994-08-07",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Azzedine_Ounahi": {
+    "age": 26,
+    "bday": "2000-04-19",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ismael_Saibari": {
+    "age": 25,
+    "bday": "2001-01-28",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Oussama_Targhalline": {
+    "age": 23,
+    "bday": "2002-05-20",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bilal_El_Khannouss": {
+    "age": 21,
+    "bday": "2004-05-10",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Neil_El_Aynaoui": {
+    "age": 24,
+    "bday": "2001-07-02",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Samir_El_Mourabet": {
+    "age": 19,
+    "bday": "2006-10-06",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rayane_Bounida": {
+    "age": 20,
+    "bday": "2006-03-03",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Chemsdine_Talbi": {
+    "age": 20,
+    "bday": "2005-05-09",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Soufiane_Rahimi": {
+    "age": 29,
+    "bday": "1996-06-02",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Brahim_D%C3%ADaz": {
+    "age": 26,
+    "bday": "1999-08-03",
+    "height": 1.7,
+    "foot": "both",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Gessime_Yassine": {
+    "age": 20,
+    "bday": "2005-11-22",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Abde_Ezzalzouli": {
+    "age": 24,
+    "bday": "2001-12-17",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Yassir_Zabiri": {
+    "age": 21,
+    "bday": "2005-02-23",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 3,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Ayoub_El_Kaabi": {
+    "age": 32,
+    "bday": "1993-06-25",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Amine_Adli": {
+    "age": 25,
+    "bday": "2000-05-10",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gregor_Kobel": {
+    "age": 28,
+    "bday": "1997-12-06",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Yvon_Mvogo": {
+    "age": 31,
+    "bday": "1994-06-06",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marvin_Keller_(footballer)": {
+    "age": 23,
+    "bday": "2002-07-03",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Miro_Muheim": {
+    "age": 28,
+    "bday": "1998-03-24",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Silvan_Widmer": {
+    "age": 33,
+    "bday": "1993-03-05",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nico_Elvedi": {
+    "age": 29,
+    "bday": "1996-09-30",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Manuel_Akanji": {
+    "age": 30,
+    "bday": "1995-07-19",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Ricardo_Rodriguez_(footballer)": {
+    "age": 33,
+    "bday": "1992-08-25",
+    "height": 1.82,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Eray_C%C3%B6mert": {
+    "age": 28,
+    "bday": "1998-02-04",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luca_Jaquez": {
+    "age": 22,
+    "bday": "2003-06-02",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Aur%C3%A8le_Amenda": {
+    "age": 22,
+    "bday": "2003-07-31",
+    "height": 1.97,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Denis_Zakaria": {
+    "age": 29,
+    "bday": "1996-11-20",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Remo_Freuler": {
+    "age": 34,
+    "bday": "1992-04-15",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Johan_Manzambi": {
+    "age": 20,
+    "bday": "2005-10-14",
+    "height": 1.82,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Granit_Xhaka": {
+    "age": 33,
+    "bday": "1992-09-27",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ardon_Jashari": {
+    "age": 23,
+    "bday": "2002-07-30",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Djibril_Sow": {
+    "age": 29,
+    "bday": "1997-02-06",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vincent_Sierro": {
+    "age": 30,
+    "bday": "1995-10-08",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alvyn_Sanches": {
+    "age": 23,
+    "bday": "2003-02-12",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Michel_Aebischer": {
+    "age": 29,
+    "bday": "1997-01-06",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Fabian_Rieder": {
+    "age": 24,
+    "bday": "2002-02-16",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%ABl_Monteiro": {
+    "age": 26,
+    "bday": "1999-08-05",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Breel_Embolo": {
+    "age": 29,
+    "bday": "1997-02-14",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dan_Ndoye": {
+    "age": 25,
+    "bday": "2000-10-25",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rub%C3%A9n_Vargas": {
+    "age": 27,
+    "bday": "1998-08-05",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Noah_Okafor": {
+    "age": 25,
+    "bday": "2000-05-24",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sergio_Rochet": {
+    "age": 33,
+    "bday": "1993-03-23",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Santiago_Mele": {
+    "age": 28,
+    "bday": "1997-09-06",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Fernando_Muslera": {
+    "age": 39,
+    "bday": "1986-06-16",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez": {
+    "age": 31,
+    "bday": "1995-01-20",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Sebasti%C3%A1n_C%C3%A1ceres": {
+    "age": 26,
+    "bday": "1999-08-18",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Ronald_Ara%C3%BAjo": {
+    "age": 27,
+    "bday": "1999-03-07",
+    "height": 1.91,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Guillermo_Varela": {
+    "age": 33,
+    "bday": "1993-03-24",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Math%C3%ADas_Olivera": {
+    "age": 28,
+    "bday": "1997-10-31",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Mat%C3%ADas_Vi%C3%B1a": {
+    "age": 28,
+    "bday": "1997-11-09",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Santiago_Bueno": {
+    "age": 27,
+    "bday": "1998-11-09",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jos%C3%A9_Luis_Rodr%C3%ADguez_(footballer,_born_1997)": {
+    "age": 29,
+    "bday": "1997-03-14",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joaqu%C3%ADn_Piquerez": {
+    "age": 27,
+    "bday": "1998-08-24",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Manuel_Ugarte_(footballer)": {
+    "age": 25,
+    "bday": "2001-04-11",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Juan_Manuel_Sanabria": {
+    "age": 26,
+    "bday": "2000-03-29",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicol%C3%A1s_de_la_Cruz": {
+    "age": 28,
+    "bday": "1997-06-01",
+    "height": 1.67,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Emiliano_Mart%C3%ADnez_(footballer,_born_1999)": {
+    "age": 26,
+    "bday": "1999-08-17",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Giorgian_de_Arrascaeta": {
+    "age": 31,
+    "bday": "1994-06-01",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Federico_Valverde": {
+    "age": 27,
+    "bday": "1998-07-22",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Maximiliano_Ara%C3%BAjo": {
+    "age": 26,
+    "bday": "2000-02-15",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Nicol%C3%A1s_Fonseca": {
+    "age": 27,
+    "bday": "1998-10-19",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Darwin_N%C3%BA%C3%B1ez": {
+    "age": 26,
+    "bday": "1999-06-24",
+    "height": 1.87,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Facundo_Pellistri": {
+    "age": 24,
+    "bday": "2001-12-20",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Agust%C3%ADn_Canobbio": {
+    "age": 27,
+    "bday": "1998-10-01",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Brian_Rodr%C3%ADguez": {
+    "age": 25,
+    "bday": "2000-05-20",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Federico_Vi%C3%B1as": {
+    "age": 27,
+    "bday": "1998-06-30",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Facundo_Torres": {
+    "age": 26,
+    "bday": "2000-04-13",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Agust%C3%ADn_%C3%81lvarez_(footballer,_born_May_2001)": {
+    "age": 24,
+    "bday": "2001-05-19",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rodrigo_Aguirre": {
+    "age": 31,
+    "bday": "1994-10-01",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matt_Turner_(soccer)": {
+    "age": 31,
+    "bday": "1994-06-24",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matt_Freese": {
+    "age": 27,
+    "bday": "1998-09-02",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Chris_Brady_(soccer)": {
+    "age": 22,
+    "bday": "2004-03-03",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Patrick_Schulte": {
+    "age": 25,
+    "bday": "2001-03-13",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Auston_Trusty": {
+    "age": 27,
+    "bday": "1998-08-12",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Chris_Richards_(soccer)": {
+    "age": 26,
+    "bday": "2000-03-28",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Antonee_Robinson": {
+    "age": 28,
+    "bday": "1997-08-08",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Miles_Robinson_(soccer)": {
+    "age": 29,
+    "bday": "1997-03-14",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tim_Ream": {
+    "age": 38,
+    "bday": "1987-10-05",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alex_Freeman": {
+    "age": 21,
+    "bday": "2004-08-09",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maximilian_Arfsten": {
+    "age": 25,
+    "bday": "2001-04-19",
+    "height": 1.85,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joe_Scally": {
+    "age": 23,
+    "bday": "2002-12-31",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mark_McKenzie_(soccer,_born_1999)": {
+    "age": 27,
+    "bday": "1999-02-25",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cristian_Roldan": {
+    "age": 30,
+    "bday": "1995-06-03",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tanner_Tessmann": {
+    "age": 24,
+    "bday": "2001-09-24",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Giovanni_Reyna": {
+    "age": 23,
+    "bday": "2002-11-13",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Weston_McKennie": {
+    "age": 27,
+    "bday": "1998-08-28",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sebastian_Berhalter": {
+    "age": 24,
+    "bday": "2001-05-10",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Malik_Tillman": {
+    "age": 23,
+    "bday": "2002-05-28",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Aidan_Morris": {
+    "age": 24,
+    "bday": "2001-11-16",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ricardo_Pepi": {
+    "age": 23,
+    "bday": "2003-01-09",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Christian_Pulisic": {
+    "age": 27,
+    "bday": "1998-09-18",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Brenden_Aaronson": {
+    "age": 25,
+    "bday": "2000-10-22",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Folarin_Balogun": {
+    "age": 24,
+    "bday": "2001-07-03",
+    "height": 1.78,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Timothy_Weah": {
+    "age": 26,
+    "bday": "2000-02-22",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Patrick_Agyemang_(soccer,_born_2000)": {
+    "age": 25,
+    "bday": "2000-11-07",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Walter_Ben%C3%ADtez_(footballer)": {
+    "age": 33,
+    "bday": "1993-01-19",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Facundo_Cambeses": {
+    "age": 29,
+    "bday": "1997-04-09",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcos_Senesi": {
+    "age": 28,
+    "bday": "1997-05-10",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gabriel_Rojas_(footballer,_born_1997)": {
+    "age": 28,
+    "bday": "1997-06-22",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tom%C3%A1s_Palacios_(footballer)": {
+    "age": 23,
+    "bday": "2003-04-28",
+    "height": 1.96,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gonzalo_Montiel": {
+    "age": 29,
+    "bday": "1997-01-01",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 2,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Leonardo_Balerdi": {
+    "age": 27,
+    "bday": "1999-01-26",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Juan_Foyth": {
+    "age": 28,
+    "bday": "1998-01-12",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_Mac_Allister": {
+    "age": 28,
+    "bday": "1997-11-07",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lautaro_Rivero": {
+    "age": 22,
+    "bday": "2003-11-01",
+    "height": null,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Julio_Soler": {
+    "age": 21,
+    "bday": "2005-02-16",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Facundo_Medina": {
+    "age": 26,
+    "bday": "1999-05-28",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_Lom%C3%B3naco": {
+    "age": 24,
+    "bday": "2002-01-08",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mariano_Troilo": {
+    "age": 22,
+    "bday": "2003-06-21",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Giovani_Lo_Celso": {
+    "age": 30,
+    "bday": "1996-04-09",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 2,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Emiliano_Buend%C3%ADa": {
+    "age": 29,
+    "bday": "1996-12-25",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "An%C3%ADbal_Moreno": {
+    "age": 26,
+    "bday": "1999-05-13",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Claudio_Echeverri": {
+    "age": 20,
+    "bday": "2006-01-02",
+    "height": null,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Alan_Varela": {
+    "age": 24,
+    "bday": "2001-07-04",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Enzo_Barrenechea": {
+    "age": 24,
+    "bday": "2001-05-22",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joaqu%C3%ADn_Panichelli": {
+    "age": 23,
+    "bday": "2002-10-07",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lautaro_Mart%C3%ADnez": {
+    "age": 28,
+    "bday": "1997-08-22",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 4,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Valent%C3%ADn_Carboni": {
+    "age": 21,
+    "bday": "2005-03-05",
+    "height": 1.85,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81ngel_Correa": {
+    "age": 31,
+    "bday": "1995-03-09",
+    "height": 1.71,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Mike_Penders": {
+    "age": 20,
+    "bday": "2005-07-31",
+    "height": 2,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Thibaut_Courtois": {
+    "age": 33,
+    "bday": "1992-05-11",
+    "height": 2,
+    "foot": null,
+    "honours": {
+      "ucl": 6,
+      "euro": 0,
+      "wc": 4,
+      "copa": 0,
+      "afc": 0,
+      "total": 10
+    },
+    "updated": "2026-05-04"
+  },
+  "Nordin_Jackers": {
+    "age": 28,
+    "bday": "1997-09-05",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Wout_Faes": {
+    "age": 28,
+    "bday": "1998-04-03",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Hans_Vanaken": {
+    "age": 33,
+    "bday": "1992-08-24",
+    "height": 1.95,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Diego_Moreira": {
+    "age": 21,
+    "bday": "2004-08-06",
+    "height": 1.79,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Charles_Vanhoutte": {
+    "age": 27,
+    "bday": "1998-09-16",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jorthy_Mokio": {
+    "age": 18,
+    "bday": "2008-02-29",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Romelu_Lukaku": {
+    "age": 32,
+    "bday": "1993-05-13",
+    "height": 1.91,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Leandro_Trossard": {
+    "age": 31,
+    "bday": "1994-12-04",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Romeo_Vermant": {
+    "age": 22,
+    "bday": "2004-01-24",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Michy_Batshuayi": {
+    "age": 32,
+    "bday": "1993-10-02",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Malick_Fofana": {
+    "age": 21,
+    "bday": "2005-03-31",
+    "height": 1.69,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alisson_Becker": {
+    "age": 33,
+    "bday": "1992-10-02",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 3,
+      "afc": 0,
+      "total": 6
+    },
+    "updated": "2026-05-04"
+  },
+  "John_Victor_(footballer)": {
+    "age": 30,
+    "bday": "1996-02-13",
+    "height": 1.97,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Wesley_Fran%C3%A7a": {
+    "age": 22,
+    "bday": "2003-09-06",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alex_Sandro": {
+    "age": 35,
+    "bday": "1991-01-26",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Gabriel_Magalh%C3%A3es": {
+    "age": 28,
+    "bday": "1997-12-19",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%89der_Milit%C3%A3o": {
+    "age": 28,
+    "bday": "1998-01-18",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Fabr%C3%ADcio_Bruno": {
+    "age": 30,
+    "bday": "1996-02-12",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Caio_Henrique": {
+    "age": 28,
+    "bday": "1997-07-31",
+    "height": 1.78,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Paulo_Henrique_(footballer,_born_July_1996)": {
+    "age": 29,
+    "bday": "1996-07-25",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luciano_Juba": {
+    "age": 26,
+    "bday": "1999-08-29",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Beraldo": {
+    "age": 22,
+    "bday": "2003-11-24",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Carlos_Augusto_(footballer)": {
+    "age": 27,
+    "bday": "1999-01-07",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vitinho_(footballer,_born_July_1999)": {
+    "age": 26,
+    "bday": "1999-07-23",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vanderson_(footballer,_born_2001)": {
+    "age": 24,
+    "bday": "2001-06-21",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexsandro_(footballer,_born_1999)": {
+    "age": 26,
+    "bday": "1999-08-09",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "L%C3%A9o_Ortiz": {
+    "age": 30,
+    "bday": "1996-01-03",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Paquet%C3%A1": {
+    "age": 28,
+    "bday": "1997-08-27",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bruno_Guimar%C3%A3es": {
+    "age": 28,
+    "bday": "1997-11-16",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Andr%C3%A9_(footballer,_born_2001)": {
+    "age": 24,
+    "bday": "2001-07-16",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_Gomes_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-02-12",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Joelinton": {
+    "age": 29,
+    "bday": "1996-08-14",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Andreas_Pereira": {
+    "age": 30,
+    "bday": "1996-01-01",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jean_Lucas_(footballer,_born_1998)": {
+    "age": 27,
+    "bday": "1998-06-22",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gerson_(footballer,_born_1997)": {
+    "age": 28,
+    "bday": "1997-05-20",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%89derson_(footballer,_born_1999)": {
+    "age": 26,
+    "bday": "1999-07-07",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Raphinha": {
+    "age": 29,
+    "bday": "1996-12-14",
+    "height": 1.76,
+    "foot": "left",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Richarlison": {
+    "age": 28,
+    "bday": "1997-05-10",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 1,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Rodrygo": {
+    "age": 25,
+    "bday": "2001-01-09",
+    "height": 1.74,
+    "foot": "right",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Est%C3%AAv%C3%A3o_Willian": {
+    "age": 19,
+    "bday": "2007-04-24",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Vitor_Roque": {
+    "age": 21,
+    "bday": "2005-02-28",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Igor_Jesus_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-02-25",
+    "height": 1.8,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Samuel_Lino": {
+    "age": 26,
+    "bday": "1999-12-23",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kaio_Jorge": {
+    "age": 24,
+    "bday": "2002-01-24",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Antony_(footballer,_born_2000)": {
+    "age": 26,
+    "bday": "2000-02-24",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dominik_Kotarski": {
+    "age": 26,
+    "bday": "2000-02-10",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ivica_Ivu%C5%A1i%C4%87": {
+    "age": 31,
+    "bday": "1995-02-01",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C5%A1ko_Gvardiol": {
+    "age": 24,
+    "bday": "2002-01-23",
+    "height": 1.85,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Domagoj_Bradari%C4%87": {
+    "age": 26,
+    "bday": "1999-12-10",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Borna_Sosa": {
+    "age": 28,
+    "bday": "1998-01-21",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Josip_Juranovi%C4%87": {
+    "age": 30,
+    "bday": "1995-08-16",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Mateo_Kova%C4%8Di%C4%87": {
+    "age": 31,
+    "bday": "1994-05-06",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 4,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 4
+    },
+    "updated": "2026-05-04"
+  },
+  "Mislav_Or%C5%A1i%C4%87": {
+    "age": 33,
+    "bday": "1992-12-29",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Franjo_Ivanovi%C4%87": {
+    "age": 22,
+    "bday": "2003-10-01",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Aaron_Ramsdale": {
+    "age": 27,
+    "bday": "1998-05-14",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nick_Pope_(footballer)": {
+    "age": 34,
+    "bday": "1992-04-19",
+    "height": 1.98,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "John_Stones": {
+    "age": 31,
+    "bday": "1994-05-28",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Fikayo_Tomori": {
+    "age": 28,
+    "bday": "1997-12-19",
+    "height": 1.85,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jarell_Quansah": {
+    "age": 23,
+    "bday": "2003-01-29",
+    "height": 1.9,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Reece_James": {
+    "age": 26,
+    "bday": "1999-12-08",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Trevoh_Chalobah": {
+    "age": 26,
+    "bday": "1999-07-05",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Myles_Lewis-Skelly": {
+    "age": 19,
+    "bday": "2006-09-26",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kyle_Walker": {
+    "age": 35,
+    "bday": "1990-05-28",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 2,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Trent_Alexander-Arnold": {
+    "age": 27,
+    "bday": "1998-10-07",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Levi_Colwill": {
+    "age": 23,
+    "bday": "2003-02-26",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Declan_Rice": {
+    "age": 27,
+    "bday": "1999-01-14",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Adam_Wharton": {
+    "age": 22,
+    "bday": "2004-02-06",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alex_Scott_(footballer,_born_2003)": {
+    "age": 22,
+    "bday": "2003-08-21",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ruben_Loftus-Cheek": {
+    "age": 30,
+    "bday": "1996-01-23",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Morgan_Gibbs-White": {
+    "age": 26,
+    "bday": "2000-01-27",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Conor_Gallagher": {
+    "age": 26,
+    "bday": "2000-02-06",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Curtis_Jones_(footballer,_born_2001)": {
+    "age": 25,
+    "bday": "2001-01-30",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bukayo_Saka": {
+    "age": 24,
+    "bday": "2001-09-05",
+    "height": 1.78,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Dominic_Calvert-Lewin": {
+    "age": 29,
+    "bday": "1997-03-16",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Noni_Madueke": {
+    "age": 24,
+    "bday": "2002-03-10",
+    "height": 1.82,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Eberechi_Eze": {
+    "age": 27,
+    "bday": "1998-06-29",
+    "height": 1.78,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ollie_Watkins": {
+    "age": 30,
+    "bday": "1995-12-30",
+    "height": 1.8,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ivan_Toney": {
+    "age": 30,
+    "bday": "1996-03-16",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Alphonse_Areola": {
+    "age": 33,
+    "bday": "1993-02-27",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "William_Saliba": {
+    "age": 25,
+    "bday": "2001-03-24",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jules_Kound%C3%A9": {
+    "age": 27,
+    "bday": "1998-11-12",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Benjamin_Pavard": {
+    "age": 30,
+    "bday": "1996-03-28",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Cl%C3%A9ment_Lenglet": {
+    "age": 30,
+    "bday": "1995-06-17",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Lo%C3%AFc_Bad%C3%A9": {
+    "age": 26,
+    "bday": "2000-04-11",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Manu_Kon%C3%A9": {
+    "age": 24,
+    "bday": "2001-05-17",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kh%C3%A9phren_Thuram": {
+    "age": 25,
+    "bday": "2001-03-26",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matt%C3%A9o_Guendouzi": {
+    "age": 27,
+    "bday": "1999-04-14",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Bradley_Barcola": {
+    "age": 23,
+    "bday": "2002-09-02",
+    "height": 1.82,
+    "foot": "right",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Christopher_Nkunku": {
+    "age": 28,
+    "bday": "1997-11-14",
+    "height": 1.77,
+    "foot": "right",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Florian_Thauvin": {
+    "age": 33,
+    "bday": "1993-01-26",
+    "height": 1.81,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Jean-Philippe_Mateta": {
+    "age": 28,
+    "bday": "1997-06-28",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kingsley_Coman": {
+    "age": 29,
+    "bday": "1996-06-13",
+    "height": 1.81,
+    "foot": "right",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Jonas_Urbig": {
+    "age": 22,
+    "bday": "2003-08-08",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Noah_Atubolu": {
+    "age": 23,
+    "bday": "2002-05-25",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marc-Andr%C3%A9_ter_Stegen": {
+    "age": 34,
+    "bday": "1992-04-30",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Ridle_Baku": {
+    "age": 28,
+    "bday": "1998-04-08",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Robert_Andrich": {
+    "age": 31,
+    "bday": "1994-09-22",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Robin_Koch": {
+    "age": 29,
+    "bday": "1996-07-17",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maximilian_Mittelst%C3%A4dt": {
+    "age": 29,
+    "bday": "1997-03-18",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nnamdi_Collins": {
+    "age": 22,
+    "bday": "2004-01-10",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Thilo_Kehrer": {
+    "age": 29,
+    "bday": "1996-09-21",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Yann_Aurel_Bisseck": {
+    "age": 25,
+    "bday": "2000-11-29",
+    "height": 1.96,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Aleksandar_Pavlovi%C4%87_(footballer)": {
+    "age": 22,
+    "bday": "2004-05-03",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Felix_Nmecha": {
+    "age": 25,
+    "bday": "2000-10-10",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jamie_Leweling": {
+    "age": 25,
+    "bday": "2001-02-26",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Karim_Adeyemi": {
+    "age": 24,
+    "bday": "2002-01-18",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Assan_Ou%C3%A9draogo": {
+    "age": 19,
+    "bday": "2006-05-09",
+    "height": 1.91,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Nadiem_Amiri": {
+    "age": 29,
+    "bday": "1996-10-27",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Paul_Nebel": {
+    "age": 23,
+    "bday": "2002-10-10",
+    "height": 1.69,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Robin_Gosens": {
+    "age": 31,
+    "bday": "1994-07-05",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tom_Bischof": {
+    "age": 20,
+    "bday": "2005-06-28",
+    "height": 1.8,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jonathan_Burkardt": {
+    "age": 25,
+    "bday": "2000-07-11",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Said_El_Mala": {
+    "age": 19,
+    "bday": "2006-08-26",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Maximilian_Beier": {
+    "age": 23,
+    "bday": "2002-10-17",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Niclas_F%C3%BCllkrug": {
+    "age": 33,
+    "bday": "1993-02-09",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Leo_Kokubo": {
+    "age": 25,
+    "bday": "2001-01-23",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 1,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Taishi_Brandon_Nozawa": {
+    "age": 23,
+    "bday": "2002-12-25",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 1,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Alexandre_Pisano": {
+    "age": 20,
+    "bday": "2006-01-10",
+    "height": 1.97,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "K%C5%8Dsei_Tani": {
+    "age": 25,
+    "bday": "2000-11-22",
+    "height": null,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Takehiro_Tomiyasu": {
+    "age": 27,
+    "bday": "1998-11-05",
+    "height": 1.87,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tomoya_Ando": {
+    "age": 27,
+    "bday": "1999-01-10",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ko_Itakura": {
+    "age": 29,
+    "bday": "1997-01-27",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Y%C5%ABto_Nagatomo": {
+    "age": 39,
+    "bday": "1986-09-12",
+    "height": 1.7,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 2,
+      "copa": 0,
+      "afc": 3,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Hayato_Araki": {
+    "age": 29,
+    "bday": "1996-08-07",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Naomichi_Ueda": {
+    "age": 31,
+    "bday": "1994-10-24",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "K%C5%8Dki_Machida": {
+    "age": 28,
+    "bday": "1997-08-25",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Takumi_Minamino": {
+    "age": 31,
+    "bday": "1995-01-16",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Wataru_Endo": {
+    "age": 33,
+    "bday": "1993-02-09",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 2,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Takefusa_Kubo": {
+    "age": 24,
+    "bday": "2001-06-04",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Y%C5%ABki_S%C5%8Dma": {
+    "age": 29,
+    "bday": "1997-02-25",
+    "height": 1.66,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sho_Inagaki": {
+    "age": 34,
+    "bday": "1991-12-25",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Mao_Hosoya": {
+    "age": 24,
+    "bday": "2001-09-07",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 1,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Takuma_Nishimura_(footballer)": {
+    "age": 29,
+    "bday": "1996-10-22",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ryo_Germain": {
+    "age": 31,
+    "bday": "1995-04-19",
+    "height": null,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Guillermo_Ochoa": {
+    "age": 40,
+    "bday": "1985-07-13",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luis_Malag%C3%B3n": {
+    "age": 29,
+    "bday": "1997-03-02",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "C%C3%A9sar_Montes": {
+    "age": 29,
+    "bday": "1997-02-24",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jorge_S%C3%A1nchez_(footballer,_born_1997)": {
+    "age": 28,
+    "bday": "1997-12-10",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Johan_V%C3%A1squez_(footballer,_born_1998)": {
+    "age": 27,
+    "bday": "1998-10-22",
+    "height": 1.84,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jes%C3%BAs_Alberto_Angulo": {
+    "age": 28,
+    "bday": "1998-01-30",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Kevin_%C3%81lvarez_(footballer,_born_1999)": {
+    "age": 27,
+    "bday": "1999-01-15",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gerardo_Arteaga": {
+    "age": 27,
+    "bday": "1998-09-07",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Juli%C3%A1n_Araujo": {
+    "age": 24,
+    "bday": "2001-08-13",
+    "height": 1.76,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Carlos_Rodr%C3%ADguez_(footballer,_born_1997)": {
+    "age": 29,
+    "bday": "1997-01-03",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Orbel%C3%ADn_Pineda": {
+    "age": 30,
+    "bday": "1996-03-24",
+    "height": 1.69,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%89rick_S%C3%A1nchez": {
+    "age": 26,
+    "bday": "1999-09-27",
+    "height": 1.67,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Marcel_Ruiz_(footballer)": {
+    "age": 25,
+    "bday": "2000-10-26",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Diego_Lainez": {
+    "age": 25,
+    "bday": "2000-06-09",
+    "height": 1.68,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Edson_%C3%81lvarez": {
+    "age": 28,
+    "bday": "1997-10-24",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luis_Ch%C3%A1vez_(footballer)": {
+    "age": 30,
+    "bday": "1996-01-15",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sebasti%C3%A1n_C%C3%B3rdova": {
+    "age": 28,
+    "bday": "1997-06-12",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Ra%C3%BAl_Jim%C3%A9nez": {
+    "age": 34,
+    "bday": "1991-05-05",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Juli%C3%A1n_Qui%C3%B1ones": {
+    "age": 29,
+    "bday": "1997-03-24",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81ngel_Sep%C3%BAlveda": {
+    "age": 35,
+    "bday": "1991-02-15",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Hirving_Lozano": {
+    "age": 30,
+    "bday": "1995-07-30",
+    "height": 1.75,
+    "foot": "right",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Santiago_Gim%C3%A9nez": {
+    "age": 25,
+    "bday": "2001-04-18",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "C%C3%A9sar_Huerta": {
+    "age": 25,
+    "bday": "2000-12-03",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Henry_Mart%C3%ADn": {
+    "age": 33,
+    "bday": "1992-11-18",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Munir_Mohamedi": {
+    "age": 36,
+    "bday": "1989-05-10",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Romain_Sa%C3%AFss": {
+    "age": 36,
+    "bday": "1990-03-26",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Nayef_Aguerd": {
+    "age": 30,
+    "bday": "1996-03-30",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jawad_El_Yamiq": {
+    "age": 34,
+    "bday": "1992-02-29",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Adam_Masina": {
+    "age": 32,
+    "bday": "1994-01-02",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Soufiane_Bouftini": {
+    "age": 32,
+    "bday": "1994-05-03",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sofyan_Amrabat": {
+    "age": 29,
+    "bday": "1996-08-21",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Walid_El_Karti": {
+    "age": 31,
+    "bday": "1994-07-23",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Oussama_Tannane": {
+    "age": 32,
+    "bday": "1994-03-23",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Youssef_En-Nesyri": {
+    "age": 28,
+    "bday": "1997-06-01",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Eliesse_Ben_Seghir": {
+    "age": 21,
+    "bday": "2005-02-16",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Abderrazak_Hamdallah": {
+    "age": 35,
+    "bday": "1990-12-17",
+    "height": 1.82,
+    "foot": "both",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tarik_Tissoudali": {
+    "age": 33,
+    "bday": "1993-04-02",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Karim_El_Berkaoui": {
+    "age": 30,
+    "bday": "1995-07-03",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Jurri%C3%ABn_Timber": {
+    "age": 24,
+    "bday": "2001-06-17",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Matthijs_de_Ligt": {
+    "age": 26,
+    "bday": "1999-08-12",
+    "height": 1.87,
+    "foot": "both",
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Frenkie_de_Jong": {
+    "age": 28,
+    "bday": "1997-05-12",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Diogo_Costa": {
+    "age": 26,
+    "bday": "1999-09-19",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "R%C3%BAben_Dias": {
+    "age": 28,
+    "bday": "1997-05-14",
+    "height": 1.87,
+    "foot": "both",
+    "honours": {
+      "ucl": 3,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "N%C3%A9lson_Semedo": {
+    "age": 32,
+    "bday": "1993-11-16",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Bernardo_Silva": {
+    "age": 31,
+    "bday": "1994-08-10",
+    "height": 1.73,
+    "foot": "left",
+    "honours": {
+      "ucl": 2,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Jo%C3%A3o_Palhinha": {
+    "age": 30,
+    "bday": "1995-07-09",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rafael_Le%C3%A3o": {
+    "age": 26,
+    "bday": "1999-06-10",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cristiano_Ronaldo": {
+    "age": 41,
+    "bday": "1985-02-05",
+    "height": 1.87,
+    "foot": "both",
+    "honours": {
+      "ucl": 13,
+      "euro": 3,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 16
+    },
+    "updated": "2026-05-04"
+  },
+  "Robin_Le_Normand": {
+    "age": 29,
+    "bday": "1996-11-11",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Dani_Carvajal": {
+    "age": 34,
+    "bday": "1992-01-11",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 9,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 10
+    },
+    "updated": "2026-05-04"
+  },
+  "Mart%C3%ADn_Zubimendi": {
+    "age": 27,
+    "bday": "1999-02-02",
+    "height": 1.81,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Fabi%C3%A1n_Ruiz": {
+    "age": 30,
+    "bday": "1996-04-03",
+    "height": 1.89,
+    "foot": "left",
+    "honours": {
+      "ucl": 1,
+      "euro": 2,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Mikel_Merino": {
+    "age": 29,
+    "bday": "1996-06-22",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 1,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Gavi_(footballer)": {
+    "age": 21,
+    "bday": "2004-08-05",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Isco": {
+    "age": 34,
+    "bday": "1992-04-21",
+    "height": 1.76,
+    "foot": null,
+    "honours": {
+      "ucl": 6,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 7
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%81lvaro_Morata": {
+    "age": 33,
+    "bday": "1992-10-23",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 3,
+      "euro": 1,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 5
+    },
+    "updated": "2026-05-04"
+  },
+  "Nico_Williams": {
+    "age": 23,
+    "bday": "2002-07-12",
+    "height": 1.81,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 2,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 2
+    },
+    "updated": "2026-05-04"
+  },
+  "Christian_Fassnacht": {
+    "age": 32,
+    "bday": "1993-11-11",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Andi_Zeqiri": {
+    "age": 26,
+    "bday": "1999-06-22",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cedric_Itten": {
+    "age": 29,
+    "bday": "1996-12-27",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Zeki_Amdouni": {
+    "age": 25,
+    "bday": "2000-12-04",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Rodrigo_Bentancur": {
+    "age": 28,
+    "bday": "1997-06-25",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Nahitan_N%C3%A1ndez": {
+    "age": 30,
+    "bday": "1995-12-28",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 1,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Lucas_Torreira": {
+    "age": 30,
+    "bday": "1996-02-11",
+    "height": 1.66,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Zack_Steffen": {
+    "age": 31,
+    "bday": "1995-04-02",
+    "height": 1.91,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Sergi%C3%B1o_Dest": {
+    "age": 25,
+    "bday": "2000-11-03",
+    "height": 1.71,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Cameron_Carter-Vickers": {
+    "age": 28,
+    "bday": "1997-12-31",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Walker_Zimmerman": {
+    "age": 32,
+    "bday": "1993-05-19",
+    "height": 1.9,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Shaq_Moore": {
+    "age": 29,
+    "bday": "1996-11-02",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Johnny_Cardoso": {
+    "age": 24,
+    "bday": "2001-09-20",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Tyler_Adams": {
+    "age": 27,
+    "bday": "1999-02-14",
+    "height": 1.75,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Luca_de_la_Torre": {
+    "age": 27,
+    "bday": "1998-05-23",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Gianluca_Busio": {
+    "age": 23,
+    "bday": "2002-05-28",
+    "height": 1.72,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Djordje_Mihailovic": {
+    "age": 27,
+    "bday": "1998-11-10",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Haji_Wright": {
+    "age": 28,
+    "bday": "1998-03-27",
+    "height": 1.93,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Diego_Luna_(soccer,_born_2003)": {
+    "age": 22,
+    "bday": "2003-09-07",
+    "height": 1.73,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Josh_Sargent": {
+    "age": 26,
+    "bday": "2000-02-20",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 1
+    },
+    "updated": "2026-05-04"
+  },
+  "Yunus_Musah": {
+    "age": 23,
+    "bday": "2002-11-29",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Brandon_V%C3%A1zquez": {
+    "age": 27,
+    "bday": "1998-10-14",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "Neymar": {
+    "age": 34,
+    "bday": "1992-02-05",
+    "height": 1.75,
+    "foot": "both",
+    "honours": {
+      "ucl": 7,
+      "euro": 0,
+      "wc": 2,
+      "copa": 2,
+      "afc": 0,
+      "total": 11
+    },
+    "updated": "2026-05-04"
+  },
+  "Jamal_Musiala": {
+    "age": 23,
+    "bday": "2003-02-26",
+    "height": 1.86,
+    "foot": null,
+    "honours": {
+      "ucl": 1,
+      "euro": 2,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 3
+    },
+    "updated": "2026-05-04"
+  },
+  "Alejandro_Balde": {
+    "age": 22,
+    "bday": "2003-10-18",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-04"
+  },
+  "%C3%98rjan_Nyland": {
+    "age": 35,
+    "bday": "1990-09-10",
+    "height": 1.92,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Viljar_Myhra": {
+    "age": 29,
+    "bday": "1996-07-21",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Egil_Selvik": {
+    "age": 28,
+    "bday": "1997-07-30",
+    "height": 1.87,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Kristoffer_Ajer": {
+    "age": 28,
+    "bday": "1998-04-17",
+    "height": 1.98,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Leo_%C3%98stig%C3%A5rd": {
+    "age": 26,
+    "bday": "1999-11-28",
+    "height": 1.82,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "David_M%C3%B8ller_Wolfe": {
+    "age": 24,
+    "bday": "2002-04-23",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Julian_Ryerson": {
+    "age": 28,
+    "bday": "1997-11-17",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Fredrik_Andr%C3%A9_Bj%C3%B8rkan": {
+    "age": 27,
+    "bday": "1998-08-21",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Marcus_Holmgren_Pedersen": {
+    "age": 25,
+    "bday": "2000-07-16",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Torbj%C3%B8rn_Heggem": {
+    "age": 27,
+    "bday": "1999-01-12",
+    "height": null,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Odin_Bj%C3%B8rtuft": {
+    "age": 27,
+    "bday": "1998-12-19",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Henrik_Falchener": {
+    "age": 22,
+    "bday": "2003-05-08",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Morten_Thorsby": {
+    "age": 30,
+    "bday": "1996-05-05",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Patrick_Berg": {
+    "age": 28,
+    "bday": "1997-11-24",
+    "height": 1.78,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Sander_Berge": {
+    "age": 28,
+    "bday": "1998-02-14",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Jens_Petter_Hauge": {
+    "age": 26,
+    "bday": "1999-10-12",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Kristian_Thorstvedt": {
+    "age": 27,
+    "bday": "1999-03-13",
+    "height": 1.89,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Felix_Horn_Myhre": {
+    "age": 27,
+    "bday": "1999-03-04",
+    "height": 1.8,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Antonio_Nusa": {
+    "age": 21,
+    "bday": "2005-04-17",
+    "height": 1.83,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Andreas_Schjelderup": {
+    "age": 21,
+    "bday": "2004-06-01",
+    "height": 1.77,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Oscar_Bobb": {
+    "age": 22,
+    "bday": "2003-07-12",
+    "height": 1.74,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Alexander_S%C3%B8rloth": {
+    "age": 30,
+    "bday": "1995-12-05",
+    "height": 1.95,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Erling_Haaland": {
+    "age": 25,
+    "bday": "2000-07-21",
+    "height": 1.95,
+    "foot": "both",
+    "honours": {
+      "ucl": 7,
+      "euro": 0,
+      "wc": 1,
+      "copa": 0,
+      "afc": 0,
+      "total": 8
+    },
+    "updated": "2026-05-05"
+  },
+  "J%C3%B8rgen_Strand_Larsen": {
+    "age": 26,
+    "bday": "2000-02-06",
+    "height": 1.94,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Andreas_Hanche-Olsen": {
+    "age": 29,
+    "bday": "1997-01-17",
+    "height": 1.85,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Aron_D%C3%B8nnum": {
+    "age": 28,
+    "bday": "1998-04-20",
+    "height": 1.79,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Thelo_Aasgaard": {
+    "age": 24,
+    "bday": "2002-05-02",
+    "height": 1.88,
+    "foot": null,
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  },
+  "Martin_%C3%98degaard": {
+    "age": 27,
+    "bday": "1998-12-17",
+    "height": 1.78,
+    "foot": "left",
+    "honours": {
+      "ucl": 0,
+      "euro": 0,
+      "wc": 0,
+      "copa": 0,
+      "afc": 0,
+      "total": 0
+    },
+    "updated": "2026-05-05"
+  }
+}

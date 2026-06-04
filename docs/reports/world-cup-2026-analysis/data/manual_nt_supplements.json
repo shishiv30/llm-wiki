@@ -1,0 +1,35 @@
+{
+  "Brazil": [
+    {
+      "wikiSlug": "Neymar",
+      "playerName": "Neymar",
+      "pos": "FWD",
+      "caps": 128,
+      "intlGoals": 79,
+      "club": "Santos",
+      "note": "Omitted from en.wikipedia Brazil NT nat-fs-player tables (current + recent call-ups) on snapshot date; career Brazil caps/goals from public records — refresh when he returns to official squad lists."
+    }
+  ],
+  "Germany": [
+    {
+      "wikiSlug": "Jamal_Musiala",
+      "playerName": "Jamal Musiala",
+      "pos": "MID",
+      "caps": 40,
+      "intlGoals": 8,
+      "club": "Bayern Munich",
+      "note": "Omitted from en.wikipedia Germany NT current-squad/recent-call-up tables on snapshot date (long-term injury after FIFA Club World Cup 2025). Caps/goals per en.wikipedia infobox (24 March 2025); club/pos current. FFT 2025 #18, Ballon d'Or 2024 shortlist."
+    }
+  ],
+  "Spain": [
+    {
+      "wikiSlug": "Alejandro_Balde",
+      "playerName": "Alejandro Balde",
+      "pos": "DEF",
+      "caps": 7,
+      "intlGoals": 0,
+      "club": "Barcelona",
+      "note": "Omitted from en.wikipedia Spain NT current-squad/recent-call-up tables on snapshot date. Caps/goals per en.wikipedia infobox (12 October 2023). FFT 2025 #51."
+    }
+  ]
+}

@@ -1,0 +1,2599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 FIFA World Cup — 17 R16 contenders (llm-wiki)</title>
+  <script src="vendor/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --border: #2d3a4f;
+      --text: #e8eef7;
+      --muted: #8b9cb3;
+      --accent: #3d9cf0;
+      --gold: #e8c547;
+      --green: #34c759;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 1rem;
+    }
+    header {
+      background: linear-gradient(135deg, #1a2332 0%, #0f1419 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-weight: 700;
+    }
+    header p { margin: 0; color: var(--muted); max-width: 52rem; }
+    main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    section {
+      margin-bottom: 2.75rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin: 0 0 1rem;
+    }
+    h3 { font-size: 1rem; color: var(--accent); margin: 1.25rem 0 0.5rem; }
+    .pill {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-right: 0.35rem;
+      margin-bottom: 0.35rem;
+    }
+    .cards {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    }
+    .top5-reason-cards {
+      grid-template-columns: 1fr;
+    }
+    .top5-reason-cards .card {
+      min-width: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.2rem;
+    }
+    .card strong { color: var(--green); font-size: 1.05rem; }
+    .card span.rank { color: var(--gold); font-weight: 700; margin-right: 0.35rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      max-width: 100%;
+      margin-top: 0.35rem;
+    }
+    #top5-reasons .table-scroll table {
+      min-width: 52rem;
+    }
+    #top5-reasons .table-scroll th,
+    #top5-reasons .table-scroll td {
+      white-space: nowrap;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.6rem;
+      text-align: left;
+    }
+    th { background: var(--surface); color: var(--muted); font-weight: 600; }
+    tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+    .chart-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      max-width: 40rem;
+    }
+    .bracket {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      font-size: 0.82rem;
+    }
+    .round {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+    }
+    .round h4 { margin: 0 0 0.5rem; color: var(--accent); font-size: 0.9rem; }
+    .round ul { margin: 0; padding-left: 1.2rem; color: var(--muted); }
+    .round .pick { color: var(--green); font-weight: 600; }
+    .filter-row { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0.5rem 0 0.8rem; align-items:center; }
+    .filter-row select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.25rem 0.45rem;
+      font-size: 0.86rem;
+    }
+    .filter-row button {
+      background: #223047;
+      color: #e8eef7;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.25rem 0.55rem;
+      font-size: 0.83rem;
+      cursor: pointer;
+    }
+    #top-players-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    #top-players-table thead th.sortable { cursor: pointer; }
+    #top-players-table thead th.sortable:hover { color: #e8eef7; }
+    .age-peak { color: #34c759; font-weight: 600; }
+    .age-mid { color: #e8c547; font-weight: 600; }
+    .age-low { color: #ff8a65; font-weight: 600; }
+    .roster-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.9rem;
+      margin-bottom: 0.7rem;
+    }
+    .roster-card > summary {
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+    .roster-card > summary::-webkit-details-marker { display: none; }
+    .roster-card > summary::before {
+      content: "▸";
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-right: 0.25rem;
+      transition: transform 0.15s;
+    }
+    .roster-card[open] > summary::before { content: "▾"; }
+    .roster-card .roster-summary { color: var(--muted); font-weight: 400; font-size: 0.83rem; }
+    .roster-card table { font-size: 0.82rem; margin-top: 0.5rem; }
+    .roster-card table th { font-size: 0.78rem; }
+    .roster-card table th.sortable { cursor: pointer; }
+    .roster-card table tr.weak-row { color: #b89d6e; }
+    .warn {
+      background: rgba(232, 197, 71, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    code { background: rgba(61, 156, 240, 0.12); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    table.forecast-spec-table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 0.5rem 0 1rem;
+      font-size: 0.86rem;
+    }
+    table.forecast-spec-table th,
+    table.forecast-spec-table td {
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.5rem;
+      vertical-align: top;
+      text-align: left;
+    }
+    table.forecast-spec-table th {
+      background: rgba(61, 156, 240, 0.08);
+    }
+  </style>
+</head>
+<body>
+  <script id="seed" type="application/json">__EMBEDDED_JSON__</script>
+  <header>
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;">
+      <div>
+        <h1 id="title-main">2026 FIFA World Cup — 17 R16 contenders (illustrative model)</h1>
+        <p id="title-snapshot" style="margin:0.4rem 0 0;color:var(--muted);font-size:0.88rem;line-height:1.45;"></p>
+        <p id="title-sub"></p>
+      </div>
+      <div style="display:flex;gap:0.5rem;align-items:center;">
+        <span class="pill" id="lang-label">Language</span>
+        <button id="lang-en" type="button" class="pill" style="cursor:pointer;background:#223047;color:#e8eef7;">English</button>
+        <button id="lang-zh" type="button" class="pill" style="cursor:pointer;background:#223047;color:#e8eef7;">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <span class="pill" id="pill-wiki"></span>
+      <span class="pill" id="pill-bracket"></span>
+      <h2 id="sec-exec">Executive summary (blended rank)</h2>
+      <div id="exec-cards" class="cards"></div>
+      <p id="exec-footnote" style="margin-top:1rem;color:var(--muted);font-size:0.92rem;"></p>
+    </section>
+
+    <section>
+      <h2 id="sec-top5-reasons">Top 5 ranking reasons</h2>
+      <p id="p-top5-reasons" style="color:var(--muted);font-size:0.92rem;">Each note is generated from the same blend and data-score breakdown used by the headline ranking.</p>
+      <div id="top5-reasons" class="cards top5-reason-cards"></div>
+    </section>
+
+    <section>
+      <h2 id="sec-squad">Squad data + club season (17 R16 contenders)</h2>
+      <p id="p-squad-desc" style="color:var(--muted);font-size:0.92rem;">Squads come from Wikipedia “Current squad” tables (caps + international goals + club). The <strong>data score</strong> uses a unified <strong>2025-26 club-season layer</strong> parsed from each player’s Wikipedia club article (split rows, calendar-year tables, Liga MX halves, or weak fallbacks), plus recent UCL federation counts, international production, age, and league aggregates. Long-run UEFA finals pedigree in <code>data/uefa_competitions.json</code> is context only and is <strong>not</strong> in dataScore.</p>
+      <div id="warn-coverage" class="warn"><strong>Coverage diagnostic:</strong> counts below show how many players have a usable club layer vs missing rows; weak Wikipedia fallbacks are scaled (0.5) before entering the model.</div>
+      <div id="coverage-chips" style="display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.5rem 0 1rem;"></div>
+      <div style="overflow-x:auto">
+        <table id="blend-table">
+          <thead><tr><th>#</th><th id="th-nation">Nation</th><th id="th-blended">Blended</th><th id="th-recent">Recent form</th><th id="th-data">Data</th><th id="th-intlg">Σ intl G</th><th id="th-uefa">UEFA club pts</th><th id="th-weak">Weak-src</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3 id="sec-composite">Composite chart (blended score)</h3>
+      <div class="chart-wrap" style="max-width:48rem"><canvas id="compositeChart" height="280"></canvas></div>
+    </section>
+
+    <section id="team-panels-section">
+      <h2 id="sec-highlights">Per-nation highlights (top players)</h2>
+      <div id="team-panels"></div>
+    </section>
+
+    <section>
+      <h2 id="sec-topplayers">Top players (cross-country visualization)</h2>
+      <p id="p-topplayers" style="color:var(--muted);font-size:0.92rem;">Default table/chart order uses a <strong>display table score</strong> (model score + 0.28×value proxy + small consensus-name bonus from <code>star_anchors.mjs</code>) so young stars are not dropped by caps-heavy model scores alone. <strong>Model score</strong> is still <code>playerLatestFormScore</code> (used for Top26/Top11 and national rankings). Chart: top 15 by current sort; table: top 100. Click headers to sort.</p>
+      <div class="filter-row">
+        <span class="pill" id="tp-filter-label">Filters</span>
+        <label for="tp-country-filter" id="tp-country-filter-label" style="color:var(--muted);font-size:0.86rem;">Country</label>
+        <select id="tp-country-filter"></select>
+        <label for="tp-pos-filter" id="tp-pos-filter-label" style="color:var(--muted);font-size:0.86rem;">Position</label>
+        <select id="tp-pos-filter"></select>
+        <button id="tp-reset-filters" type="button">Reset</button>
+      </div>
+      <div class="chart-wrap" style="max-width:48rem"><canvas id="topPlayersChart" height="340"></canvas></div>
+      <div style="overflow-x:auto;margin-top:0.8rem;">
+        <table id="top-players-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th id="tp-th-player" class="sortable" data-sort-key="playerName">Player</th>
+              <th id="tp-th-country" class="sortable" data-sort-key="country">Country</th>
+              <th id="tp-th-age" class="sortable" data-sort-key="age">Age</th>
+              <th id="tp-th-pos" class="sortable" data-sort-key="pos">Pos</th>
+              <th id="tp-th-club" class="sortable" data-sort-key="club">Club</th>
+              <th id="tp-th-clubgoals" class="sortable" data-sort-key="clubGoals">Lg G</th>
+              <th id="tp-th-clubapps" class="sortable" data-sort-key="clubApps">Lg App</th>
+              <th id="tp-th-clubast" class="sortable" data-sort-key="clubAssists">Lg Ast</th>
+              <th id="tp-th-clubseason" class="sortable" data-sort-key="clubSeason">Season</th>
+              <th id="tp-th-clubsrc" class="sortable" data-sort-key="clubSource">Club src</th>
+              <th id="tp-th-uclko" class="sortable" data-sort-key="inUclKnockout2526">UCL KO</th>
+              <th id="tp-th-capsgoals" class="sortable" data-sort-key="caps">Caps/Intl G</th>
+              <th id="tp-th-height" class="sortable" data-sort-key="height">Ht</th>
+              <th id="tp-th-trophies" class="sortable" data-sort-key="honoursTotal">Trophies</th>
+              <th id="tp-th-value" class="sortable" data-sort-key="valueProxy">Value</th>
+              <th id="tp-th-modelscore" class="sortable" data-sort-key="modelScore">Model</th>
+              <th id="tp-th-score" class="sortable" data-sort-key="score">Table</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="sec-r16-roster">R16 squad roster (every player, all 17 nations)</h2>
+      <p id="p-r16-roster" style="color:var(--muted);font-size:0.92rem;">Every modeled nation's full 26-man squad with Wikipedia-derived enrichment: age, club season apps/goals/assists, height, preferred foot, and a trophy index summed from the player's Honours section. Click a country to expand. The Value column is a proxy for transfer-market value. <strong>Outfield:</strong> <code>(clubGoals + 0.7·clubAssists + 0.06·clubApps + 1.5·trophies) × ageWeight + 0.4·intlGoals</code>. <strong>Goalkeepers:</strong> <code>(0.12·clubApps + 1.5·trophies) × ageWeight + 0.4·intlGoals</code> from the same Wikipedia club layer.</p>
+      <div class="filter-row">
+        <label for="r16-country-filter" id="r16-country-label" style="color:var(--muted);font-size:0.86rem;">Country</label>
+        <select id="r16-country-filter"></select>
+        <label for="r16-pos-filter" id="r16-pos-label" style="color:var(--muted);font-size:0.86rem;">Position</label>
+        <select id="r16-pos-filter"></select>
+        <label for="r16-search" id="r16-search-label" style="color:var(--muted);font-size:0.86rem;">Search</label>
+        <input id="r16-search" type="text" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:0.25rem 0.5rem;font-size:0.86rem;width:9rem;" />
+        <button id="r16-expand-all" type="button">Expand all</button>
+        <button id="r16-collapse-all" type="button">Collapse all</button>
+      </div>
+      <div id="r16-roster-root"></div>
+    </section>
+
+    <section>
+      <h2 id="sec-method">Methodology (proportionate)</h2>
+      <ol style="color:var(--muted);padding-left:1.2rem;">
+        <li id="m1"><strong>International form:</strong> Euro 2024 knockout results from <code>wiki/interests/soccer/data/tournaments/uefa-euro-2024.md</code> (Spain &gt; France in SF; Spain &gt; England in final).</li>
+        <li id="m2"><strong>World Cup pedigree:</strong> <code>wiki/interests/soccer/competitions/fifa-world-cup.md</code> (France 2018 winner, France 2022 finalist).</li>
+        <li id="m3"><strong>Squad + latest club layer:</strong> Wikipedia current squads; 2025-26 club apps/goals/assists from each player’s Wikipedia club article (<strong>all leagues</strong>, same parsing rules for every nation). UEFA finals pedigree (UCL, UEL, CWC) is context only and is not in the data score.</li>
+        <li id="m4"><strong>Blended score:</strong> <code>(4/9)×recentForm + (5/9)×data</code> (each axis on 0–100). <em>Recent form</em> uses <strong>only</strong> <strong>WC 2022</strong>, <strong>Euro 2024</strong>, and <strong>Nations League 2024-25</strong> (no WC 2018, no NL 2022-23). <strong>Brazil and Argentina</strong> use <strong>WC 2022 only</strong> on that axis. <em>Data</em> prioritises <strong>UCL 2025-26</strong> (current campaign toward the June 2026 final; refresh via <code>fetch_competition_snapshots.mjs</code>), a small <strong>UCL 2024-25</strong> tail, <strong>mean of top-26 player form</strong>, intl production, age, and 2025-26 club-layer league stats. Long-run UEFA pedigree tables in the report are <strong>context only</strong> (not in dataScore).</li>
+        <li id="m5"><strong>Schedule / path:</strong> Group opponents from <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>. Twelve groups reconstructed by matching each nation’s three group opponents (fixture graph clustering).</li>
+        <li id="m6"><strong>Knockout simulation:</strong> R32/R16/QF/SF/Final wiring matches <code>world-cup-2026.md</code> (W73…W102). Third-place slots pick the best available third by blended score without reusing a team. Every tie is resolved to the side with the higher <strong>blended score</strong> (not Elo, not random draws).</li>
+      </ol>
+      <div id="warn-limit" class="warn"><strong>Limitation:</strong> Championship “probability” is qualitative. For rigorous methods, use published Elo/odds models and reproduce with the same draw.</div>
+    </section>
+
+    <section id="sec-forecast-algo">
+      <h2 id="sec-forecast-h2">Forecasting algorithm (full specification)</h2>
+      <p id="forecast-algo-lead" style="color: var(--muted); font-size: 0.92rem"></p>
+      <div id="forecast-algo-body" style="color: var(--muted); font-size: 0.9rem; line-height: 1.55"></div>
+    </section>
+
+    <section id="sec-research-prov">
+      <h2 id="sec-research-h2">Research / data provenance</h2>
+      <p id="research-prov-lead" style="color: var(--muted); font-size: 0.92rem"></p>
+      <div id="research-prov-body" style="color: var(--muted); font-size: 0.9rem; line-height: 1.55"></div>
+    </section>
+
+    <section id="sec-score-breakdown">
+      <h2 id="sec-score-breakdown-h2">How final scores are built</h2>
+      <p id="score-breakdown-lead" style="color: var(--muted); font-size: 0.92rem"></p>
+      <p style="margin: 0.35rem 0">
+        <label id="score-breakdown-country-label" for="score-breakdown-country" style="color: var(--muted); font-size: 0.9rem"></label>
+        <select id="score-breakdown-country" style="margin-left: 0.5rem; padding: 0.25rem 0.5rem"></select>
+      </p>
+      <div id="score-breakdown-body" style="color: var(--muted); font-size: 0.88rem; line-height: 1.5"></div>
+    </section>
+
+    <section>
+      <h2 id="sec-ref">Reference data (repository paths)</h2>
+      <ul id="ref-ul" style="color:var(--muted);"></ul>
+    </section>
+
+    <section>
+      <h2 id="sec-ucl-recent">Recent UCL signal (2025-26 + 2024-25)</h2>
+      <p id="p-ucl-recent" style="color:var(--muted);font-size:0.92rem;">Nation-level UCL signal uses two seasons with recency decay: 2025-26 in-progress bracket (higher weight) and 2024-25 completed season (next weight). Weighted points per season: <code>4×champion + 2×finalist + 1×SF + 0.5×QF + 0.25×R16</code>.</p>
+      <div style="overflow-x:auto">
+        <table id="ucl-recent-table">
+          <thead>
+            <tr>
+              <th id="ucl-th-nation">Nation</th>
+              <th id="ucl-th-2526">UCL 2025-26 (R16/QF/SF/F/C)</th>
+              <th id="ucl-th-2425">UCL 2024-25 (R16/QF/SF/F/C)</th>
+              <th id="ucl-th-roster-2526">KO clubs on roster (25–26)</th>
+              <th id="ucl-th-roster-2425">KO clubs on roster (24–25)</th>
+              <th id="ucl-th-pts">Recent UCL pts</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="sec-uefa">UEFA club competitions enrichment (internet-sourced)</h2>
+      <p id="p-uefa-desc" style="color:var(--muted);font-size:0.92rem;">By-nation finals pedigree for UEFA Champions League, UEFA Europa League, and UEFA Cup Winners' Cup (Wikipedia source pages). Shown for <strong>human context only</strong> — it is <strong>not</strong> blended into the quantitative data score (which uses current UCL nation counts + squad + 2025-26 league rows).</p>
+      <div id="uefa-sources" style="color:var(--muted);font-size:0.85rem;margin:0.25rem 0 0.5rem;"></div>
+      <div style="overflow-x:auto">
+        <table id="uefa-comp-table">
+          <thead>
+            <tr>
+              <th id="uefa-th-nation">Nation</th>
+              <th id="uefa-th-ucl">UCL T/RU</th>
+              <th id="uefa-th-uel">UEL T/RU</th>
+              <th id="uefa-th-cwc">CWC T/RU</th>
+              <th id="uefa-th-wp">Weighted pts</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="sec-groups">Contender groups (from WC 2026 fixtures)</h2>
+      <p id="p-groups-desc" style="color:var(--muted);font-size:0.92rem;">Group letters are a <strong>working label</strong> for bracket notation (<code>1A</code>…<code>1L</code>); rows list where each modelled nation sits in the inferred draw.</p>
+      <table>
+        <thead><tr><th id="th-grp">Grp</th><th id="th-nations">Contenders in this pool</th></tr></thead>
+        <tbody id="groups-tbody"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 id="sec-strength">Illustrative strength index (1–10, static)</h2>
+      <p id="p-strength-desc" style="color:var(--muted);font-size:0.92rem;">Same subjective index as before the squad build — for comparison with the blended chart above.</p>
+      <div class="chart-wrap">
+        <canvas id="strengthChart" height="300"></canvas>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="sec-euro">Euro 2024 — knockout path (data-backed)</h2>
+      <table>
+        <thead><tr><th id="th-round">Round</th><th id="th-result">Result (from wiki table)</th></tr></thead>
+        <tbody id="euro-knockout-tbody"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 id="sec-bracket">Simulated knockout path (blended-score ties)</h2>
+      <p id="p-bracket-desc" style="color:var(--muted);font-size:0.92rem;">Structure: R32 → R16 → QF → SF → Final per <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>. Third-place pools pick the strongest available third by blended score (each third used once). <strong>Important:</strong> the executive “top 3” is overall blended rank; not all three can survive if they meet early (e.g. two top-3 sides in one R16).</p>
+      <div id="bracket-warn" class="warn" style="display:none"></div>
+      <div id="bracket-root" class="bracket"></div>
+      <p id="bracket-fallback" style="display:none;color:var(--muted);font-size:0.92rem;"></p>
+    </section>
+
+    <section>
+      <h2 id="sec-qf">QF deep-dive (sources + key players)</h2>
+      <p id="p-qf-desc" style="color:var(--muted);font-size:0.92rem;">For each simulated quarter-finalist: recent-form score is a weighted average of <strong>WC 2022</strong>, <strong>Euro 2024</strong>, and <strong>Nations League 2024-25</strong> only (UEFA nations; CONMEBOL sides use WC 2022 only). <strong>Medal-style</strong> stage bonuses apply through fourth place and strong league-phase finishes. Top 5 players: <strong>outfield</strong> <code>playerLatestFormScore = (intlGoals × 1.8 + caps × 0.045 + clubGoals × 0.8 + clubAssists × 0.5 + clubApps × 0.08) × ageWeight</code>; <strong>goalkeepers</strong> use <code>(intlGoals × 1.8 + caps × 0.045 + clubApps × 0.15) × ageWeight</code> with club apps from the Wikipedia club layer. <code>ageWeight</code> peaks at 24-29 (same curve as team data score).</p>
+      <div id="qf-deepdive"></div>
+    </section>
+
+    <section>
+      <h2 id="sec-dates">Key dates (from wiki schedule)</h2>
+      <table>
+        <tbody id="sec-dates-tbody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <span id="footer-text">Open <code>docs/reports/world-cup-2026-analysis/index.html</code> in a browser. Rebuild: <code>node docs/reports/world-cup-2026-analysis/build_report.mjs</code> (network). Sanity check: <code>node docs/reports/world-cup-2026-analysis/review_report.mjs</code>. Outputs <code>data/*.json</code> beside this file.</span>
+  </footer>
+
+  <script>
+    const BLURBS_EN = {
+      Argentina: "Defending World Cup; WC 2022 champion — recent-form axis is WC-only here.",
+      Brazil: "Perennial favourite; WC 2022 QF; squad spread across European and domestic leagues.",
+      Spain: "Euro 2024 winner; deep possession core; UCL-heavy spine.",
+      France: "WC 2022 finalist; deep tournament squad; strong club depth in dataScore.",
+      England: "Euro 2024 runner-up; long-running tournament regulars.",
+      Portugal: "Elite attack options; UEFA-club spine across leagues.",
+      Germany: "Rebuild cycle; deep WC and Euro history.",
+      Netherlands: "Attack-minded; UEFA semifinalists in 2024.",
+      Belgium: "Golden generation tail; UEFA-experienced veterans.",
+      Croatia: "Tournament toughness; Modrić-era continuity.",
+      Morocco: "WC 2022 semifinalists; Africa's most reliable knockout side; UCL-experienced spine.",
+      USA: "Co-host; WC 2022 R16; young core in MLS + European mid-tier clubs.",
+      Mexico: "Co-host; CONCACAF mainstay; WC R16 floor for two decades.",
+      Japan: "AFC top tier; large EU-based contingent (Bundesliga + EPL).",
+      Uruguay: "Bielsa-led generation; Núñez/Valverde core; physical CONMEBOL knockout side.",
+      Switzerland: "Tournament regular; Euro 2024 QF; squad mainly in Bundesliga/Serie A.",
+      Norway: "UEFA qualifier threat; Haaland/Ødegaard-led attack; club layer from Wikipedia across leagues.",
+    };
+    const BLURBS_ZH = {
+      Argentina: "卫冕冠军；2022 世界杯冠军；本模型近期状态轴仅含世界杯赛果。",
+      Brazil: "传统夺冠热门；2022 世界杯八强；旅欧与本土联赛分布广。",
+      Spain: "2024 欧洲杯冠军；控球体系成熟；欧冠俱乐部主力为骨架。",
+      France: "2022 世界杯亚军；大赛阵容厚度与数据分中的俱乐部信号突出。",
+      England: "2024 欧洲杯亚军；近年大赛常客。",
+      Portugal: "进攻端人才充足；以欧战俱乐部为脊柱。",
+      Germany: "重建阶段；世界杯与欧洲杯历史深厚。",
+      Netherlands: "进攻倾向明显；2024 欧洲杯四强。",
+      Belgium: "黄金一代尾声；仍有不少欧战经验球员。",
+      Croatia: "大赛韧性强；莫德里奇时代延续。",
+      Morocco: "2022 世界杯四强；非洲淘汰赛最稳球队；多名球员有欧冠经验。",
+      USA: "东道主；2022 世界杯 16 强；MLS + 欧洲中游联赛年轻核心。",
+      Mexico: "东道主；CONCACAF 长期一线队；世界杯 16 强是基本盘。",
+      Japan: "亚洲一流；大量旅欧球员（德甲、英超）。",
+      Uruguay: "比埃尔萨执教；达尔文·努涅斯/巴尔韦德为核心；CONMEBOL 体能型淘汰赛球队。",
+      Switzerland: "大赛常客；2024 欧洲杯八强；阵容主要在德甲与意甲。",
+      Norway: "欧预赛有冲击力；哈兰德/厄德高领衔进攻；俱乐部层来自各联赛 Wikipedia 行。",
+    };
+    /** Sync country list with `zh_locale.mjs` `COUNTRY_ZH` (build-time bracket notes). */
+    const COUNTRY_ZH = {
+      Argentina: "阿根廷",
+      Brazil: "巴西",
+      Spain: "西班牙",
+      France: "法国",
+      England: "英格兰",
+      Portugal: "葡萄牙",
+      Germany: "德国",
+      Netherlands: "荷兰",
+      Belgium: "比利时",
+      Croatia: "克罗地亚",
+      Morocco: "摩洛哥",
+      USA: "美国",
+      Mexico: "墨西哥",
+      Japan: "日本",
+      Uruguay: "乌拉圭",
+      Switzerland: "瑞士",
+      Norway: "挪威",
+    };
+    const PLAYER_ZH = {
+      "Kylian Mbappe": "姆巴佩",
+      "Antoine Griezmann": "格列兹曼",
+      "Olivier Giroud": "吉鲁",
+      "Harry Kane": "凯恩",
+      "Jude Bellingham": "贝林厄姆",
+      "Bukayo Saka": "萨卡",
+      "Phil Foden": "福登",
+      "Cole Palmer": "帕尔默",
+      "Lamine Yamal": "亚马尔",
+      "Nico Williams": "尼科·威廉姆斯",
+      "Dani Olmo": "达尼·奥尔莫",
+      "Alvaro Morata": "莫拉塔",
+      "Cristiano Ronaldo": "C罗",
+      "Neymar": "内马尔",
+      "Bruno Fernandes": "布鲁诺·费尔南德斯",
+      "Bernardo Silva": "贝尔纳多·席尔瓦",
+      "Rafael Leao": "莱奥",
+      "Jamal Musiala": "穆西亚拉",
+      "Florian Wirtz": "维尔茨",
+      "Kai Havertz": "哈弗茨",
+      "Memphis Depay": "德佩",
+      "Cody Gakpo": "加克波",
+      "Xavi Simons": "哈维·西蒙斯",
+      "Kevin De Bruyne": "德布劳内",
+      "Romelu Lukaku": "卢卡库",
+      "Jeremy Doku": "多库",
+      "Luka Modric": "莫德里奇",
+      "Lionel Messi": "梅西",
+      "Julian Alvarez": "胡利安·阿尔瓦雷斯",
+      "Lautaro Martinez": "劳塔罗·马丁内斯",
+      "Angel Di Maria": "迪马利亚",
+      "Enzo Fernandez": "恩佐·费尔南德斯",
+      "Enzo Fernández": "恩佐·费尔南德斯",
+      "Vinicius Junior": "维尼修斯",
+      "Rodrygo": "罗德里戈",
+      "Raphinha": "拉菲尼亚",
+      "Marquinhos": "马尔基尼奥斯",
+      "Alejandro Balde": "阿莱杭德罗·巴尔德",
+      "Hugo Ekitike": "雨果·埃基蒂克",
+      "Joan Garcia": "霍安·加西亚",
+      "Tijjani Reijnders": "蒂亚尼·赖恩德斯",
+      "Pau Cubarsi": "帕乌·库巴尔西",
+      "Tino Livramento": "蒂诺·利夫拉门托",
+      "Nick Woltemade": "尼克·沃尔特马德",
+      "Morgan Rogers": "摩根·罗杰斯",
+      "Michael Olise": "迈克尔·奥利塞",
+      "Ryan Gravenberch": "赫拉芬贝赫",
+      "Denzel Dumfries": "邓弗里斯",
+      "Alex Grimaldo": "阿莱士·格里马尔多",
+      "David Raya": "大卫·拉亚",
+      "Reece James": "里斯·詹姆斯",
+      "Granit Xhaka": "格拉尼特·扎卡",
+      "Dani Carvajal": "达尼·卡瓦哈尔",
+      "Eberechi Eze": "埃贝雷奇·埃泽",
+      "Ruben Dias": "鲁本·迪亚斯",
+      "Bradley Barcola": "布拉德利·巴尔科拉",
+      "Martin Zubimendi": "马丁·苏维门迪",
+      "Bruno Guimaraes": "布鲁诺·吉马良斯",
+      "Josko Gvardiol": "约什科·格瓦迪奥尔",
+      "Federico Valverde": "费德里科·巴尔韦德",
+      "Thibaut Courtois": "蒂博·库尔图瓦",
+      "Alisson Becker": "阿利松·贝克尔",
+      "Jules Kounde": "朱尔·孔德",
+      "Jurrien Timber": "尤里恩·廷贝尔",
+      "Frenkie De Jong": "弗伦基·德容",
+      "Trent Alexander-Arnold": "阿诺德",
+      "Declan Rice": "德克兰·赖斯",
+      "Gabriel Magalhaes": "加布里埃尔·马加良斯",
+      "William Saliba": "威廉·萨利巴",
+      "Achraf Hakimi": "阿什拉夫·哈基米",
+      "Marcus Rashford": "马库斯·拉什福德",
+      "Theo Hernandez": "特奥·埃尔南德斯",
+      "Antonio Rudiger": "吕迪格",
+      "Marc Cucurella": "库库雷利亚",
+      "Aurelien Tchouameni": "琼阿梅尼",
+      "Mike Maignan": "迈尼昂",
+      "Joao Neves": "若昂·内维斯",
+      "Nuno Mendes": "努诺·门德斯",
+      "Vitinha": "维蒂尼亚",
+      "Virgil van Dijk": "范戴克",
+      "Joshua Kimmich": "基米希",
+      "Pedri": "佩德里",
+      "Rodri": "罗德里",
+      "Ousmane Dembele": "奥斯曼·登贝莱",
+      "Desire Doue": "杜埃",
+    };
+
+    const I18N = {
+      en: {
+        langLabel: "Language",
+        titleMain: "2026 FIFA World Cup — 17 R16 contenders (illustrative model)",
+        secExec: "Executive summary (blended rank)",
+        secTop5Reasons: "Top 5 ranking reasons",
+        pTop5Reasons:
+          "These reasons are generated from the exact blend products and largest data-score contributions behind each team's rank.",
+        secSquad: "Squad data + club stats (17 R16 contenders)",
+        secComposite: "Composite chart (blended score)",
+        secHighlights: "Per-nation highlights (top players)",
+        secMethod: "Methodology (proportionate)",
+        secForecast: "Forecasting algorithm (full specification)",
+        secResearch: "Research / data provenance",
+        researchProvLead:
+          "Build-time sources and Wikipedia fetch flags for this snapshot. Club-layer stats use the shared <code>WIKI_FETCH_BUDGET</code> with the age-cache pass. Optional JSON snapshots override static UCL/UEFA tables when present under <code>data/</code>.",
+        researchProvSeedHint: "Full structure: seed JSON key researchProvenance; auditors also have forecastingAlgorithm.buildProvenance in data/forecasting_algorithm.json.",
+        secScoreBreakdown: "How final scores are built",
+        scoreBreakdownLead:
+          "Headline rank uses <strong>blendedScore</strong>. Pick a nation to see every input: blend products, each <strong>dataScore</strong> dimension (raw value, 0–100 input to the linear mix, and weight × input), and <strong>recentFormScore</strong> tournament rows. Full parameter list: section <em>Forecasting algorithm</em> above and <code>forecast_spec.mjs</code>.",
+        scoreBreakdownCountry: "Nation:",
+        scoreBreakdownLinkForecast: "See forecasting algorithm section for stage points, medal bonuses, and tournament weights.",
+        scoreBreakdownHintAgeCurve:
+          "<code>ageCurve</code> is the only data axis not min–max scaled across nations: it uses mean squad age-weight (24–29 peak = 1.0) × 100.",
+        thBlendAxis: "Axis",
+        thBlendWeight: "Weight",
+        thBlendInput: "Axis value",
+        thBlendProduct: "w × value",
+        thDataKey: "Key",
+        thDataWeight: "w",
+        thDataRaw: "Raw",
+        thDataNorm: "Input 0–100",
+        thDataContrib: "w × input",
+        thDataMinMax: "Scaled?",
+        thRfTournament: "Tournament",
+        thRfStage: "Stage",
+        thRfPoints: "Points",
+        thRfWeight: "Time w",
+        thRfProduct: "p×w",
+        forecastAlgoLead:
+          "Machine-readable twin: seed JSON key <code>forecastingAlgorithm</code> and <code>docs/reports/world-cup-2026-analysis/data/forecasting_algorithm.json</code> (regenerated on each build). Below: every weight and formula used—deterministic rules, not calibrated win probabilities.",
+        forecastH3Overview: "1. Overview",
+        forecastH3Blend: "2. Blended score",
+        forecastH3Recent: "3. Recent national-team form",
+        forecastH3Data: "4. Data score — linear weights on normalized features",
+        forecastH3Ucl: "5. UCL nation-season points (club counts)",
+        forecastH3Uefa: "6. UEFA historical club pedigree",
+        forecastH3Player: "7. Player-level formulas",
+        forecastH3Knockout: "8. Knockout simulation",
+        forecastH3Weak: "9. Weak Wikipedia club sources",
+        forecastH3Gaps: "10. Build-time coverage check & known omissions",
+        forecastColParam: "Parameter",
+        forecastColWeight: "Weight",
+        forecastColKey: "Key / field",
+        forecastColRaw: "Raw metric",
+        forecastColDesc: "Description",
+        forecastSeverity: "Severity",
+        forecastCode: "Code",
+        secRef: "Reference data (repository paths)",
+        secUclRecent: "Recent UCL signal (2025-26 + 2024-25)",
+        secUefa: "UEFA club competitions enrichment (internet-sourced)",
+        secGroups: "Contender groups (WC 2026 fixtures)",
+        secStrength: "Illustrative strength index (1–10, static)",
+        secEuro: "Euro 2024 — knockout path (data-backed)",
+        secBracket: "Simulated knockout path (blended-score ties)",
+        secQf: "QF deep-dive (sources + key players)",
+        secTopPlayers: "Top players (cross-country visualization)",
+        secDates: "Key dates (from wiki schedule)",
+        pTopPlayers:
+          "Default order uses a <strong>display table score</strong>: <code>playerLatestFormScore + 0.28×valueProxy + starAnchorTableBonus</code> (name match to <code>star_anchors.mjs</code>; <strong>does not</strong> change national blended/data scores). <strong>Consensus-anchor</strong> players on modeled rosters are <strong>always</strong> included in the 100 rows; other slots are the highest display scores among the rest. <strong>Model</strong> column = <code>playerLatestFormScore</code>. Chart: top 15 of the filtered/sorted view. Click headers to sort.",
+        pSquadDesc:
+          'Squads come from Wikipedia “Current squad” tables (caps + international goals + club). The <strong>data score</strong> blends <strong>current UCL nation counts (2025-26 toward the June 2026 final)</strong>, a small 2024-25 UCL tail, <strong>mean of top-26 player form</strong> (intl + wiki 2025-26 club layer), and league production from the same club layer. Long-run UEFA finals tables in <code>data/uefa_competitions.json</code> are <strong>not</strong> in the data score.',
+        warnCoverage:
+          '<strong>Coverage diagnostic:</strong> counts below show how each squad’s <strong>latest-season</strong> club layer is sourced; weak Wikipedia rows are scaled (0.5) before scoring.',
+        pUefaDesc:
+          "By-nation finals pedigree for UEFA Champions League, UEFA Europa League, and UEFA Cup Winners' Cup (Wikipedia). Shown for context only — not blended into the quantitative data score.",
+        pUclRecent:
+          "Federation-level UCL uses the same round-weight formula per season: <code>4×champion + 2×finalist + 1×SF + 0.5×QF + 0.25×R16</code> (clubs <strong>registered</strong> in each country). In <strong>dataScore</strong>, player→nation club strength is driven mainly by <strong>squadFormTop26</strong> + league rows; UCL federation counts are a smaller structural tail (<code>ucl2526</code> weight &lt; <code>squadFormTop26</code>). The two <strong>KO clubs on roster</strong> columns count modeled NT players whose Wikipedia squad club string matches a club title parsed from that season’s knockout Sports series (same snapshot). Refresh with <code>scripts/fetch_competition_snapshots.mjs</code> → <code>data/ucl_recent_snapshot.json</code>.",
+        pGroupsDesc:
+          'Letters are a <strong>working label</strong> for bracket notation (<code>1A</code>…<code>1L</code>); table shows inferred groups for the <strong>17</strong> modelled nations (likely R16 pool: eight UEFA core + Switzerland + Norway, CONMEBOL three, Morocco, Japan, Mexico, USA).',
+        pStrengthDesc:
+          "Same subjective index as before the squad build — for comparison with the blended chart above.",
+        pBracketDesc:
+          'Structure: R32 → R16 → QF → SF → Final per <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>. Third-place pools pick the strongest available third by blended score (each third used once). <strong>Note:</strong> <strong>blended</strong> rank (cards above) is separate from the illustrative <strong>1–10 strength</strong> chart — they can disagree. Not all blended top 3 survive if they meet early.',
+        pQfDesc:
+          "For each simulated quarter-finalist: recent-form uses <strong>only</strong> WC 2022, Euro 2024, and NL 2024-25 (UEFA nations; CONMEBOL WC 2022 only), plus medal-style bonuses. Top 5 players use age-adjusted playerLatestFormScore (outfield vs GK branches as before).",
+        m1: '<strong>International form:</strong> Euro 2024 knockout results from <code>wiki/interests/soccer/data/tournaments/uefa-euro-2024.md</code>.',
+        m2: '<strong>World Cup pedigree:</strong> <code>wiki/interests/soccer/competitions/fifa-world-cup.md</code> (France 2018 winner, France 2022 finalist).',
+        m3: "<strong>Squad + club data:</strong> Wikipedia squads; 2025-26 club apps/goals/assists from each player’s Wikipedia club article for <strong>all leagues</strong>. UEFA finals pedigree table is shown for context but is <strong>not</strong> in dataScore.",
+        m4: "<strong>Blended score:</strong> <code>(4/9)×recentForm + (5/9)×data</code>. Recent form uses <strong>only</strong> WC 2022, Euro 2024, and NL 2024-25 (no WC 2018, no NL 2022-23); CONMEBOL uses WC 2022 only. Data score adds <strong>top-26</strong> and <strong>top-11 elite</strong> player form; clubLayer blends <strong>0.65×split 2025–26 + 0.35×calendar 2026</strong> when both wiki rows exist, plus UCL federation counts, intl, age, league aggregates. UEFA pedigree table is context-only. Age uses a 24-29 peak curve in data terms.",
+        m5: '<strong>Schedule / path:</strong> Group opponents from <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>.',
+        m6: "<strong>Knockout simulation:</strong> Every tie is resolved by the higher blended score.",
+        warnLimit:
+          '<strong>Limitation:</strong> Championship “probability” is qualitative. For rigorous methods, use published Elo/odds models.',
+        thNation: "Nation",
+        thBlended: "Blended",
+        thRecent: "Recent form",
+        thData: "Data",
+        thIntlG: "Σ intl G",
+        thUefa: "UEFA club pts",
+        thWeak: "Weak-src",
+        thGrp: "Grp",
+        thNations: "Nations",
+        thRound: "Round",
+        thResult: "Result (from wiki table)",
+        uefaNation: "Nation",
+        uefaWp: "Weighted pts",
+        uclNation: "Nation",
+        ucl2526: "UCL 2025-26 (R16/QF/SF/F/C)",
+        ucl2425: "UCL 2024-25 (R16/QF/SF/F/C)",
+        uclRecentPts: "Recent UCL pts",
+        uclRosterKo2526: "Players at KO clubs (25–26)",
+        uclRosterKo2425: "Players at KO clubs (24–25)",
+        roundGroup: "Group finishes (by blended score)",
+        roundR32: "Round of 32",
+        roundR16: "Round of 16",
+        roundQf: "Quarter-finals",
+        roundSf: "Semi-finals",
+        roundFinal: "Final",
+        qfRecentFinishes: "Recent finishes",
+        qfPlayer: "Player",
+        qfPos: "Pos",
+        qfCapsGoals: "Caps/Intl G",
+        qfAge: "Age",
+        qfClub: "Club",
+        qfHeight: "Ht (m)",
+        qfClubLayer: "Club season layer",
+        tpPlayer: "Player",
+        tpCountry: "Country",
+        tpAge: "Age",
+        tpPos: "Pos",
+        tpClub: "Club",
+        tpClubGoals: "Lg G",
+        tpClubApps: "Lg App",
+        tpClubAst: "Lg Ast",
+        tpClubSeason: "Season",
+        tpClubSource: "Club src",
+        tpUclKo: "UCL KO",
+        tpCapsGoals: "Caps/Intl G",
+        tpHeight: "Ht",
+        tpTrophies: "Trophies",
+        tpValue: "Value",
+        tpModelScore: "Model",
+        tpTableScore: "Table",
+        tpPerformance: "Table",
+        chartTopPlayers: "Top players table score",
+        tpFilters: "Filters",
+        tpCountryFilter: "Country",
+        tpPosFilter: "Position",
+        tpAll: "All",
+        tpReset: "Reset",
+        secR16Roster: "R16 squad roster (every player, all 17 nations)",
+        pR16Roster:
+          "Every modeled nation's full 26-man squad with Wikipedia-derived enrichment: age, club season apps/goals/assists, height, preferred foot, and a trophy index summed from the player's Honours section. Click a country to expand. Value proxy: outfield <code>(clubGoals + 0.7·clubAssists + 0.06·clubApps + 1.5·trophies) × ageWeight + 0.4·intlGoals</code>; GKs <code>(0.12·clubApps + 1.5·trophies) × ageWeight + 0.4·intlGoals</code> from the Wikipedia club layer.",
+        r16ColPlayer: "Player",
+        r16ColPos: "Pos",
+        r16ColAge: "Age",
+        r16ColClub: "Club",
+        r16ColApps: "Apps",
+        r16ColGoals: "Goals",
+        r16ColAssists: "Assists",
+        r16ColHeight: "Ht (m)",
+        r16ColFoot: "Foot",
+        r16ColTrophies: "Trophies",
+        r16ColValue: "Value",
+        r16ColCaps: "Caps/Intl G",
+        r16Search: "Search",
+        r16ExpandAll: "Expand all",
+        r16CollapseAll: "Collapse all",
+        r16SummaryFmt: "{size} players · mean age {meanAge} · Σtrophies {trophies}",
+        footLeft: "L",
+        footRight: "R",
+        footBoth: "B",
+        teamHeaderClubWiki: "Club (Wikipedia)",
+        teamHeaderClubSeason: "Club season (Wikipedia layer)",
+        chartStrength: "Illustrative strength (1–10)",
+        chartBlend: "Blended score",
+        chartTeams: "Teams",
+        sourcesWord: "Sources",
+        noClubLayer: "no club layer",
+        clubWord: "club",
+        appsWord: "apps",
+        footerText:
+          'Open <code>docs/reports/world-cup-2026-analysis/index.html</code> in a browser. Rebuild: <code>node docs/reports/world-cup-2026-analysis/build_report.mjs</code> (network). Sanity check: <code>node docs/reports/world-cup-2026-analysis/review_report.mjs</code>. Outputs <code>data/*.json</code> beside this file. GitHub Pages: <code>scripts/publish_gh_pages.sh</code> — use <code>?lang=zh</code> in the URL for Chinese UI.',
+        blendedWord: "Blended",
+        recentWord: "recent",
+        dataWord: "data",
+        reasonsWord: "Reasons",
+        scoreDefinitionWord: "Score definitions",
+        topDataContribWord: "Largest data-score inputs",
+        topPlayerContribWord: "Top player contributors",
+        dataQualityWord: "Data quality",
+        rankContextWord: "Rank context",
+        blendMixNote: "4/9 recent form + 5/9 data (axes 0–100)",
+        simulatedChampion: "Simulated champion (blended ties):",
+        afterLayers: "Blended model top 3:",
+        notLiveShort: "not real-time — rerun <code>build_report.mjs</code> to refresh",
+        blendFormula: "Blend",
+        pageTitle: "2026 FIFA World Cup — 17 R16 contenders (llm-wiki)",
+        titleSub:
+          'Built from the llm-wiki soccer dataset plus <strong>Wikipedia national-team squads</strong> and per-player <strong>Wikipedia club articles</strong> for 2025-26 league rows. Groups inferred from fixtures; the knockout tree follows <code>world-cup-2026.md</code> with each tie resolved by the higher <strong>blended score</strong> (see below). For exploration only.',
+        pillWiki: "Wikipedia squads + club rows",
+        pillBracket: "wiki + bracket guess",
+        snapshotWord: "Snapshot:",
+        bracketFallback:
+          'Rebuild with <code>node docs/reports/world-cup-2026-analysis/build_report.mjs</code> to embed bracket data.',
+        covChipTotal: "Total",
+        covLayered: "club layer",
+        covWikiRows: "wiki 2025-26 row",
+        covMissing: "miss",
+        covOf: "of",
+        covJoiner: "+",
+        uefaThUcl: "UCL T/RU",
+        uefaThUel: "UEL T/RU",
+        uefaThCwc: "CWC T/RU",
+        rank1st: "1st",
+        rank2nd: "2nd",
+        rank3rd: "3rd",
+        rank4th: "4th",
+        vsWord: "vs",
+        picksShort: "→",
+        forecastObjKeyCol: "Key",
+        forecastObjValueCol: "Value",
+        forecastH4StagePoints: "Stage points",
+        forecastH4MedalBonus: "Placement bonus (adds to stage points before time weights)",
+        forecastH4TournamentWeights: "Tournament time weights",
+        forecastH4SourcesWiki: "Sources (Wikipedia)",
+        forecastUefaFallback:
+          "UEFA finals-by-nation tables are context only and are not blended into dataScore.",
+        forecastKnockoutUnmodeled:
+          "Bracket teams not in the 17-nation squad model use default blended score <strong>__SCORE__</strong> (see bracket_sim.mjs).",
+        forecastWeakIntroPrefix: "Sources scaled by",
+        forecastWeakIntroSuffix: "before goals/apps enter the club layer:",
+        forecastDeclaredOmissions: "Declared omissions (design)",
+        forecastBuildVerify: "Build-time verification",
+        forecastPayload: "Payload",
+        scoreH3DataScore: "dataScore",
+        scoreH3RecentForm: "recentFormScore",
+        scoreAxisRecentForm: "recentForm",
+        scoreAxisData: "data",
+        scoreBlendedTotal: "blendedScore",
+        scoreDataTotal: "dataScore",
+        scoreSumContributions: "(Σ contributions)",
+        scoreSumCheck: "sumCheck:",
+        yesLabel: "yes",
+        noLabel: "no",
+        resWikiApi: "Wikipedia API:",
+        resUclSeasonPages: "UCL season pages:",
+        resUcl2526: "2025–26 UCL",
+        resUcl2425: "2024–25 UCL",
+        resUefaPedigree: "UEFA pedigree:",
+        resUefaUclArticle: "UCL article",
+        resUefaUelArticle: "UEL article",
+        resUefaCwcList: "CWC finals list",
+        resEnvFlags:
+          "<code>WIKI_FETCH_BUDGET</code>=__B__ · <code>SKIP_WIKI_CLUB_CACHE</code>=__S__ · <code>REFETCH_WEAK_WIKI_CLUB</code>=__R__",
+        resWikiClubPass:
+          "Wiki club pass: candidates=__C__, cacheHits=__H__, refetchWeakBypassed=__W__, wikiHtmlFetches=__F__, budgetExhaustedSkips=__E__",
+        resUclNationRounds:
+          "UCL nation rounds: __BODY__",
+        resUclSnapshot: "snapshot",
+        resUclStatic: "static",
+        resUefaTables: "UEFA pedigree tables:",
+        resUefaSnapshot: "snapshot",
+        resUefaStatic: "static",
+        resKoClubLists: "KO club title lists:",
+        langTitleEn: "Current language: English",
+        langTitleZh: "Switch to Chinese UI (?lang=zh)",
+      },
+      zh: {
+        langLabel: "语言",
+        titleMain: "2026 世界杯 — 17 支 R16 候选队（示意模型）",
+        secExec: "执行摘要（综合排名）",
+        secTop5Reasons: "前五排名原因",
+        pTop5Reasons:
+          "下列原因由每队综合分乘积与 dataScore 最大贡献项直接生成，和总排名使用同一批数据。",
+        secSquad: "阵容数据 + 俱乐部赛季（17 支 R16 候选队）",
+        secComposite: "综合得分图（blended）",
+        secHighlights: "各队重点球员（Top）",
+        secMethod: "方法说明（比例模型）",
+        secForecast: "预测算法（完整参数）",
+        secResearch: "研究 / 数据来源说明",
+        researchProvLead:
+          "本轮构建使用的来源与 Wikipedia 拉取参数（俱乐部层解析有单独统计）。可选 <code>data/</code> 下 JSON 快照会覆盖静态 UCL / UEFA 履历表。下列列表与字段名与英文版一致，便于对照代码与审计。",
+        researchProvSeedHint: "完整字段见页面内嵌 JSON 的 <code>researchProvenance</code>；审计用 <code>data/forecasting_algorithm.json</code> 内 <code>buildProvenance</code>。",
+        secScoreBreakdown: "最终得分如何构成",
+        scoreBreakdownLead:
+          "总排名用 <strong>blendedScore</strong>。选择国家可查看：<strong>综合分</strong>两项乘积（近期战绩 + 数据）、<strong>数据分 dataScore</strong> 各维度（原始值、进入线性组合的 0–100 输入、权重×输入）、以及 <strong>近期战绩分 recentFormScore</strong> 的各届赛事行。完整参数见上文「预测算法」与 <code>forecast_spec.mjs</code>。",
+        scoreBreakdownCountry: "国家：",
+        scoreBreakdownLinkForecast: "赛段分、奖牌加成与赛会时间权重见上文预测算法一节。",
+        scoreBreakdownHintAgeCurve:
+          "<code>ageCurve</code> 是唯一不做跨国 min–max 的轴：使用阵容平均年龄权重（24–29 峰值为 1.0）×100。",
+        thBlendAxis: "轴",
+        thBlendWeight: "权重",
+        thBlendInput: "分项值",
+        thBlendProduct: "w×值",
+        thDataKey: "键",
+        thDataWeight: "w",
+        thDataRaw: "原始",
+        thDataNorm: "输入0–100",
+        thDataContrib: "w×输入",
+        thDataMinMax: "跨国缩放?",
+        thRfTournament: "赛事",
+        thRfStage: "成绩",
+        thRfPoints: "积分",
+        thRfWeight: "时间权重",
+        thRfProduct: "p×w",
+        forecastAlgoLead:
+          "与构建脚本一致的机器可读版本见页面内嵌 JSON 的 <code>forecastingAlgorithm</code> 及 <code>data/forecasting_algorithm.json</code>。下列为全部权重与公式（确定性规则，非校准胜率）。技术表以英文键名与数值为主，便于与代码对照。",
+        forecastH3Overview: "1. 总览",
+        forecastH3Blend: "2. 综合分 blendedScore",
+        forecastH3Recent: "3. 国家队近期战绩分",
+        forecastH3Data: "4. 数据分 — 归一化特征线性权重",
+        forecastH3Ucl: "5. 欧冠按国家俱乐部计数",
+        forecastH3Uefa: "6. UEFA 历史俱乐部决赛履历",
+        forecastH3Player: "7. 球员级公式",
+        forecastH3Knockout: "8. 淘汰赛模拟",
+        forecastH3Weak: "9. 弱来源 Wikipedia 俱乐部行",
+        forecastH3Gaps: "10. 构建时覆盖率与已知缺失",
+        forecastColParam: "参数",
+        forecastColWeight: "权重",
+        forecastColKey: "键 / 字段",
+        forecastColRaw: "原始指标",
+        forecastColDesc: "说明",
+        forecastSeverity: "级别",
+        forecastCode: "代码",
+        secRef: "参考数据（仓库路径）",
+        secUclRecent: "欧冠近期信号（2025-26 + 2024-25）",
+        secUefa: "UEFA 俱乐部赛事补充（网络来源）",
+        secGroups: "候选队小组（WC 2026 赛程）",
+        secStrength: "示意强度指数（1–10，静态）",
+        secEuro: "欧洲杯 2024 — 淘汰赛路径（有数据支撑）",
+        secBracket: "模拟淘汰赛路径（平局按综合分）",
+        secQf: "四强前深挖（来源 + 关键球员）",
+        secTopPlayers: "顶级球员可视化（跨国家）",
+        secDates: "关键时间（来自 wiki 赛程）",
+        pTopPlayers:
+          "默认顺序用<strong>展示表分</strong>：<code>playerLatestFormScore + 0.28×valueProxy + starAnchorTableBonus</code>（<code>star_anchors.mjs</code>；<strong>不改变</strong>国家队综合/数据分）。名单锚点球员在建模阵容中者<strong>必入</strong> 100 人表；余下名额按展示分从高补足。<strong>模型分</strong>列含义同前。图：当前视图前 15。表头可排序。",
+        pSquadDesc:
+          '阵容来自 Wikipedia 国家队“Current squad”表（出场、国家队进球、俱乐部）。<strong>数据分</strong>以<strong>当前欧冠按国家计数（2025-26 至 2026 决赛）</strong>、小幅 2024-25 欧冠、<strong>Top26 球员形态均值</strong>（国家队 + 2025-26 俱乐部层）与联赛产出为主；防守与门将子分由同一俱乐部层与全队合成项构成，<strong>不使用英超 Opta</strong>。<code>data/uefa_competitions.json</code> 历史决赛表<strong>不计入</strong> dataScore。',
+        warnCoverage:
+          "<strong>覆盖率诊断：</strong>下方计数反映各队<strong>最新赛季</strong>俱乐部层来源；弱来源 Wikipedia 行在入模前按 0.5 缩放。",
+        pUefaDesc:
+          "已从 Wikipedia 补充 UEFA 欧冠、欧联、优胜者杯按国家的决赛战绩，仅供阅读<strong>背景</strong>，<strong>不计入</strong> dataScore。",
+        pUclRecent:
+          "按<strong>俱乐部注册足协</strong>统计的欧冠轮次加权：<code>4×冠军 + 2×亚军 + 1×四强 + 0.5×八强 + 0.25×16强</code>。<strong>dataScore</strong> 里球员归属国家队的俱乐部强度主要来自 <strong>Top26 球员形态</strong> + 联赛行；足协层面的 UCL 计数为较轻的结构尾项（<code>ucl2526</code> 权重 &lt; <code>squadFormTop26</code>）。两列<strong>淘汰赛俱乐部在册人数</strong>：建模国家队名单中，Wikipedia 阵容「俱乐部」字段与当赛季淘汰赛 Sports series 解析出的俱乐部标题做模糊匹配的人数（同一快照）。刷新：<code>scripts/fetch_competition_snapshots.mjs</code> → <code>data/ucl_recent_snapshot.json</code>。",
+        pGroupsDesc:
+          '字母为分组占位标签（<code>1A</code>…<code>1L</code>）；表中为 <strong>17</strong> 支建模国家队（R16 候选池：8 支 UEFA 核心 + 瑞士、挪威、南美三强、摩洛哥、日本、墨西哥、美国）在推断抽签中的小组位置。',
+        pStrengthDesc: "该图保持与建模前一致的主观强度评分，用于与综合分对照。",
+        pBracketDesc:
+          '结构为 R32 → R16 → QF → SF → Final（依据 <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>）。第三名池按综合分选最强且不重复。<strong>说明：</strong>卡片上的<strong>综合分</strong>与下方示意<strong>1–10 强度</strong>图为两套指标，可能不一致；综合分前三若早早相遇也未必都能走远。',
+        pQfDesc:
+          "每支模拟八强球队：近期战绩分仅加权 <strong>2022 世界杯</strong>、<strong>欧洲杯 2024</strong>、<strong>欧国联 2024-25</strong>（欧足联球队；南美球队该轴仅用 2022 世界杯）。<strong>奖牌式</strong>赛段加成覆盖前四名及联赛阶段靠前名次。前五名球员：<strong>非门将</strong> <code>playerLatestFormScore = (国家队进球×1.8 + 出场×0.045 + 俱乐部进球×0.8 + 俱乐部助攻×0.5 + 俱乐部出场×0.08) × ageWeight</code>；<strong>门将</strong> <code>(国家队进球×1.8 + 出场×0.045 + 俱乐部出场×0.15) × ageWeight</code>（俱乐部出场来自 Wikipedia 俱乐部层）。<code>ageWeight</code> 在 24–29 岁峰值（与数据分年龄曲线一致）。",
+        m1: '<strong>国际赛状态：</strong>欧洲杯 2024 淘汰赛结果来自 <code>wiki/interests/soccer/data/tournaments/uefa-euro-2024.md</code>（半决赛：西班牙胜法国；决赛：西班牙胜英格兰）。',
+        m2: '<strong>世界杯履历：</strong><code>wiki/interests/soccer/competitions/fifa-world-cup.md</code>（法国 2018 冠军、2022 亚军）。',
+        m3: "<strong>阵容与俱乐部数据：</strong>Wikipedia 阵容；每名球员的 2025-26 俱乐部出场/进球/助攻来自其 Wikipedia 俱乐部页（<strong>各联赛</strong>）。UEFA 历史决赛表仅作背景，<strong>不计入</strong> dataScore。",
+        m4: "<strong>综合得分：</strong><code>(4/9)×近期 + (5/9)×数据</code>。近期<strong>仅</strong>含 2022 世界杯、欧洲杯 2024、欧国联 2024-25；南美双雄仅用 2022 世界杯。数据分含 <strong>Top26</strong> 与 <strong>Top11 精英</strong>；俱乐部层在 wiki 上同时有 2025-26 分拆与 2026 日历时按 <strong>0.65/0.35</strong> 混合，并含足协层面欧冠计数、国家队与年龄等。历史 UEFA 表<strong>不计入</strong> dataScore。年龄 24-29 峰值曲线。",
+        m5: '<strong>赛程 / 路径：</strong>小组对手来自 <code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code>。',
+        m6: "<strong>淘汰赛模拟：</strong>R32/R16/QF/SF/决赛对阵接线与 <code>world-cup-2026.md</code>（W73…W102）一致。第三名晋级名额按综合分选最强可用第三名且不重复球队。每场平局由<strong>更高综合分</strong>一方晋级（非 Elo、非随机抽签）。",
+        warnLimit: "<strong>限制：</strong>冠军“概率”是定性表达；严谨建模请使用 Elo/赔率体系。",
+        thNation: "国家",
+        thBlended: "综合分",
+        thRecent: "近期状态",
+        thData: "数据",
+        thIntlG: "国家队总进球",
+        thUefa: "UEFA 俱乐部分",
+        thWeak: "弱来源",
+        thGrp: "组别",
+        thNations: "球队",
+        thRound: "轮次",
+        thResult: "结果（来自 wiki）",
+        uefaNation: "国家",
+        uefaWp: "加权分",
+        uclNation: "国家",
+        ucl2526: "欧冠 2025-26（16强/8强/4强/决赛/冠军）",
+        ucl2425: "欧冠 2024-25（16强/8强/4强/决赛/冠军）",
+        uclRecentPts: "近期欧冠分",
+        uclRosterKo2526: "淘汰赛俱乐部在册(25–26)",
+        uclRosterKo2425: "淘汰赛俱乐部在册(24–25)",
+        roundGroup: "小组排名（按综合分）",
+        roundR32: "32 强",
+        roundR16: "16 强",
+        roundQf: "8 强",
+        roundSf: "半决赛",
+        roundFinal: "决赛",
+        qfRecentFinishes: "近期战绩",
+        qfPlayer: "球员",
+        qfPos: "位置",
+        qfCapsGoals: "出场/国家队进球",
+        qfAge: "年龄",
+        qfClub: "俱乐部",
+        qfHeight: "身高(米)",
+        qfClubLayer: "俱乐部赛季层",
+        tpPlayer: "球员",
+        tpCountry: "国家",
+        tpAge: "年龄",
+        tpPos: "位置",
+        tpClub: "俱乐部",
+        tpClubGoals: "联赛进球",
+        tpClubApps: "联赛出场",
+        tpClubAst: "联赛助攻",
+        tpClubSeason: "赛季",
+        tpClubSource: "行来源",
+        tpUclKo: "欧冠KO",
+        tpCapsGoals: "出场/国家队进球",
+        tpHeight: "身高",
+        tpTrophies: "奖杯",
+        tpValue: "价值",
+        tpModelScore: "模型分",
+        tpTableScore: "表分",
+        tpPerformance: "表分",
+        chartTopPlayers: "顶级球员表分",
+        tpFilters: "筛选",
+        tpCountryFilter: "国家",
+        tpPosFilter: "位置",
+        tpAll: "全部",
+        tpReset: "重置",
+        secR16Roster: "R16 全员花名册（17 国全部球员）",
+        pR16Roster:
+          "每支建模球队的完整 26 人名单，附 Wikipedia 派生信息：年龄、俱乐部赛季出场/进球/助攻、身高、惯用脚，以及球员 Honours 段累计的奖杯指数。点击国家展开。Value：非门将 <code>(俱乐部进球 + 0.7×助攻 + 0.06×出场 + 1.5×奖杯) × 年龄系数 + 0.4×国家队进球</code>；门将 <code>(0.12×出场 + 1.5×奖杯) × 年龄系数 + 0.4×国家队进球</code>（同一 Wikipedia 俱乐部层）。",
+        r16ColPlayer: "球员",
+        r16ColPos: "位置",
+        r16ColAge: "年龄",
+        r16ColClub: "俱乐部",
+        r16ColApps: "出场",
+        r16ColGoals: "进球",
+        r16ColAssists: "助攻",
+        r16ColHeight: "身高(米)",
+        r16ColFoot: "惯用脚",
+        r16ColTrophies: "奖杯",
+        r16ColValue: "价值",
+        r16ColCaps: "出场/国家队进球",
+        r16Search: "搜索",
+        r16ExpandAll: "全部展开",
+        r16CollapseAll: "全部收起",
+        r16SummaryFmt: "{size} 名球员 · 平均年龄 {meanAge} · 奖杯总数 {trophies}",
+        footLeft: "左",
+        footRight: "右",
+        footBoth: "双",
+        teamHeaderClubWiki: "俱乐部（Wikipedia）",
+        teamHeaderClubSeason: "俱乐部赛季（Wikipedia 层）",
+        chartStrength: "示意强度（1–10）",
+        chartBlend: "综合得分",
+        chartTeams: "球队",
+        sourcesWord: "来源",
+        noClubLayer: "无俱乐部层数据",
+        clubWord: "俱乐部",
+        appsWord: "场",
+        footerText:
+          '本地：打开 <code>docs/reports/world-cup-2026-analysis/index.html</code>。重建：<code>node docs/reports/world-cup-2026-analysis/build_report.mjs</code>（需网络）。校验：<code>node docs/reports/world-cup-2026-analysis/review_report.mjs</code>。输出位于同目录 <code>data/*.json</code>。发布 GitHub Pages：<code>scripts/publish_gh_pages.sh</code>。在线访问时在地址后加 <code>?lang=zh</code> 可固定中文界面。',
+        blendedWord: "综合分",
+        recentWord: "近期",
+        dataWord: "数据",
+        reasonsWord: "原因",
+        scoreDefinitionWord: "分数定义",
+        topDataContribWord: "最大数据分输入",
+        topPlayerContribWord: "主要球员贡献",
+        dataQualityWord: "数据质量",
+        rankContextWord: "排名背景",
+        blendMixNote: "4/9 近期战绩 + 5/9 数据（各轴 0–100）",
+        simulatedChampion: "模拟冠军（平局按综合分）：",
+        afterLayers: "综合分前三：",
+        notLiveShort: "非实时 — 重新运行 <code>build_report.mjs</code> 可更新",
+        blendFormula: "公式",
+        pageTitle: "2026 世界杯 — 17 支 R16 候选队（llm-wiki）",
+        titleSub:
+          '基于 llm-wiki 足球数据集，并整合 <strong>Wikipedia 国家队名单</strong> 与每名球员的 <strong>Wikipedia 俱乐部页</strong>（2025-26 联赛行）。小组由赛程推断；淘汰赛树遵循 <code>world-cup-2026.md</code>，每场平局按更高<strong>综合分</strong>决出胜负。仅供探索。',
+        pillWiki: "Wikipedia 名单+俱乐部行",
+        pillBracket: "wiki + 淘汰赛示意",
+        snapshotWord: "快照日期：",
+        bracketFallback:
+          '请运行 <code>node docs/reports/world-cup-2026-analysis/build_report.mjs</code> 以嵌入淘汰赛数据。',
+        covChipTotal: "合计",
+        covLayered: "俱乐部层",
+        covWikiRows: "wiki 2025-26 行",
+        covMissing: "缺失",
+        covOf: "共",
+        covJoiner: "+",
+        uefaThUcl: "欧冠 冠/亚",
+        uefaThUel: "欧联 冠/亚",
+        uefaThCwc: "优胜者杯 冠/亚",
+        rank1st: "第1",
+        rank2nd: "第2",
+        rank3rd: "第3",
+        rank4th: "第4",
+        vsWord: "对阵",
+        picksShort: "→",
+        forecastObjKeyCol: "键",
+        forecastObjValueCol: "值",
+        forecastH4StagePoints: "赛段积分",
+        forecastH4MedalBonus: "名次加成（在时间权重之前加到赛段分上）",
+        forecastH4TournamentWeights: "赛事时间权重",
+        forecastH4SourcesWiki: "来源（Wikipedia）",
+        forecastUefaFallback:
+          "按国家的 UEFA 决赛履历表仅供背景阅读，<strong>不计入</strong> dataScore。",
+        forecastKnockoutUnmodeled:
+          "淘汰赛中的球队若不在 17 国阵容模型内，则使用默认综合分 <strong>__SCORE__</strong>（见 bracket_sim.mjs）。",
+        forecastWeakIntroPrefix: "以下来源在进球/出场进入俱乐部层之前按",
+        forecastWeakIntroSuffix: "缩放：",
+        forecastDeclaredOmissions: "声明的遗漏（设计层面）",
+        forecastBuildVerify: "构建时校验",
+        forecastPayload: "载荷",
+        scoreH3DataScore: "数据分 dataScore",
+        scoreH3RecentForm: "近期战绩分 recentFormScore",
+        scoreAxisRecentForm: "近期战绩",
+        scoreAxisData: "数据",
+        scoreBlendedTotal: "综合分 blendedScore",
+        scoreDataTotal: "数据分 dataScore",
+        scoreSumContributions: "（各项贡献之和）",
+        scoreSumCheck: "加总校验：",
+        yesLabel: "是",
+        noLabel: "否",
+        resWikiApi: "Wikipedia API：",
+        resUclSeasonPages: "欧冠赛季页面：",
+        resUcl2526: "2025–26 赛季欧冠",
+        resUcl2425: "2024–25 赛季欧冠",
+        resUefaPedigree: "UEFA 俱乐部履历：",
+        resUefaUclArticle: "欧冠条目",
+        resUefaUelArticle: "欧联条目",
+        resUefaCwcList: "优胜者杯决赛列表",
+        resEnvFlags:
+          "<code>WIKI_FETCH_BUDGET</code>=__B__ · <code>SKIP_WIKI_CLUB_CACHE</code>=__S__ · <code>REFETCH_WEAK_WIKI_CLUB</code>=__R__",
+        resWikiClubPass:
+          "Wiki 俱乐部拉取：候选=__C__，缓存命中=__H__，弱源跳过再拉取=__W__，HTML 请求=__F__，预算耗尽跳过=__E__",
+        resUclNationRounds: "欧冠（按足协）：__BODY__",
+        resUclSnapshot: "快照",
+        resUclStatic: "静态",
+        resUefaTables: "UEFA 履历表：",
+        resUefaSnapshot: "快照",
+        resUefaStatic: "静态",
+        resKoClubLists: "淘汰赛俱乐部标题列表：",
+        langTitleEn: "切换到 English（?lang=en）",
+        langTitleZh: "当前语言：中文",
+      },
+    };
+
+    const DATE_ROWS = {
+      en: [
+        ["Group stage", "11–27 Jun 2026"],
+        ["Round of 32", "28 Jun – 3 Jul"],
+        ["Round of 16", "4–7 Jul"],
+        ["Quarter-finals", "9–11 Jul"],
+        ["Semi-finals", "14–15 Jul"],
+        ["Third-place play-off", "18 Jul"],
+        ["Final", "19 Jul"],
+      ],
+      zh: [
+        ["小组赛", "2026年6月11–27日"],
+        ["32 强", "6月28日 – 7月3日"],
+        ["16 强", "7月4–7日"],
+        ["1/4 决赛", "7月9–11日"],
+        ["半决赛", "7月14–15日"],
+        ["三、四名决赛", "7月18日"],
+        ["决赛", "7月19日"],
+      ],
+    };
+    const EURO_KNOCKOUT_ROWS = {
+      en: [
+        ["Quarter-final", "Portugal 0–0 (p) France · Spain 2–1 Germany · England 1–1 (p) Switzerland · Netherlands 2–1 Turkey"],
+        ["Semi-final", "Spain 2–1 France · England 2–1 Netherlands"],
+        ["Final", "Spain 2–1 England"],
+      ],
+      zh: [
+        ["1/4 决赛", "葡萄牙 0–0（点球）法国 · 西班牙 2–1 德国 · 英格兰 1–1（点球）瑞士 · 荷兰 2–1 土耳其"],
+        ["半决赛", "西班牙 2–1 法国 · 英格兰 2–1 荷兰"],
+        ["决赛", "西班牙 2–1 英格兰"],
+      ],
+    };
+    const REF_LIS = {
+      en: [
+        '<li><code>docs/reports/world-cup-2026-analysis/data/forecasting_algorithm.json</code> — full forecasting weights & formulas (build artifact)</li>',
+        '<li><code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code> — full 104-match shell + group fixtures</li>',
+        '<li><code>wiki/interests/soccer/data/tournaments/uefa-euro-2024.md</code> — recent European championship</li>',
+        '<li><code>wiki/interests/soccer/concepts/data-pipeline.md</code> — source stack (openfootball supplement, Football-Data, StatsBomb, …)</li>',
+      ],
+      zh: [
+        '<li><code>docs/reports/world-cup-2026-analysis/data/forecasting_algorithm.json</code> — 完整预测权重与公式（构建产物）</li>',
+        '<li><code>wiki/interests/soccer/data/tournaments/world-cup-2026.md</code> — 104 场赛程壳与小组赛对阵</li>',
+        '<li><code>wiki/interests/soccer/data/tournaments/uefa-euro-2024.md</code> — 近届欧洲杯赛果</li>',
+        '<li><code>wiki/interests/soccer/concepts/data-pipeline.md</code> — 数据源栈（openfootball 补充、Football-Data、StatsBomb 等）</li>',
+      ],
+    };
+    const GROUPS_ROWS = [
+      ["A", ["Mexico"]],
+      ["B", ["Switzerland"]],
+      ["C", ["USA"]],
+      ["D", ["Brazil", "Morocco"]],
+      ["E", ["Germany"]],
+      ["F", ["Netherlands", "Japan"]],
+      ["G", ["Belgium"]],
+      ["H", ["Spain", "Uruguay"]],
+      ["I", ["Argentina"]],
+      ["J", ["France", "Norway"]],
+      ["K", ["England", "Croatia"]],
+      ["L", ["Portugal"]],
+    ];
+    const TOURNAMENT_ZH = {
+      "WC 2018": "2018 世界杯",
+      "WC 2022": "2022 世界杯",
+      "Euro 2024": "2024 欧洲杯",
+      "Nations League 2022-23": "2022–23 欧国联",
+      "Nations League 2024-25": "2024–25 欧国联",
+    };
+    const STAGE_ZH = {
+      Champion: "冠军",
+      Final: "亚军",
+      Third: "季军",
+      Fourth: "殿军",
+      SF: "四强",
+      QF: "八强",
+      R16: "16 强",
+      R32: "32 强",
+      Group: "小组",
+      LeaguePhase1st: "联赛阶段小组头名",
+      DNQ: "未晋级",
+    };
+
+    /** R32 slot labels (from bracket_sim.mjs) — Chinese bracket view. */
+    const R32_LABEL_ZH = {
+      "2A vs 2B": "A组第2 vs B组第2",
+      "1C vs 2F": "C组第1 vs F组第2",
+      "1E vs 3(A/B/C/D/F)": "E组第1 vs 第三名(A/B/C/D/F)",
+      "1F vs 2C": "F组第1 vs C组第2",
+      "1A vs 3(C/E/F/H/I)": "A组第1 vs 第三名(C/E/F/H/I)",
+      "1I vs 3(C/D/F/G/H)": "I组第1 vs 第三名(C/D/F/G/H)",
+      "2E vs 2I": "E组第2 vs I组第2",
+      "1D vs 3(B/E/F/I/J)": "D组第1 vs 第三名(B/E/F/I/J)",
+      "1G vs 3(A/E/H/I/J)": "G组第1 vs 第三名(A/E/H/I/J)",
+      "1L vs 3(E/H/I/J/K)": "L组第1 vs 第三名(E/H/I/J/K)",
+      "1B vs 3(E/F/G/I/J)": "B组第1 vs 第三名(E/F/G/I/J)",
+      "1H vs 2J": "H组第1 vs J组第2",
+      "2K vs 2L": "K组第2 vs L组第2",
+      "1J vs 2H": "J组第1 vs H组第2",
+      "1K vs 3(D/E/I/J/L)": "K组第1 vs 第三名(D/E/I/J/L)",
+      "2D vs 2G": "D组第2 vs G组第2",
+    };
+
+    const D = JSON.parse(document.getElementById("seed").textContent);
+    const ta = D.teamAgg;
+    const currentLang = new URLSearchParams(window.location.search).get("lang") === "zh" ? "zh" : "en";
+    const T = I18N[currentLang];
+    const ZLX = D.zhLexicon || { clubs: {}, players: {} };
+
+    document.documentElement.lang = currentLang === "zh" ? "zh-Hans" : "en";
+    if (T.pageTitle) document.title = T.pageTitle;
+
+    const trCountry = (name) => (currentLang === "zh" ? COUNTRY_ZH[name] || name : name);
+    const COUNTRY_FLAG = {
+      Argentina: "🇦🇷",
+      Brazil: "🇧🇷",
+      Spain: "🇪🇸",
+      France: "🇫🇷",
+      England: "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      Portugal: "🇵🇹",
+      Germany: "🇩🇪",
+      Netherlands: "🇳🇱",
+      Belgium: "🇧🇪",
+      Croatia: "🇭🇷",
+      Morocco: "🇲🇦",
+      USA: "🇺🇸",
+      Mexico: "🇲🇽",
+      Japan: "🇯🇵",
+      Uruguay: "🇺🇾",
+      Switzerland: "🇨🇭",
+      Norway: "🇳🇴",
+    };
+
+    function foldAscii(s) {
+      if (!s || typeof s !== "string") return s;
+      try {
+        return s.normalize("NFD").replace(/\p{M}+/gu, "");
+      } catch {
+        return s;
+      }
+    }
+    function trPlayer(name) {
+      if (!name) return "—";
+      if (currentLang !== "zh") return name;
+      if (PLAYER_ZH[name]) return PLAYER_ZH[name];
+      if (ZLX.players[name]) return ZLX.players[name];
+      const f = foldAscii(name);
+      for (const [k, v] of Object.entries(ZLX.players)) {
+        if (foldAscii(k) === f) return v;
+      }
+      return name;
+    }
+    function trClub(c) {
+      if (!c || c === "—") return "—";
+      if (currentLang !== "zh") return c;
+      return ZLX.clubs[c] || c;
+    }
+    function trR32Label(label) {
+      if (currentLang !== "zh" || !label) return label;
+      return R32_LABEL_ZH[label] || label.replace(/\s+vs\s+/gi, ` ${T.vsWord} `);
+    }
+    /** Wikipedia tables use mixed codes (DEF vs DF, MID, FWD). */
+    const POS_ZH = {
+      GK: "门将",
+      DF: "后卫",
+      DEF: "后卫",
+      MF: "中场",
+      MID: "中场",
+      FW: "前锋",
+      FWD: "前锋",
+    };
+    function trPos(p) {
+      if (!p || p === "—") return "—";
+      if (currentLang !== "zh") return p;
+      if (String(p).includes("/")) {
+        return String(p)
+          .split("/")
+          .map((x) => POS_ZH[x.trim()] || x.trim())
+          .join("/");
+      }
+      return POS_ZH[p] || p;
+    }
+    const SOURCE_ZH = {
+      split_2025_26: "2025-26 赛季拆分",
+      split_2024_25: "2024-25 赛季拆分",
+      fpl: "旧 EPL 层（已停用）",
+      most_recent_fallback: "最近赛季回退",
+      stale_wikipedia_last_row: "Wiki 陈旧末行",
+      calendar_year: "自然年统计",
+      calendar_year_league: "自然年联赛行",
+      liga_mx_halves: "墨超双半程",
+      liga_mx_apertura_only: "墨超秋季赛",
+      liga_mx_clausura_only: "墨超春季赛",
+      cache: "缓存",
+      infobox_senior_stint: "信息框生涯段",
+      unknown: "其他/未知",
+      manual_override: "手工覆盖",
+      calendar_2026: "2026 自然年联赛行",
+    };
+    function trSourceKey(k) {
+      if (currentLang !== "zh") return k;
+      return SOURCE_ZH[k] || k;
+    }
+    function trTournamentLabel(k) {
+      if (currentLang !== "zh") return k;
+      return TOURNAMENT_ZH[k] || k;
+    }
+    function trStageLabel(v) {
+      if (currentLang !== "zh") return v;
+      return STAGE_ZH[v] || v;
+    }
+    function formatFinishes(finishesObj) {
+      return Object.entries(finishesObj || {})
+        .map(([k, v]) => `${trTournamentLabel(k)}: <strong>${trStageLabel(v)}</strong>`)
+        .join(" · ");
+    }
+
+    function escForecast(s) {
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function renderForecastAlgorithm() {
+      const f = D.forecastingAlgorithm;
+      const el = document.getElementById("forecast-algo-body");
+      if (!f || !el) return;
+      const h3 = (i18nKey) =>
+        `<h3 style="color:var(--gold);font-size:1.02rem;margin:1.25rem 0 0.5rem;">${escForecast(T[i18nKey])}</h3>`;
+      const pHtml = (inner) => `<p style="margin:0.45rem 0;">${inner}</p>`;
+      const kvTable = (entries) =>
+        `<table class="forecast-spec-table"><thead><tr><th>${escForecast(T.forecastColParam)}</th><th>${escForecast(T.forecastColWeight)}</th></tr></thead><tbody>${entries
+          .map(([a, b]) => `<tr><td>${escForecast(a)}</td><td>${escForecast(b)}</td></tr>`)
+          .join("")}</tbody></table>`;
+      const objTable = (obj) =>
+        `<table class="forecast-spec-table"><thead><tr><th>${escForecast(T.forecastObjKeyCol)}</th><th>${escForecast(
+          T.forecastObjValueCol
+        )}</th></tr></thead><tbody>${Object.entries(obj)
+          .map(
+            ([k, v]) =>
+              `<tr><td>${escForecast(k)}</td><td>${escForecast(
+                typeof v === "object" ? JSON.stringify(v) : String(v)
+              )}</td></tr>`
+          )
+          .join("")}</tbody></table>`;
+
+      let html = "";
+      html += h3("forecastH3Overview");
+      html += pHtml(escForecast(f.reportType));
+      html += h3("forecastH3Blend");
+      html += pHtml(`<code>${escForecast(f.blendedScore.formula)}</code>`);
+      html += pHtml(escForecast(f.blendedScore.inputScales));
+      html += kvTable(Object.entries(f.blendedScore.weights));
+      html += h3("forecastH3Recent");
+      html += pHtml(`<code>${escForecast(f.recentFormScore.formula)}</code>`);
+      html += pHtml(escForecast(f.recentFormScore.conmebolNote));
+      html += `<h4 style="margin:0.65rem 0 0.3rem;font-size:0.95rem;color:var(--text);">${escForecast(
+        T.forecastH4StagePoints
+      )}</h4>`;
+      html += objTable(f.recentFormScore.stagePoints);
+      html += `<h4 style="margin:0.65rem 0 0.3rem;font-size:0.95rem;color:var(--text);">${escForecast(
+        T.forecastH4MedalBonus
+      )}</h4>`;
+      html += objTable(f.recentFormScore.medalBonusPoints);
+      html += `<h4 style="margin:0.65rem 0 0.3rem;font-size:0.95rem;color:var(--text);">${escForecast(
+        T.forecastH4TournamentWeights
+      )}</h4>`;
+      html += objTable(f.recentFormScore.tournamentWeights);
+      html += `<h4 style="margin:0.65rem 0 0.3rem;font-size:0.95rem;color:var(--text);">${escForecast(
+        T.forecastH4SourcesWiki
+      )}</h4>`;
+      html += objTable(f.recentFormScore.sources);
+      html += h3("forecastH3Data");
+      html += pHtml(`<code>${escForecast(f.dataScore.formula)}</code>`);
+      html += pHtml(escForecast(f.dataScore.normalizationNote || ""));
+      const dc = f.dataScore.linearWeights || [];
+      html += `<table class="forecast-spec-table"><thead><tr><th>${escForecast(T.forecastColKey)}</th><th>${escForecast(
+        T.forecastColWeight
+      )}</th><th>${escForecast(T.forecastColRaw)}</th><th>${escForecast(T.forecastColDesc)}</th></tr></thead><tbody>`;
+      for (const row of dc) {
+        html += `<tr><td>${escForecast(row.key)}</td><td>${row.weight}</td><td>${escForecast(
+          row.rawMetric
+        )}</td><td>${escForecast(row.description)}</td></tr>`;
+      }
+      html += `</tbody></table>`;
+      html += h3("forecastH3Ucl");
+      html += pHtml(`<code>${escForecast(f.uclNationSeasonPoints.formula)}</code>`);
+      if (f.uclNationSeasonPoints.rosterOverlapField) {
+        html += pHtml(escForecast(f.uclNationSeasonPoints.rosterOverlapField));
+      }
+      html += h3("forecastH3Uefa");
+      if (f.uefaHistoricalClub?.formula) {
+        html += pHtml(`<code>${escForecast(f.uefaHistoricalClub.formula)}</code>`);
+        if (f.uefaHistoricalClub.contextOnly) {
+          html += pHtml(escForecast(f.uefaHistoricalClub.contextOnly));
+        }
+      } else {
+        html += pHtml(escForecast(T.forecastUefaFallback));
+      }
+      html += h3("forecastH3Player");
+      html += `<ul style="margin:0.45rem 0;padding-left:1.2rem;">`;
+      for (const [k, v] of Object.entries(f.playerLevel || {})) {
+        html += `<li style="margin:0.25rem 0;"><strong>${escForecast(k)}</strong>: <code>${escForecast(
+          v
+        )}</code></li>`;
+      }
+      html += `</ul>`;
+      html += h3("forecastH3Knockout");
+      html += pHtml(escForecast(f.knockoutSimulation.rule));
+      html += pHtml(
+        escForecast(
+          T.forecastKnockoutUnmodeled.replace(
+            "__SCORE__",
+            String(f.knockoutSimulation.unmodeledDefaultScore)
+          )
+        )
+      );
+      html += h3("forecastH3Weak");
+      html += pHtml(
+        `${escForecast(T.forecastWeakIntroPrefix)} <strong>${f.weakClubLayer.scale}</strong> ${escForecast(
+          T.forecastWeakIntroSuffix
+        )} <code>${escForecast((f.weakClubLayer.sources || []).join(", "))}</code>`
+      );
+      html += h3("forecastH3Gaps");
+      html += `<p style="margin:0.5rem 0 0.25rem;"><strong>${escForecast(T.forecastDeclaredOmissions)}</strong></p><ul style="padding-left:1.2rem;margin:0.25rem 0 0.75rem;">`;
+      for (const line of f.knownOmissions || []) {
+        html += `<li style="margin:0.2rem 0;">${escForecast(line)}</li>`;
+      }
+      html += `</ul>`;
+      html += `<p style="margin:0.5rem 0 0.25rem;"><strong>${escForecast(T.forecastBuildVerify)}</strong></p>`;
+      html += `<table class="forecast-spec-table"><thead><tr><th>${escForecast(T.forecastCode)}</th><th>${escForecast(
+        T.forecastSeverity
+      )}</th><th>${escForecast(T.forecastPayload)}</th></tr></thead><tbody>`;
+      for (const g of f.computedCoverage || []) {
+        html += `<tr><td>${escForecast(g.code)}</td><td>${escForecast(g.severity)}</td><td><pre style="margin:0;white-space:pre-wrap;word-break:break-word;font-size:0.8rem;">${escForecast(
+          JSON.stringify(g, null, 2)
+        )}</pre></td></tr>`;
+      }
+      html += `</tbody></table>`;
+      el.innerHTML = html;
+    }
+
+    function renderResearchProvenance() {
+      const rp = D.researchProvenance;
+      const el = document.getElementById("research-prov-body");
+      if (!rp || !el) return;
+      const esc = (s) =>
+        String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      const a = (href, text) =>
+        `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+      const li = (inner) => `<li style="margin:0.25rem 0;">${inner}</li>`;
+      const stats = rp.wikiClubFetchStats || {};
+      const ucl = rp.uclSnapshot || {};
+      const uefa = rp.uefaSnapshot || {};
+      let html = "<ul style=\"margin:0.5rem 0;padding-left:1.2rem;\">";
+      html += li(`${esc(T.resWikiApi)} ${esc(rp.wikipediaApiNote || "")}`);
+      if (rp.uclRecentSources) {
+        html += li(
+          `${esc(T.resUclSeasonPages)} ${a(rp.uclRecentSources.season202526 || "#", T.resUcl2526)} · ${a(
+            rp.uclRecentSources.season202425 || "#",
+            T.resUcl2425
+          )}`
+        );
+      }
+      if (rp.uefaCompSources) {
+        const s = rp.uefaCompSources;
+        html += li(
+          `${esc(T.resUefaPedigree)} ${a(s.championsLeague || "#", T.resUefaUclArticle)} · ${a(
+            s.europaLeague || "#",
+            T.resUefaUelArticle
+          )} · ${a(s.cupWinnersCup || "#", T.resUefaCwcList)}`
+        );
+      }
+      const envLine = T.resEnvFlags
+        .replace("__B__", esc(String(rp.wikiFetchBudget)))
+        .replace("__S__", esc(String(!!rp.skipWikiClubCache)))
+        .replace("__R__", esc(String(!!rp.refetchWeakWikiClub)));
+      html += li(envLine);
+      const passLine = T.resWikiClubPass
+        .replace("__C__", esc(stats.candidates ?? "—"))
+        .replace("__H__", esc(stats.cacheHits ?? "—"))
+        .replace("__W__", esc(stats.refetchWeakBypassed ?? "—"))
+        .replace("__F__", esc(stats.wikiHtmlFetches ?? "—"))
+        .replace("__E__", esc(stats.budgetExhaustedSkips ?? "—"));
+      html += li(passLine);
+      let uclInner = ucl.used
+        ? `${esc(T.resUclSnapshot)} <code>${esc(ucl.path || "")}</code> (${esc(ucl.generatedAt || "")})`
+        : `${esc(T.resUclStatic)} <code>ucl_recent.mjs</code>`;
+      if (ucl.parseNotes) uclInner += ` — ${esc(ucl.parseNotes)}`;
+      if (typeof ucl.knockoutClubs202526Count === "number") {
+        uclInner += ` — ${esc(T.resKoClubLists)} ${esc(String(ucl.knockoutClubs202526Count))} (25–26), ${esc(
+          String(ucl.knockoutClubs202425Count)
+        )} (24–25)`;
+      }
+      html += li(T.resUclNationRounds.replace("__BODY__", uclInner));
+      let uefaInner = uefa.used
+        ? `${esc(T.resUefaSnapshot)} <code>${esc(uefa.path || "")}</code> (${esc(uefa.generatedAt || "")})`
+        : `${esc(T.resUefaStatic)} <code>uefa_competitions.mjs</code>`;
+      if (uefa.parseNotes) uefaInner += ` — ${esc(uefa.parseNotes)}`;
+      html += li(`${esc(T.resUefaTables)} ${uefaInner}`);
+      html += "</ul>";
+      html += `<p style="margin:0.75rem 0 0;font-size:0.85rem;">${esc(T.researchProvSeedHint)}</p>`;
+      el.innerHTML = html;
+    }
+
+    function renderScoreBreakdown() {
+      const out = document.getElementById("score-breakdown-body");
+      const sel = document.getElementById("score-breakdown-country");
+      if (!out || !sel || !D.teamAgg || !D.teamAgg.length) return;
+      const esc = (s) =>
+        String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      const country = sel.value || D.teamAgg[0].country;
+      const t = D.teamAgg.find((x) => x.country === country);
+      if (!t) {
+        out.innerHTML = "";
+        return;
+      }
+      const bd = t.blendBreakdown;
+      const dd = t.dataScoreBreakdown || [];
+      const rf = t.recentFormBreakdown || { terms: [], weightSum: 0, numeratorSum: 0 };
+
+      let html = `<h3 style="color:var(--gold);font-size:1rem;margin:0.75rem 0 0.35rem;">${esc(
+        T.thBlended || "Blended"
+      )}</h3>`;
+      html += `<p style="margin:0 0 0.35rem"><code>${esc(bd?.formula || "")}</code></p>`;
+      html += `<table class="forecast-spec-table"><thead><tr><th>${esc(T.thBlendAxis)}</th><th>${esc(
+        T.thBlendWeight
+      )}</th><th>${esc(T.thBlendInput)}</th><th>${esc(T.thBlendProduct)}</th></tr></thead><tbody>`;
+      if (bd) {
+        html += `<tr><td>${esc(T.scoreAxisRecentForm)}</td><td>${bd.weights.recentForm}</td><td>${esc(
+          bd.recentFormScore
+        )}</td><td>${esc(bd.products.recentForm)}</td></tr>`;
+        html += `<tr><td>${esc(T.scoreAxisData)}</td><td>${bd.weights.data}</td><td>${esc(bd.dataScore)}</td><td>${esc(
+          bd.products.data
+        )}</td></tr>`;
+      }
+      html += `<tr><td colspan="3"><strong>${esc(T.scoreBlendedTotal)}</strong></td><td><strong>${esc(
+        t.blendedScore
+      )}</strong></td></tr>`;
+      html += `</tbody></table>`;
+
+      html += `<h3 style="color:var(--gold);font-size:1rem;margin:0.85rem 0 0.35rem;">${esc(T.scoreH3DataScore)}</h3>`;
+      html += `<table class="forecast-spec-table"><thead><tr><th>${esc(T.thDataKey)}</th><th>${esc(
+        T.thDataWeight
+      )}</th><th>${esc(T.thDataRaw)}</th><th>${esc(T.thDataNorm)}</th><th>${esc(T.thDataContrib)}</th><th>${esc(
+        T.thDataMinMax
+      )}</th></tr></thead><tbody>`;
+      for (const row of dd) {
+        html += `<tr><td>${esc(row.key)}</td><td>${row.weight}</td><td>${esc(row.raw)}</td><td>${esc(
+          row.normalized0to100
+        )}</td><td>${esc(row.contribution)}</td><td>${row.scaledByMinMaxAcrossNations ? esc(T.yesLabel) : esc(T.noLabel)}</td></tr>`;
+      }
+      html += `<tr><td colspan="4"><strong>${esc(T.scoreDataTotal)}</strong></td><td colspan="2"><strong>${esc(
+        t.dataScore
+      )}</strong> <span style="opacity:0.85">${esc(T.scoreSumContributions)}</span></td></tr>`;
+      if (t.dataScoreBreakdownSumCheck != null) {
+        html += `<tr><td colspan="6" style="font-size:0.82rem;opacity:0.9">${esc(T.scoreSumCheck)} ${esc(
+          t.dataScoreBreakdownSumCheck
+        )}</td></tr>`;
+      }
+      html += `</tbody></table>`;
+      html += `<p style="margin:0.35rem 0;font-size:0.82rem;">${T.scoreBreakdownHintAgeCurve}</p>`;
+
+      html += `<h3 style="color:var(--gold);font-size:1rem;margin:0.85rem 0 0.35rem;">${esc(T.scoreH3RecentForm)}</h3>`;
+      html += `<p style="margin:0 0 0.35rem;font-size:0.85rem">${T.scoreBreakdownLinkForecast}</p>`;
+      html += `<table class="forecast-spec-table"><thead><tr><th>${esc(T.thRfTournament)}</th><th>${esc(
+        T.thRfStage
+      )}</th><th>${esc(T.thRfPoints)}</th><th>${esc(T.thRfWeight)}</th><th>${esc(T.thRfProduct)}</th></tr></thead><tbody>`;
+      for (const row of rf.terms || []) {
+        html += `<tr><td>${esc(trTournamentLabel(row.tournament))}</td><td>${esc(trStageLabel(row.stage))}</td><td>${esc(
+          row.points
+        )}</td><td>${esc(row.weight)}</td><td>${esc(row.weightedProduct)}</td></tr>`;
+      }
+      html += `</tbody></table>`;
+      html += `<p style="margin:0.35rem 0;font-size:0.85rem">Σ(p×w)=<strong>${esc(
+        rf.numeratorSum
+      )}</strong> · Σw=<strong>${esc(rf.weightSum)}</strong> → recentFormScore=<strong>${esc(
+        t.recentFormScore
+      )}</strong></p>`;
+
+      out.innerHTML = html;
+    }
+
+    function applyStaticI18n() {
+      const set = (id, val, html = false) => {
+        const el = document.getElementById(id);
+        if (!el || val === undefined || val === null) return;
+        if (html) el.innerHTML = val;
+        else el.textContent = val;
+      };
+      set("lang-label", T.langLabel);
+      set("title-main", T.titleMain);
+      const snapEl = document.getElementById("title-snapshot");
+      if (snapEl && D && D.snapshot) {
+        snapEl.innerHTML = `${T.snapshotWord} <strong>${D.snapshot}</strong> · ${T.notLiveShort}`;
+      }
+      set("title-sub", T.titleSub, true);
+      set("pill-wiki", T.pillWiki);
+      set("pill-bracket", T.pillBracket);
+      set("sec-exec", T.secExec);
+      set("sec-top5-reasons", T.secTop5Reasons);
+      set("p-top5-reasons", T.pTop5Reasons, true);
+      set("sec-squad", T.secSquad);
+      set("sec-composite", T.secComposite);
+      set("sec-highlights", T.secHighlights);
+      set("sec-method", T.secMethod);
+      set("sec-forecast-h2", T.secForecast);
+      set("forecast-algo-lead", T.forecastAlgoLead, true);
+      set("sec-research-h2", T.secResearch);
+      set("research-prov-lead", T.researchProvLead, true);
+      set("sec-score-breakdown-h2", T.secScoreBreakdown);
+      set("score-breakdown-lead", T.scoreBreakdownLead, true);
+      set("score-breakdown-country-label", T.scoreBreakdownCountry);
+      set("sec-ref", T.secRef);
+      set("sec-ucl-recent", T.secUclRecent);
+      set("sec-uefa", T.secUefa);
+      set("sec-groups", T.secGroups);
+      set("sec-strength", T.secStrength);
+      set("sec-euro", T.secEuro);
+      set("sec-bracket", T.secBracket);
+      set("sec-qf", T.secQf);
+      set("sec-topplayers", T.secTopPlayers);
+      set("sec-dates", T.secDates);
+      set("footer-text", T.footerText, true);
+      set("p-squad-desc", T.pSquadDesc, true);
+      set("warn-coverage", T.warnCoverage, true);
+      set("p-uefa-desc", T.pUefaDesc, true);
+      set("p-ucl-recent", T.pUclRecent, true);
+      set("p-groups-desc", T.pGroupsDesc, true);
+      set("p-strength-desc", T.pStrengthDesc, true);
+      set("p-bracket-desc", T.pBracketDesc, true);
+      set("p-qf-desc", T.pQfDesc, true);
+      set("p-topplayers", T.pTopPlayers, true);
+      set("m1", T.m1, true);
+      set("m2", T.m2, true);
+      set("m3", T.m3, true);
+      set("m4", T.m4, true);
+      set("m5", T.m5, true);
+      set("m6", T.m6, true);
+      set("warn-limit", T.warnLimit, true);
+      set("th-nation", T.thNation);
+      set("th-blended", T.thBlended);
+      set("th-recent", T.thRecent);
+      set("th-data", T.thData);
+      set("th-intlg", T.thIntlG);
+      set("th-uefa", T.thUefa);
+      set("th-weak", T.thWeak);
+      set("uefa-th-nation", T.uefaNation);
+      set("uefa-th-wp", T.uefaWp);
+      set("ucl-th-nation", T.uclNation);
+      set("ucl-th-2526", T.ucl2526);
+      set("ucl-th-2425", T.ucl2425);
+      set("ucl-th-roster-2526", T.uclRosterKo2526);
+      set("ucl-th-roster-2425", T.uclRosterKo2425);
+      set("ucl-th-pts", T.uclRecentPts);
+      set("uefa-th-ucl", T.uefaThUcl);
+      set("uefa-th-uel", T.uefaThUel);
+      set("uefa-th-cwc", T.uefaThCwc);
+      set("th-grp", T.thGrp);
+      set("th-nations", T.thNations);
+      set("th-round", T.thRound);
+      set("th-result", T.thResult);
+      set("tp-th-player", T.tpPlayer);
+      set("tp-th-country", T.tpCountry);
+      set("tp-th-age", T.tpAge);
+      set("tp-th-pos", T.tpPos);
+      set("tp-th-club", T.tpClub);
+      set("tp-th-clubgoals", T.tpClubGoals);
+      set("tp-th-clubapps", T.tpClubApps);
+      set("tp-th-clubast", T.tpClubAst);
+      set("tp-th-clubseason", T.tpClubSeason);
+      set("tp-th-clubsrc", T.tpClubSource);
+      set("tp-th-uclko", T.tpUclKo);
+      set("tp-th-capsgoals", T.tpCapsGoals);
+      set("tp-th-height", T.tpHeight);
+      set("tp-th-trophies", T.tpTrophies);
+      set("tp-th-value", T.tpValue);
+      set("tp-th-modelscore", T.tpModelScore);
+      set("tp-th-score", T.tpTableScore);
+      set("tp-filter-label", T.tpFilters);
+      set("tp-country-filter-label", T.tpCountryFilter);
+      set("tp-pos-filter-label", T.tpPosFilter);
+      set("tp-reset-filters", T.tpReset);
+      set("sec-r16-roster", T.secR16Roster);
+      set("p-r16-roster", T.pR16Roster, true);
+      set("r16-country-label", T.tpCountryFilter);
+      set("r16-pos-label", T.tpPosFilter);
+      set("r16-search-label", T.r16Search);
+      set("r16-expand-all", T.r16ExpandAll);
+      set("r16-collapse-all", T.r16CollapseAll);
+
+      const euroBody = document.getElementById("euro-knockout-tbody");
+      if (euroBody) {
+        euroBody.innerHTML = (EURO_KNOCKOUT_ROWS[currentLang] || EURO_KNOCKOUT_ROWS.en)
+          .map(([round, res]) => `<tr><td>${round}</td><td>${res}</td></tr>`)
+          .join("");
+      }
+      const datesBody = document.getElementById("sec-dates-tbody");
+      if (datesBody) {
+        datesBody.innerHTML = (DATE_ROWS[currentLang] || DATE_ROWS.en)
+          .map(([lab, val]) => `<tr><td>${lab}</td><td>${val}</td></tr>`)
+          .join("");
+      }
+      const refUl = document.getElementById("ref-ul");
+      if (refUl) {
+        refUl.innerHTML = (REF_LIS[currentLang] || REF_LIS.en).join("");
+      }
+      const groupsBody = document.getElementById("groups-tbody");
+      if (groupsBody) {
+        const sep = currentLang === "zh" ? "、" : ", ";
+        groupsBody.innerHTML = GROUPS_ROWS.map(
+          ([g, nations]) =>
+            `<tr><td>${g}</td><td>${nations.map((n) => trCountry(n)).join(sep)}</td></tr>`
+        ).join("");
+      }
+      const fb = document.getElementById("bracket-fallback");
+      if (fb) fb.innerHTML = T.bracketFallback;
+      const langEnBtn = document.getElementById("lang-en");
+      const langZhBtn = document.getElementById("lang-zh");
+      if (langEnBtn) langEnBtn.title = T.langTitleEn;
+      if (langZhBtn) langZhBtn.title = T.langTitleZh;
+    }
+    applyStaticI18n();
+    renderForecastAlgorithm();
+    renderResearchProvenance();
+
+    function initScoreBreakdownUI() {
+      const sel = document.getElementById("score-breakdown-country");
+      if (!sel || !D.teamAgg || !D.teamAgg.length) return;
+      const cur = sel.value;
+      sel.innerHTML = D.teamAgg
+        .map(
+          (x) =>
+            `<option value="${x.country}">${trCountry(x.country)} (${Number(x.blendedScore).toFixed(1)})</option>`
+        )
+        .join("");
+      if (cur && D.teamAgg.some((x) => x.country === cur)) sel.value = cur;
+      else sel.value = D.teamAgg[0].country;
+      sel.onchange = () => renderScoreBreakdown();
+      renderScoreBreakdown();
+    }
+    initScoreBreakdownUI();
+
+    const enBtn = document.getElementById("lang-en");
+    const zhBtn = document.getElementById("lang-zh");
+    if (enBtn) enBtn.onclick = () => {
+      const u = new URL(window.location.href);
+      u.searchParams.set("lang", "en");
+      window.location.href = u.toString();
+    };
+    if (zhBtn) zhBtn.onclick = () => {
+      const u = new URL(window.location.href);
+      u.searchParams.set("lang", "zh");
+      window.location.href = u.toString();
+    };
+
+    const cards = document.getElementById("exec-cards");
+    D.top3.forEach((country, i) => {
+      const t = ta.find((x) => x.country === country);
+      const div = document.createElement("div");
+      div.className = "card";
+      const finishes = formatFinishes(t?.recentFormFinishes || {});
+      const blurb = (currentLang === "zh" ? BLURBS_ZH : BLURBS_EN)[country] || "";
+      div.innerHTML = `<span class="rank">${i + 1}</span><strong>${trCountry(country)}</strong><br/><span style="color:var(--muted)">${blurb}<br/><small><strong>${T.blendedWord}</strong> ${t.blendedScore.toFixed(1)} <span style="opacity:0.9">(${T.blendMixNote})</span><br/>${T.recentWord} ${(t.recentFormScore ?? 0).toFixed(1)} · ${T.dataWord} ${t.dataScore.toFixed(1)}<br/>${finishes || ""}</small></span>`;
+      cards.appendChild(div);
+    });
+    const dat = D.top3.join(", ");
+    const finalLine =
+      D.bracket && D.bracket.final && D.bracket.final.winner
+        ? ` <strong>${T.simulatedChampion}</strong> ${trCountry(D.bracket.final.winner)}.`
+        : "";
+    const bw = D.blendWeights || { recentForm: 4 / 9, data: 5 / 9 };
+    const fmtW = (x) => Number(x).toFixed(2);
+    const blendCode = `${fmtW(bw.recentForm)}×${T.recentWord} + ${fmtW(bw.data)}×${T.dataWord}`;
+    document.getElementById("exec-footnote").innerHTML =
+      `<strong>${T.afterLayers}</strong> ${dat.split(", ").map(trCountry).join(currentLang === "zh" ? "、" : ", ")}.${finalLine} ${T.blendFormula}: <code>${blendCode}</code>. ${T.snapshotWord} ${D.snapshot}.`;
+
+    (function renderTop5Reasons() {
+      const root = document.getElementById("top5-reasons");
+      if (!root) return;
+      const rows = D.top5Explanations || [];
+      const pickText = (value) =>
+        typeof value === "string"
+          ? value
+          : value?.[currentLang === "zh" ? "zh" : "en"] || value?.en || "";
+      root.innerHTML = rows
+        .map((row) => {
+          const reasons = (row.reasons || [])
+            .map((r) => {
+              const text = pickText(r);
+              return `<li>${text}</li>`;
+            })
+            .join("");
+          const def = row.scoreDefinitions || {};
+          const rank = row.rankContext || {};
+          const dataRows = (row.topDataContributions || [])
+            .slice(0, 5)
+            .map(
+              (x) =>
+                `<tr><td>${pickText(x.label) || x.key}</td><td>${x.raw}</td><td>${x.normalized0to100}</td><td>${x.weight}</td><td>${x.contribution}</td></tr>`
+            )
+            .join("");
+          const playerRows = (row.topPlayerContributors || [])
+            .slice(0, 5)
+            .map((p) => {
+              const b = p.scoreBreakdown || {};
+              const club = p.club ? trClub(p.club) : "—";
+              const clubBits = [
+                b.clubGoalsComponent != null ? `G ${b.clubGoalsComponent}` : null,
+                b.clubAssistsComponent != null ? `A ${b.clubAssistsComponent}` : null,
+                b.clubAppsComponent != null ? `App ${b.clubAppsComponent}` : null,
+              ]
+                .filter(Boolean)
+                .join(" / ");
+              return `<tr><td>${trPlayer(p.playerName)}</td><td>${trPos(p.pos || "—")}</td><td>${club}</td><td>${Number(p.score || 0).toFixed(2)}</td><td>${b.formulaBranch || "—"}</td><td>${b.intlGoalsComponent ?? "—"}</td><td>${b.capsComponent ?? "—"}</td><td>${clubBits || "—"}</td><td>${b.ageWeight ?? "—"}</td></tr>`;
+            })
+            .join("");
+          const qualityNotes = (row.dataQuality?.notes || [])
+            .map((n) => `<li><strong>${n.severity || "info"}:</strong> ${pickText(n)}</li>`)
+            .join("");
+          const goalkeeperDetails = row.goalkeeperDetails || {};
+          const gkNotes = (goalkeeperDetails.notes || [])
+            .map((n) => `<li><strong>${n.severity || "info"}:</strong> ${pickText(n)}</li>`)
+            .join("");
+          const gkRows = (goalkeeperDetails.keepers || [])
+            .map((gk) => {
+              const b = gk.scoreBreakdown || {};
+              const signal = gk.recentDefenseSignal || {};
+              return `<tr><td>${trPlayer(gk.playerName)}</td><td>${trClub(gk.club || "—")}</td><td>${gk.age ?? "—"}</td><td>${gk.caps ?? 0}</td><td>${Number(gk.score || 0).toFixed(2)}</td><td>${signal.clubApps ?? "—"}</td><td>${signal.clubSource || "—"}</td><td>${signal.saves ?? "未接入"}</td><td>${signal.cleanSheets ?? "未接入"}</td><td>${b.clubAppsComponent ?? "—"}</td><td>${b.ageWeight ?? "—"}</td><td>${pickText(signal.sourceNote)}</td></tr>`;
+            })
+            .join("");
+          const rankBits = [
+            rank.squadFormTop26
+              ? `Top26 ${rank.squadFormTop26.rank}/${rank.squadFormTop26.of}`
+              : null,
+            rank.eliteTop11Form
+              ? `Top11 ${rank.eliteTop11Form.rank}/${rank.eliteTop11Form.of}`
+              : null,
+            rank.weakRatio ? `weak ${rank.weakRatio.rank}/${rank.weakRatio.of}` : null,
+            rank.clubLayerCoverage
+              ? `coverage ${rank.clubLayerCoverage.rank}/${rank.clubLayerCoverage.of}`
+              : null,
+            rank.currentSeasonRows
+              ? `current rows ${rank.currentSeasonRows.rank}/${rank.currentSeasonRows.of}`
+              : null,
+            rank.squadSize ? `squad size ${rank.squadSize.rank}/${rank.squadSize.of}` : null,
+            rank.uclKnockoutRoster2526
+              ? `UCL KO overlap ${rank.uclKnockoutRoster2526.rank}/${rank.uclKnockoutRoster2526.of}`
+              : null,
+            rank.gkComposite ? `GK composite ${rank.gkComposite.rank}/${rank.gkComposite.of}` : null,
+          ]
+            .filter(Boolean)
+            .join(" · ");
+          return `<div class="card"><span class="rank">${row.rank}</span><strong>${trCountry(row.country)}</strong><br/><span style="color:var(--muted)"><small><strong>${T.blendedWord}</strong> ${Number(row.blendedScore || 0).toFixed(1)} · ${T.recentWord} ${Number(row.recentFormScore || 0).toFixed(1)} · ${T.dataWord} ${Number(row.dataScore || 0).toFixed(1)}</small></span><h4 style="margin:0.65rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.reasonsWord}</h4><ul style="margin:0.25rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:0.86rem;line-height:1.45">${reasons}</ul><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.scoreDefinitionWord}</h4><p style="margin:0;color:var(--muted);font-size:0.82rem;line-height:1.45"><code>${pickText(def.blendFormula)}</code><br/><code>${pickText(def.dataScoreFormula)}</code><br/><code>${pickText(def.playerLatestFormScoreOutfield)}</code><br/><code>${pickText(def.playerLatestFormScoreGk)}</code><br/><code>${pickText(def.ageWeight)}</code></p><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.rankContextWord}</h4><p style="margin:0;color:var(--muted);font-size:0.82rem;">${rankBits}</p><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${currentLang === "zh" ? "门将数据（近期扑救/防守）" : "Goalkeeper data (recent saves/defense)"}</h4><p style="margin:0;color:var(--muted);font-size:0.82rem;">gkComposite ${Number(goalkeeperDetails.teamGkComposite || 0).toFixed(2)} · wiki-weighted apps ${Number(goalkeeperDetails.gkWikiWeighted || 0).toFixed(2)} · saves ${goalkeeperDetails.eplGkSaves ?? 0} · clean sheets ${goalkeeperDetails.eplGkCleanSheets ?? 0}</p><ul style="margin:0.25rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:0.82rem;line-height:1.45">${gkNotes}</ul><div class="table-scroll"><table><thead><tr><th>GK</th><th>Club</th><th>Age</th><th>Caps</th><th>Score</th><th>Club apps</th><th>Source</th><th>Saves</th><th>Clean sheets</th><th>App pts</th><th>Age w</th><th>Signal note</th></tr></thead><tbody>${gkRows}</tbody></table></div><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.topDataContribWord}</h4><div class="table-scroll"><table><thead><tr><th>Axis</th><th>Raw</th><th>Norm</th><th>Weight</th><th>Pts</th></tr></thead><tbody>${dataRows}</tbody></table></div><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.topPlayerContribWord}</h4><div class="table-scroll"><table><thead><tr><th>Player</th><th>Pos</th><th>Club</th><th>Score</th><th>Branch</th><th>Intl G</th><th>Caps</th><th>Club G/A/App</th><th>Age w</th></tr></thead><tbody>${playerRows}</tbody></table></div><h4 style="margin:0.75rem 0 0.25rem;color:var(--text);font-size:0.92rem;">${T.dataQualityWord}</h4><ul style="margin:0.25rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:0.82rem;line-height:1.45">${qualityNotes}</ul></div>`;
+        })
+        .join("");
+    })();
+
+    (function renderBracket() {
+      const root = document.getElementById("bracket-root");
+      const fb = document.getElementById("bracket-fallback");
+      if (!root) return;
+      if (!D.bracket) {
+        if (fb) fb.style.display = "block";
+        return;
+      }
+      if (fb) fb.style.display = "none";
+      const bn = D.bracketNotes;
+      const notes =
+        bn && bn.en && bn.zh && Array.isArray(bn.en) && Array.isArray(bn.zh)
+          ? bn[currentLang === "zh" ? "zh" : "en"]
+          : Array.isArray(bn)
+            ? bn
+            : [];
+      const wan = document.getElementById("bracket-warn");
+      if (notes.length && wan) {
+        wan.style.display = "";
+        wan.innerHTML = notes.map((n) => `<p style="margin:0.35rem 0">${n}</p>`).join("");
+      } else if (wan) wan.style.display = "none";
+      const b = D.bracket;
+      function addRound(title, lines) {
+        const d = document.createElement("div");
+        d.className = "round";
+        const h = document.createElement("h4");
+        h.textContent = title;
+        d.appendChild(h);
+        const ul = document.createElement("ul");
+        for (const html of lines) {
+          const li = document.createElement("li");
+          li.innerHTML = html;
+          ul.appendChild(li);
+        }
+        d.appendChild(ul);
+        root.appendChild(d);
+      }
+      if (b.placements) {
+        const order = "ABCDEFGHIJKL".split("");
+        const grpLines = order.map((L) => {
+          const row = b.placements[L];
+          if (!row) return `${L}: —`;
+          return `${L}: ${T.rank1st} <span class="pick">${trCountry(row[0])}</span> · ${T.rank2nd} ${trCountry(row[1])} · ${T.rank3rd} ${trCountry(row[2])} · ${T.rank4th} ${trCountry(row[3])}`;
+        });
+        addRound(T.roundGroup, grpLines);
+      }
+      addRound(
+        T.roundR32,
+        b.r32.map((m) => `${trR32Label(m.label)}: ${trCountry(m.home)} ${T.vsWord} ${trCountry(m.away)} ${T.picksShort} <span class="pick">${trCountry(m.winner)}</span>`)
+      );
+      addRound(
+        T.roundR16,
+        b.r16.map((m) => `${m.code}: ${trCountry(m.left)} ${T.vsWord} ${trCountry(m.right)} ${T.picksShort} <span class="pick">${trCountry(m.winner)}</span>`)
+      );
+      addRound(
+        T.roundQf,
+        b.qf.map((m) => `${m.code}: ${trCountry(m.left)} ${T.vsWord} ${trCountry(m.right)} ${T.picksShort} <span class="pick">${trCountry(m.winner)}</span>`)
+      );
+      addRound(
+        T.roundSf,
+        b.sf.map((m) => `${m.code}: ${trCountry(m.left)} ${T.vsWord} ${trCountry(m.right)} ${T.picksShort} <span class="pick">${trCountry(m.winner)}</span>`)
+      );
+      if (b.final) {
+        addRound(T.roundFinal, [
+          `${b.final.code}: ${trCountry(b.final.left)} ${T.vsWord} ${trCountry(b.final.right)} ${T.picksShort} <span class="pick">${trCountry(b.final.winner)}</span>`,
+        ]);
+      }
+    })();
+
+    const tbody = document.querySelector("#blend-table tbody");
+    ta.forEach((t, i) => {
+      const tr = document.createElement("tr");
+      const weakPct = t.squadSize ? Math.round(((t.weakSourceCount ?? 0) / t.squadSize) * 100) : 0;
+      tr.innerHTML = `<td>${i + 1}</td><td>${trCountry(t.country)}</td><td>${t.blendedScore.toFixed(1)}</td><td>${(t.recentFormScore ?? 0).toFixed(1)}</td><td>${t.dataScore.toFixed(1)}</td><td>${t.intlGoals}</td><td>${(t.uefaComp?.weightedPoints ?? 0).toFixed(1)}</td><td>${t.weakSourceCount ?? 0} (${weakPct}%)</td>`;
+      tbody.appendChild(tr);
+    });
+
+    (function renderQfDeepDive() {
+      const root = document.getElementById("qf-deepdive");
+      if (!root || !D.qfDeepDive) return;
+      const order = (D.bracket?.qf || []).map((q) => q.winner);
+      for (const country of order) {
+        const dd = D.qfDeepDive[country];
+        if (!dd) continue;
+        const card = document.createElement("div");
+        card.className = "round";
+        card.style.marginBottom = "1.25rem";
+        const finishes = formatFinishes(dd.recentFormFinishes || {});
+        const sources = Object.entries(dd.clubSourceCounts || {})
+          .sort((a, b) => b[1] - a[1])
+          .map(([k, v]) => `<span class="pill">${trSourceKey(k)}: ${v}</span>`)
+          .join("");
+        const metaBits =
+          currentLang === "zh"
+            ? `— ${T.blendedWord} ${dd.blendedScore.toFixed(1)} · ${T.recentWord} ${dd.recentFormScore.toFixed(1)} · ${T.dataWord} ${dd.dataScore.toFixed(1)}`
+            : `— blended ${dd.blendedScore.toFixed(1)} · recent ${dd.recentFormScore.toFixed(1)} · data ${dd.dataScore.toFixed(1)}`;
+        const players = (dd.topPlayers || [])
+          .map((p) => {
+            const ht = typeof p.height === "number" ? p.height.toFixed(2) : "—";
+            return `<tr><td>${trPlayer(p.playerName)}</td><td>${p.age ?? "—"}</td><td>${trPos(p.pos)}</td><td>${p.caps}/${p.intlGoals}</td><td>${trClub(p.club || "—")}</td><td>${ht}</td></tr>`;
+          })
+          .join("");
+        card.innerHTML = `
+          <h4 style="margin-bottom:0.4rem">${trCountry(country)}
+            <span style="color:var(--muted);font-weight:400;font-size:0.85rem">${metaBits}</span>
+          </h4>
+          <p style="color:var(--muted);font-size:0.88rem;margin:0 0 0.4rem">${T.qfRecentFinishes}: ${finishes || "—"}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.3rem;margin-bottom:0.6rem">${sources}</div>
+          <table><thead><tr><th>${T.qfPlayer}</th><th>${T.qfAge}</th><th>${T.qfPos}</th><th>${T.qfCapsGoals}</th><th>${T.qfClub}</th><th>${T.qfHeight}</th></tr></thead><tbody>${players}</tbody></table>
+        `;
+        root.appendChild(card);
+      }
+    })();
+
+    (function renderCoverageChips() {
+      const root = document.getElementById("coverage-chips");
+      if (!root || !D.missingByCountry) return;
+      const totals = D.missingTotals || {};
+      const totalChip = document.createElement("span");
+      totalChip.className = "pill";
+      totalChip.style.color = "var(--gold)";
+      totalChip.textContent = `${T.covChipTotal}: ${T.covLayered} ${totals.layered ?? 0} ${T.covJoiner} ${T.covWikiRows} ${totals.wikiSnippet ?? 0} ${T.covJoiner} ${T.covMissing} ${totals.stillMissing ?? 0} ${T.covOf} ${totals.players ?? 0}`;
+      root.appendChild(totalChip);
+      const ordered = ta.map((t) => t.country);
+      for (const c of ordered) {
+        const v = D.missingByCountry[c];
+        if (!v) continue;
+        const chip = document.createElement("span");
+        chip.className = "pill";
+        const ratio = v.squadSize ? v.stillMissing / v.squadSize : 0;
+        if (ratio > 0.15) chip.style.color = "var(--gold)";
+        chip.textContent = `${trCountry(c)}: ${T.covLayered} ${v.layered} ${T.covJoiner} ${T.covWikiRows} ${v.wikiSnippet} ${T.covJoiner} ${T.covMissing} ${v.stillMissing} / ${v.squadSize}`;
+        root.appendChild(chip);
+      }
+    })();
+
+    (function renderUefaCompetitionTable() {
+      const body = document.querySelector("#uefa-comp-table tbody");
+      if (!body || !D.uefaCompetitions || !D.uefaCompetitions.byCountry) return;
+      const byCountry = D.uefaCompetitions.byCountry;
+      const rows = ta
+        .map((t) => ({ country: t.country, row: byCountry[t.country] }))
+        .filter((x) => !!x.row)
+        .sort((a, b) => (b.row.weightedPoints || 0) - (a.row.weightedPoints || 0));
+      rows.forEach(({ country, row }) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td>${trCountry(country)}</td><td>${row.ucl.titles}/${row.ucl.runnersUp}</td><td>${row.uel.titles}/${row.uel.runnersUp}</td><td>${row.cwc.titles}/${row.cwc.runnersUp}</td><td>${(row.weightedPoints || 0).toFixed(1)}</td>`;
+        body.appendChild(tr);
+      });
+      const srcRoot = document.getElementById("uefa-sources");
+      const src = D.uefaCompetitions.sources || {};
+      if (srcRoot) {
+        srcRoot.innerHTML =
+          `${T.sourcesWord}: <a href="${src.championsLeague}" target="_blank" rel="noreferrer">UCL</a> · ` +
+          `<a href="${src.europaLeague}" target="_blank" rel="noreferrer">UEL</a> · ` +
+          `<a href="${src.cupWinnersCup}" target="_blank" rel="noreferrer">CWC</a>`;
+      }
+    })();
+
+    (function renderUclRecentTable() {
+      const body = document.querySelector("#ucl-recent-table tbody");
+      if (!body || !D.uclRecent || !D.uclRecent.byCountry) return;
+      const aggBy = Object.fromEntries(ta.map((x) => [x.country, x]));
+      const rows = ta
+        .map((t) => ({ country: t.country, row: D.uclRecent.byCountry[t.country] }))
+        .filter((x) => !!x.row)
+        .sort(
+          (a, b) =>
+            (b.row.season202526?.weightedPoints || 0) +
+            (b.row.season202425?.weightedPoints || 0) -
+            ((a.row.season202526?.weightedPoints || 0) + (a.row.season202425?.weightedPoints || 0))
+        );
+      for (const { country, row } of rows) {
+        const s26 = row.season202526 || {};
+        const s25 = row.season202425 || {};
+        const agg = aggBy[country] || {};
+        const r26 = agg.uclKnockoutRoster2526;
+        const r25 = agg.uclKnockoutRoster2425;
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td>${trCountry(country)}</td><td>${s26.r16 || 0}/${s26.qf || 0}/${s26.sf || 0}/${s26.finalists || 0}/${s26.champion || 0}</td><td>${s25.r16 || 0}/${s25.qf || 0}/${s25.sf || 0}/${s25.finalists || 0}/${s25.champion || 0}</td><td>${typeof r26 === "number" ? r26 : "—"}</td><td>${typeof r25 === "number" ? r25 : "—"}</td><td>${((s26.weightedPoints || 0) + (s25.weightedPoints || 0)).toFixed(2)}</td>`;
+        body.appendChild(tr);
+      }
+    })();
+
+    const panels = document.getElementById("team-panels");
+    for (const country of ta.map((x) => x.country)) {
+      const ph = D.playerHighlights[country] || [];
+      const box = document.createElement("div");
+      box.className = "round";
+      box.style.marginBottom = "1rem";
+      const rows = ph
+        .map((p) => {
+          const ht = typeof p.height === "number" ? p.height.toFixed(2) : "—";
+          return `<tr><td>${trPlayer(p.playerName)}</td><td>${p.age ?? "—"}</td><td>${trPos(p.pos)}</td><td>${p.caps}/${p.intlGoals}</td><td>${trClub(p.club || "—")}</td><td>${ht}</td></tr>`;
+        })
+        .join("");
+      box.innerHTML = `<h4>${trCountry(country)}</h4><table><thead><tr><th>${T.qfPlayer}</th><th>${T.qfAge}</th><th>${T.qfPos}</th><th>${T.qfCapsGoals}</th><th>${T.qfClub}</th><th>${T.qfHeight}</th></tr></thead><tbody>${rows}</tbody></table>`;
+      panels.appendChild(box);
+    }
+
+    (function renderTopPlayers() {
+      const list = D.topPlayersGlobal || [];
+      const body = document.querySelector("#top-players-table tbody");
+      const countrySel = document.getElementById("tp-country-filter");
+      const posSel = document.getElementById("tp-pos-filter");
+      const resetBtn = document.getElementById("tp-reset-filters");
+      const sortableThs = [...document.querySelectorAll("#top-players-table thead th.sortable")];
+      const c = document.getElementById("topPlayersChart");
+      if (!body || !countrySel || !posSel || !c) return;
+
+      const countries = [...new Set(list.map((p) => p.country).filter(Boolean))].sort();
+      const poss = [...new Set(list.map((p) => p.pos).filter(Boolean))].sort();
+      countrySel.innerHTML = `<option value="">${T.tpAll}</option>` + countries.map((x) => `<option value="${x}">${COUNTRY_FLAG[x] || ""} ${trCountry(x)}</option>`).join("");
+      posSel.innerHTML = `<option value="">${T.tpAll}</option>` + poss.map((x) => `<option value="${x}">${trPos(x)}</option>`).join("");
+
+      let topChart = null;
+      let sortKey = "score";
+      let sortDir = "desc";
+      function ageClass(age) {
+        if (typeof age !== "number") return "";
+        if (age >= 24 && age <= 29) return "age-peak";
+        if ((age >= 20 && age <= 23) || (age >= 30 && age <= 32)) return "age-mid";
+        return "age-low";
+      }
+      function parseCapsGoals(raw) {
+        const caps = Number(raw.caps || 0);
+        const goals = Number(raw.intlGoals || 0);
+        return caps * 100 + goals;
+      }
+      const NUMERIC_KEYS = new Set([
+        "age",
+        "score",
+        "modelScore",
+        "height",
+        "honoursTotal",
+        "valueProxy",
+        "clubGoals",
+        "clubApps",
+        "clubAssists",
+        "inUclKnockout2526",
+      ]);
+      function tpEscCell(s) {
+        return String(s ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+      function sortRows(arr) {
+        const out = [...arr];
+        out.sort((a, b) => {
+          let av;
+          let bv;
+          if (sortKey === "caps") {
+            av = parseCapsGoals(a);
+            bv = parseCapsGoals(b);
+          } else if (NUMERIC_KEYS.has(sortKey)) {
+            av = Number(a[sortKey] ?? -9999);
+            bv = Number(b[sortKey] ?? -9999);
+          } else {
+            av = String(a[sortKey] ?? "").toLowerCase();
+            bv = String(b[sortKey] ?? "").toLowerCase();
+          }
+          if (av < bv) return sortDir === "asc" ? -1 : 1;
+          if (av > bv) return sortDir === "asc" ? 1 : -1;
+          return 0;
+        });
+        return out;
+      }
+      function refreshSortHeader() {
+        sortableThs.forEach((th) => {
+          const k = th.dataset.sortKey;
+          const label = th.textContent.replace(/\s*[↑↓]$/, "");
+          th.textContent = k === sortKey ? `${label} ${sortDir === "asc" ? "↑" : "↓"}` : label;
+        });
+      }
+      function renderFiltered() {
+        const cFilter = countrySel.value;
+        const pFilter = posSel.value;
+        const filtered = sortRows(
+          list.filter((x) => (!cFilter || x.country === cFilter) && (!pFilter || x.pos === pFilter))
+        );
+        body.innerHTML = "";
+        filtered.forEach((p, i) => {
+          const tr = document.createElement("tr");
+          const ageCls = ageClass(p.age);
+          const ht = typeof p.height === "number" ? p.height.toFixed(2) : "—";
+          const tro = Number(p.honoursTotal || 0);
+          const vp = typeof p.valueProxy === "number" ? p.valueProxy.toFixed(1) : "—";
+          const cg = typeof p.clubGoals === "number" ? p.clubGoals : "—";
+          const ca = typeof p.clubApps === "number" ? p.clubApps : "—";
+          const ast = typeof p.clubAssists === "number" ? p.clubAssists : "—";
+          const cs = p.clubSeason != null ? tpEscCell(p.clubSeason) : "—";
+          const src = p.clubSource != null ? tpEscCell(p.clubSource) : "—";
+          const uclko = p.inUclKnockout2526 ? "✓" : "";
+          const ms = Number(p.modelScore != null ? p.modelScore : p.score || 0).toFixed(2);
+          const ts = Number(p.score || 0).toFixed(2);
+          tr.innerHTML = `<td>${i + 1}</td><td>${trPlayer(p.playerName)}</td><td>${COUNTRY_FLAG[p.country] || ""} ${trCountry(p.country)}</td><td class="${ageCls}">${p.age ?? "—"}</td><td>${trPos(p.pos)}</td><td>${trClub(p.club || "—")}</td><td>${cg}</td><td>${ca}</td><td>${ast}</td><td>${cs}</td><td>${src}</td><td>${uclko}</td><td>${p.caps}/${p.intlGoals}</td><td>${ht}</td><td>${tro}</td><td>${vp}</td><td>${ms}</td><td>${ts}</td>`;
+          body.appendChild(tr);
+        });
+        const top15 = filtered.slice(0, 15);
+        refreshSortHeader();
+        if (topChart) topChart.destroy();
+        topChart = new Chart(c, {
+          type: "bar",
+          data: {
+            labels: top15.map((p) => `${COUNTRY_FLAG[p.country] || ""} ${trPlayer(p.playerName)}`),
+            datasets: [{
+              label: T.chartTopPlayers,
+              data: top15.map((p) => p.score),
+              backgroundColor: "rgba(232, 197, 71, 0.65)",
+              borderColor: "rgba(45, 58, 79, 1)",
+              borderWidth: 1,
+            }],
+          },
+          options: {
+            indexAxis: "y",
+            responsive: true,
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { grid: { color: "rgba(45, 58, 79, 0.6)" }, ticks: { color: "#8b9cb3" } },
+              y: { grid: { display: false }, ticks: { color: "#e8eef7", font: { size: 10 } } },
+            },
+          },
+        });
+      }
+      countrySel.addEventListener("change", renderFiltered);
+      posSel.addEventListener("change", renderFiltered);
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          countrySel.value = "";
+          posSel.value = "";
+          sortKey = "score";
+          sortDir = "desc";
+          renderFiltered();
+        });
+      }
+      sortableThs.forEach((th) => {
+        th.addEventListener("click", () => {
+          const k = th.dataset.sortKey;
+          if (!k) return;
+          if (sortKey === k) sortDir = sortDir === "asc" ? "desc" : "asc";
+          else {
+            sortKey = k;
+            sortDir = k === "score" ? "desc" : "asc";
+          }
+          renderFiltered();
+        });
+      });
+      renderFiltered();
+    })();
+
+    (function renderR16Roster() {
+      const root = document.getElementById("r16-roster-root");
+      const data = D.r16Roster || {};
+      if (!root) return;
+
+      const countrySel = document.getElementById("r16-country-filter");
+      const posSel = document.getElementById("r16-pos-filter");
+      const searchInput = document.getElementById("r16-search");
+      const expandBtn = document.getElementById("r16-expand-all");
+      const collapseBtn = document.getElementById("r16-collapse-all");
+
+      const allCountries = Object.keys(data).sort();
+      const allPos = [
+        ...new Set(
+          allCountries.flatMap((c) => (data[c] || []).map((p) => p.pos).filter(Boolean))
+        ),
+      ].sort();
+
+      if (countrySel) {
+        countrySel.innerHTML =
+          `<option value="">${T.tpAll}</option>` +
+          allCountries
+            .map(
+              (x) => `<option value="${x}">${COUNTRY_FLAG[x] || ""} ${trCountry(x)}</option>`
+            )
+            .join("");
+      }
+      if (posSel) {
+        posSel.innerHTML =
+          `<option value="">${T.tpAll}</option>` +
+          allPos.map((x) => `<option value="${x}">${trPos(x)}</option>`).join("");
+      }
+
+      function footLabel(f) {
+        if (f === "left") return T.footLeft;
+        if (f === "right") return T.footRight;
+        if (f === "both") return T.footBoth;
+        return "—";
+      }
+      function ageClass(age) {
+        if (typeof age !== "number") return "";
+        if (age >= 24 && age <= 29) return "age-peak";
+        if ((age >= 20 && age <= 23) || (age >= 30 && age <= 32)) return "age-mid";
+        return "age-low";
+      }
+
+      const cardState = new Map();
+
+      function buildCard(country) {
+        const players = (data[country] || []).slice();
+        const card = document.createElement("details");
+        card.className = "roster-card";
+        card.open = false;
+        card.dataset.country = country;
+
+        const sumLine = document.createElement("summary");
+        const meanAge =
+          players.length > 0
+            ? Math.round(
+                (players.reduce((s, p) => s + (typeof p.age === "number" ? p.age : 27), 0) /
+                  players.length) *
+                  10
+              ) / 10
+            : "—";
+        const totalTrophies = players.reduce(
+          (s, p) => s + (Number(p.honoursTotal) || 0),
+          0
+        );
+        const summaryText = (T.r16SummaryFmt || "{size} players · mean age {meanAge} · Σtrophies {trophies}")
+          .replace("{size}", players.length)
+          .replace("{meanAge}", meanAge)
+          .replace("{trophies}", totalTrophies);
+        sumLine.innerHTML = `<span>${COUNTRY_FLAG[country] || ""} ${trCountry(country)}</span><span class="roster-summary">${summaryText}</span>`;
+        card.appendChild(sumLine);
+
+        const wrap = document.createElement("div");
+        wrap.style.overflowX = "auto";
+        const table = document.createElement("table");
+        const thead = document.createElement("thead");
+        thead.innerHTML = `<tr>
+          <th>#</th>
+          <th class="sortable" data-sort-key="playerName">${T.r16ColPlayer}</th>
+          <th class="sortable" data-sort-key="pos">${T.r16ColPos}</th>
+          <th class="sortable" data-sort-key="age">${T.r16ColAge}</th>
+          <th class="sortable" data-sort-key="club">${T.r16ColClub}</th>
+          <th class="sortable" data-sort-key="apps">${T.r16ColApps}</th>
+          <th class="sortable" data-sort-key="goals">${T.r16ColGoals}</th>
+          <th class="sortable" data-sort-key="assists">${T.r16ColAssists}</th>
+          <th class="sortable" data-sort-key="height">${T.r16ColHeight}</th>
+          <th>${T.r16ColFoot}</th>
+          <th class="sortable" data-sort-key="honoursTotal">${T.r16ColTrophies}</th>
+          <th class="sortable" data-sort-key="valueProxy">${T.r16ColValue}</th>
+          <th>${T.r16ColCaps}</th>
+        </tr>`;
+        const tbody = document.createElement("tbody");
+        table.appendChild(thead);
+        table.appendChild(tbody);
+        wrap.appendChild(table);
+        card.appendChild(wrap);
+
+        const state = { sortKey: "valueProxy", sortDir: "desc" };
+        cardState.set(country, { card, players, tbody, thead, state });
+
+        thead.querySelectorAll("th.sortable").forEach((th) => {
+          th.addEventListener("click", () => {
+            const k = th.dataset.sortKey;
+            if (!k) return;
+            if (state.sortKey === k) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+            else {
+              state.sortKey = k;
+              state.sortDir = ["age", "playerName", "club", "pos"].includes(k) ? "asc" : "desc";
+            }
+            renderCardBody(country);
+          });
+        });
+
+        return card;
+      }
+
+      function renderCardBody(country) {
+        const entry = cardState.get(country);
+        if (!entry) return;
+        const { players, tbody, state, thead } = entry;
+        const search = (searchInput?.value || "").trim().toLowerCase();
+        const posFilter = posSel?.value || "";
+        const filtered = players.filter((p) => {
+          if (posFilter && p.pos !== posFilter) return false;
+          if (search) {
+            const hay = `${p.playerName} ${p.club || ""}`.toLowerCase();
+            if (!hay.includes(search)) return false;
+          }
+          return true;
+        });
+        const NUMERIC = new Set([
+          "age",
+          "apps",
+          "goals",
+          "assists",
+          "height",
+          "honoursTotal",
+          "valueProxy",
+        ]);
+        const sorted = filtered.slice().sort((a, b) => {
+          const k = state.sortKey;
+          let av;
+          let bv;
+          if (k === "apps" || k === "goals" || k === "assists") {
+            const cla = a.clubLayer || {};
+            const clb = b.clubLayer || {};
+            av = Number(cla[k] ?? -9999);
+            bv = Number(clb[k] ?? -9999);
+          } else if (NUMERIC.has(k)) {
+            av = Number(a[k] ?? -9999);
+            bv = Number(b[k] ?? -9999);
+          } else {
+            av = String(a[k] ?? "").toLowerCase();
+            bv = String(b[k] ?? "").toLowerCase();
+          }
+          if (av < bv) return state.sortDir === "asc" ? -1 : 1;
+          if (av > bv) return state.sortDir === "asc" ? 1 : -1;
+          return 0;
+        });
+        tbody.innerHTML = sorted
+          .map((p, i) => {
+            const cl = p.clubLayer || {};
+            const apps = cl.apps != null ? cl.apps : "—";
+            const goals = cl.goals != null ? cl.goals : "—";
+            const assists = cl.assists != null ? cl.assists : "—";
+            const ht = typeof p.height === "number" ? p.height.toFixed(2) : "—";
+            const vp = typeof p.valueProxy === "number" ? p.valueProxy.toFixed(1) : "—";
+            const ageCls = ageClass(p.age);
+            const weakClass = cl.weak ? "weak-row" : "";
+            return `<tr class="${weakClass}">
+              <td>${i + 1}</td>
+              <td>${trPlayer(p.playerName)}</td>
+              <td>${trPos(p.pos)}</td>
+              <td class="${ageCls}">${p.age ?? "—"}</td>
+              <td>${trClub(p.club || "—")}</td>
+              <td>${apps}</td>
+              <td>${goals}</td>
+              <td>${assists}</td>
+              <td>${ht}</td>
+              <td>${footLabel(p.foot)}</td>
+              <td>${p.honoursTotal ?? 0}</td>
+              <td>${vp}</td>
+              <td>${p.caps}/${p.intlGoals}</td>
+            </tr>`;
+          })
+          .join("");
+        thead.querySelectorAll("th.sortable").forEach((th) => {
+          const k = th.dataset.sortKey;
+          const labelOnly = th.textContent.replace(/\s*[↑↓]$/, "");
+          th.textContent =
+            k === state.sortKey
+              ? `${labelOnly} ${state.sortDir === "asc" ? "↑" : "↓"}`
+              : labelOnly;
+        });
+      }
+
+      function applyCardVisibility() {
+        const cFilter = countrySel?.value || "";
+        const search = (searchInput?.value || "").trim().toLowerCase();
+        const posFilter = posSel?.value || "";
+        for (const c of allCountries) {
+          const entry = cardState.get(c);
+          if (!entry) continue;
+          let visible = !cFilter || cFilter === c;
+          if (visible && (search || posFilter)) {
+            const has = (entry.players || []).some((p) => {
+              if (posFilter && p.pos !== posFilter) return false;
+              if (search) {
+                const hay = `${p.playerName} ${p.club || ""}`.toLowerCase();
+                if (!hay.includes(search)) return false;
+              }
+              return true;
+            });
+            visible = has;
+          }
+          entry.card.style.display = visible ? "" : "none";
+        }
+      }
+
+      root.innerHTML = "";
+      for (const c of allCountries) {
+        const card = buildCard(c);
+        root.appendChild(card);
+        renderCardBody(c);
+      }
+
+      function refreshAll() {
+        for (const c of allCountries) renderCardBody(c);
+        applyCardVisibility();
+      }
+
+      countrySel?.addEventListener("change", () => {
+        applyCardVisibility();
+        if (countrySel.value) {
+          const entry = cardState.get(countrySel.value);
+          if (entry) entry.card.open = true;
+        }
+      });
+      posSel?.addEventListener("change", refreshAll);
+      searchInput?.addEventListener("input", refreshAll);
+      expandBtn?.addEventListener("click", () => {
+        for (const c of allCountries) {
+          const entry = cardState.get(c);
+          if (entry && entry.card.style.display !== "none") entry.card.open = true;
+        }
+      });
+      collapseBtn?.addEventListener("click", () => {
+        for (const c of allCountries) {
+          const entry = cardState.get(c);
+          if (entry) entry.card.open = false;
+        }
+      });
+    })();
+
+    const ctx = document.getElementById("strengthChart");
+    const STATIC_STRENGTH = [
+      ["Spain", 9.6],
+      ["Argentina", 9.5],
+      ["France", 9.4],
+      ["Brazil", 9.1],
+      ["England", 9.0],
+      ["Portugal", 8.8],
+      ["Netherlands", 8.7],
+      ["Germany", 8.6],
+      ["Belgium", 8.5],
+      ["Croatia", 8.4],
+      ["Morocco", 6.5],
+      ["Uruguay", 6.5],
+      ["Japan", 6.0],
+      ["Norway", 6.0],
+      ["USA", 5.5],
+      ["Switzerland", 5.5],
+      ["Mexico", 5.0],
+    ];
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: STATIC_STRENGTH.map(([c]) => trCountry(c)),
+        datasets: [{
+          label: T.chartStrength,
+          data: STATIC_STRENGTH.map(([, v]) => v),
+          backgroundColor: STATIC_STRENGTH.map((_, i) =>
+            i < 5
+              ? `rgba(61, 156, 240, ${0.75 - i * 0.04})`
+              : `rgba(142, 142, 147, ${0.5 - (i - 5) * 0.03})`
+          ),
+          borderColor: "rgba(45, 58, 79, 1)",
+          borderWidth: 1
+        }]
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          title: { display: false }
+        },
+        scales: {
+          x: {
+            min: 0,
+            max: 10,
+            grid: { color: "rgba(45, 58, 79, 0.6)" },
+            ticks: { color: "#8b9cb3" }
+          },
+          y: {
+            grid: { display: false },
+            ticks: { color: "#e8eef7", font: { size: 10 } }
+          }
+        }
+      }
+    });
+
+    new Chart(document.getElementById("compositeChart"), {
+      type: "bar",
+      data: {
+        labels: ta.map((t) => trCountry(t.country)),
+        datasets: [{
+          label: T.chartBlend,
+          data: ta.map((t) => t.blendedScore),
+          backgroundColor: "rgba(61, 156, 240, 0.65)",
+          borderColor: "rgba(45, 58, 79, 1)",
+          borderWidth: 1,
+        }],
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { grid: { color: "rgba(45, 58, 79, 0.6)" }, ticks: { color: "#8b9cb3" } },
+          y: { grid: { display: false }, ticks: { color: "#e8eef7", font: { size: 10 } } },
+        },
+      },
+    });
+
+    // EPL/FPL scatter was removed; club production comes from Wikipedia rows only.
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "top3": [
+    "Argentina",
+    "Portugal",
+    "Spain"
+  ],
+  "coverage": {
+    "totals": {
+      "players": 586,
+      "layered": 586,
+      "wikiSnippet": 586,
+      "stillMissing": 0
+    },
+    "thinCountries": []
+  },
+  "issues": [
+    "info: Uruguay has weakRatio 0.323 — over 25% of its squad relies on cumulative-career or stale Wikipedia rows.",
+    "info: bracket has unmodeled winners using default score 31: Canada, Curaçao, South Africa. Treat bracket path as illustrative until those nations get full squad models.",
+    "info: wiki_player_cache has 75/549 unused split_2025_26 rows without blendCal2026; current modeled roster is clean."
+  ],
+  "generated": "2026-05-10T16:13:00.661Z"
+}

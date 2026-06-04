@@ -1,0 +1,518 @@
+{
+  "generatedAt": "2026-05-10T16:24:19.633Z",
+  "sources": {
+    "wc2022": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "euro2024": "https://en.wikipedia.org/wiki/UEFA_Euro_2024",
+    "nationsLeague2425Finals": "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_Finals"
+  },
+  "tournamentWeights": {
+    "WC 2022": 3.45,
+    "Euro 2024": 4.85,
+    "Nations League 2024-25": 3.55
+  },
+  "byCountry": {
+    "Argentina": {
+      "score": 122,
+      "finishes": {
+        "WC 2022": "Champion"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 3.45,
+          "weightedProduct": 420.90000000000003
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 420.90000000000003
+    },
+    "Belgium": {
+      "score": 14.1,
+      "finishes": {
+        "WC 2022": "Group",
+        "Euro 2024": "R16",
+        "Nations League 2024-25": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 4.85,
+          "weightedProduct": 97
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 167
+    },
+    "Brazil": {
+      "score": 40,
+      "finishes": {
+        "WC 2022": "QF"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 138
+    },
+    "Croatia": {
+      "score": 24.6,
+      "finishes": {
+        "WC 2022": "SF",
+        "Euro 2024": "Group",
+        "Nations League 2024-25": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 3.45,
+          "weightedProduct": 207
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 4.85,
+          "weightedProduct": 48.5
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 291
+    },
+    "England": {
+      "score": 63.3,
+      "finishes": {
+        "WC 2022": "QF",
+        "Euro 2024": "Final",
+        "Nations League 2024-25": "LeaguePhase1st"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 4.85,
+          "weightedProduct": 455.9
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "LeaguePhase1st",
+          "basePoints": 44,
+          "medalBonus": 0,
+          "points": 44,
+          "weight": 3.55,
+          "weightedProduct": 156.2
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 750.0999999999999
+    },
+    "France": {
+      "score": 76.5,
+      "finishes": {
+        "WC 2022": "Final",
+        "Euro 2024": "SF",
+        "Nations League 2024-25": "Third"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 3.45,
+          "weightedProduct": 324.3
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 4.85,
+          "weightedProduct": 291
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Third",
+          "basePoints": 72,
+          "medalBonus": 10,
+          "points": 82,
+          "weight": 3.55,
+          "weightedProduct": 291.09999999999997
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 906.3999999999999
+    },
+    "Germany": {
+      "score": 37.3,
+      "finishes": {
+        "WC 2022": "Group",
+        "Euro 2024": "QF",
+        "Nations League 2024-25": "Fourth"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Fourth",
+          "basePoints": 56,
+          "medalBonus": 4,
+          "points": 60,
+          "weight": 3.55,
+          "weightedProduct": 213
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 441.5
+    },
+    "Japan": {
+      "score": 20,
+      "finishes": {
+        "WC 2022": "R16"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 69
+    },
+    "Mexico": {
+      "score": 10,
+      "finishes": {
+        "WC 2022": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 34.5
+    },
+    "Morocco": {
+      "score": 60,
+      "finishes": {
+        "WC 2022": "SF"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 3.45,
+          "weightedProduct": 207
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 207
+    },
+    "Netherlands": {
+      "score": 39.2,
+      "finishes": {
+        "WC 2022": "QF",
+        "Euro 2024": "SF",
+        "Nations League 2024-25": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "SF",
+          "basePoints": 60,
+          "medalBonus": 0,
+          "points": 60,
+          "weight": 4.85,
+          "weightedProduct": 291
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 464.5
+    },
+    "Norway": {
+      "score": 44,
+      "finishes": {
+        "Nations League 2024-25": "LeaguePhase1st"
+      },
+      "terms": [
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "LeaguePhase1st",
+          "basePoints": 44,
+          "medalBonus": 0,
+          "points": 44,
+          "weight": 3.55,
+          "weightedProduct": 156.2
+        }
+      ],
+      "weightSum": 3.55,
+      "numeratorSum": 156.2
+    },
+    "Portugal": {
+      "score": 64.6,
+      "finishes": {
+        "WC 2022": "QF",
+        "Euro 2024": "QF",
+        "Nations League 2024-25": "Champion"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 3.45,
+          "weightedProduct": 138
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 3.55,
+          "weightedProduct": 433.09999999999997
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 765.0999999999999
+    },
+    "Spain": {
+      "score": 83.9,
+      "finishes": {
+        "WC 2022": "R16",
+        "Euro 2024": "Champion",
+        "Nations League 2024-25": "Final"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "Champion",
+          "basePoints": 100,
+          "medalBonus": 22,
+          "points": 122,
+          "weight": 4.85,
+          "weightedProduct": 591.6999999999999
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Final",
+          "basePoints": 80,
+          "medalBonus": 14,
+          "points": 94,
+          "weight": 3.55,
+          "weightedProduct": 333.7
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 994.3999999999999
+    },
+    "Switzerland": {
+      "score": 25.2,
+      "finishes": {
+        "WC 2022": "R16",
+        "Euro 2024": "QF",
+        "Nations League 2024-25": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        },
+        {
+          "tournament": "Euro 2024",
+          "stage": "QF",
+          "basePoints": 40,
+          "medalBonus": 0,
+          "points": 40,
+          "weight": 4.85,
+          "weightedProduct": 194
+        },
+        {
+          "tournament": "Nations League 2024-25",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.55,
+          "weightedProduct": 35.5
+        }
+      ],
+      "weightSum": 11.850000000000001,
+      "numeratorSum": 298.5
+    },
+    "Uruguay": {
+      "score": 10,
+      "finishes": {
+        "WC 2022": "Group"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "Group",
+          "basePoints": 10,
+          "medalBonus": 0,
+          "points": 10,
+          "weight": 3.45,
+          "weightedProduct": 34.5
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 34.5
+    },
+    "USA": {
+      "score": 20,
+      "finishes": {
+        "WC 2022": "R16"
+      },
+      "terms": [
+        {
+          "tournament": "WC 2022",
+          "stage": "R16",
+          "basePoints": 20,
+          "medalBonus": 0,
+          "points": 20,
+          "weight": 3.45,
+          "weightedProduct": 69
+        }
+      ],
+      "weightSum": 3.45,
+      "numeratorSum": 69
+    }
+  }
+}
